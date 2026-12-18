@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+
+/* Token identitas visual "Buku Tulis" (PRD 6B). Warna baru ditambah di sini, bukan ditulis mentah di komponen. */
+@theme {
+  --color-paper: #ffffff;
+  --color-rule: #dce6f5;
+  --color-rule-soft: #e4ecf8;
+  --color-wash: #f5f8fe;
+  --color-margin: #e8a0a0;
+  --color-pen: #2b4fb8;
+  --color-pen-dark: #213f94;
+  --color-ink: #d94a3d;
+  --color-ink-dark: #b3352b;
+  --color-pencil: #1a1a1a;
+  --color-pencil-soft: #4a5160;
+  --color-highlight: #ffe27a;
+  --color-lime: #c6ff00;
+  --radius-card: 0.75rem;
+}
+
+@theme inline {
+  --font-serif: var(--font-young-serif), Georgia, serif;
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
+  --font-display: var(--font-rubik-mono), monospace;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-pencil);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-pen);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Garis buku tulis: hanya untuk landing dan halaman laporan (PRD 6B). */
+.ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    var(--color-rule) 31px,
+    var(--color-rule) 32px
+  );
+}
+
+.margin-line {
+  position: relative;
+}
+
+.margin-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.25rem;
+  width: 2px;
+  background: var(--color-margin);
+  opacity: 0.8;
+}
+
+@media (min-width: 768px) {
+  .margin-line::before {
+    left: 3rem;
+  }
+}
+
+.stabilo {
+  background: linear-gradient(transparent 38%, var(--color-highlight) 38%, var(--color-highlight) 92%, transparent 92%);
+  font-weight: 700;
+  padding: 0 0.1em;
+}
+
+.locked-blur {
+  filter: blur(6px);
+  user-select: none;
+  pointer-events: none;
+}

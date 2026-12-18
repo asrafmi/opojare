@@ -1,0 +1,1076 @@
+01/09/25, 08.00 - Pesan dan panggilan terenkripsi end-to-end. Tidak ada orang di luar chat ini yang bisa membaca.
+01/09/25, 08.00 - Pak Hendra membuat grup "Tim Kerja Keras"
+01/09/25, 09.54 - Citra: pengingat: absen jangan lupa ya
+01/09/25, 10.04 - Dimas: jangan Jumat, aku capek
+01/09/25, 10.27 - Sekar: kenapa tombolnya jadi merah di production?
+01/09/25, 10.32 - Dimas: lagi lembur nih, jangan ada yang ganggu
+01/09/25, 10.44 - Dimas: migrasi data selesai, tinggal verifikasi
+01/09/25, 11.07 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+01/09/25, 11.36 - Pak Hendra: Bagus. Lanjutkan.
+01/09/25, 11.40 - Fajar: otw
+02/09/25, 10.30 - Dimas: siapa yang ubah config tanpa bilang?
+02/09/25, 11.14 - Dimas: jangan Jumat, aku capek
+02/09/25, 11.25 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+02/09/25, 11.29 - Fajar: siap
+02/09/25, 11.36 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+02/09/25, 12.52 - Fajar: oke bos
+02/09/25, 13.12 - Dimas: migrasi data selesai, tinggal verifikasi
+02/09/25, 13.15 - Fajar: oke bos
+02/09/25, 13.29 - Fajar: aku cek dulu ya
+02/09/25, 13.48 - Pak Hendra: Bagus. Lanjutkan.
+02/09/25, 13.52 - Citra: jangan lupa isi timesheet sebelum Jumat
+02/09/25, 13.52 - Dimas: udah aku fix, cek di staging
+02/09/25, 13.55 - Citra: jangan lupa isi timesheet sebelum Jumat
+02/09/25, 14.19 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+02/09/25, 15.50 - Dimas: siapa yang ubah config tanpa bilang?
+02/09/25, 15.53 - Fajar: noted
+02/09/25, 16.33 - Sekar: kenapa tombolnya jadi merah di production?
+02/09/25, 16.35 - Sekar: kenapa tombolnya jadi merah di production?
+03/09/25, 08.50 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+03/09/25, 08.52 - Citra: jangan lupa isi timesheet sebelum Jumat
+03/09/25, 09.49 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+03/09/25, 10.01 - Dimas: sebentar lagi selesai kok
+03/09/25, 10.02 - Sekar: warna biru yang mana lagi sih yang klien mau
+03/09/25, 11.11 - Dimas: kok bisa jalan di laptopku ya
+03/09/25, 12.03 - Dimas: siapa yang ubah config tanpa bilang?
+03/09/25, 12.04 - Dimas: siapa yang ubah config tanpa bilang?
+03/09/25, 12.06 - Sekar: kenapa tombolnya jadi merah di production?
+03/09/25, 12.07 - Fajar: noted bang
+03/09/25, 13.00 - Fajar: noted bang
+03/09/25, 13.27 - Dimas: deploy dulu ya, semoga aman
+03/09/25, 14.31 - Fajar: otw
+03/09/25, 14.35 - Citra: pengingat: absen jangan lupa ya
+03/09/25, 15.03 - Dimas: kok bisa jalan di laptopku ya
+03/09/25, 16.00 - Dimas: jangan Jumat, aku capek
+03/09/25, 16.04 - Dimas: deploy dulu ya, semoga aman
+03/09/25, 17.03 - Citra: tolong cek email dari HR ya
+03/09/25, 17.08 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+03/09/25, 17.09 - Fajar: wkwk iya bener
+03/09/25, 18.43 - Pak Hendra: Besok klien datang, pastikan semua beres
+04/09/25, 09.36 - Bayu: nemu bug lagi di halaman laporan
+04/09/25, 09.40 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+04/09/25, 10.43 - Bayu: nemu bug lagi di halaman laporan
+04/09/25, 10.53 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+04/09/25, 11.33 - Bayu: nemu bug lagi di halaman laporan
+04/09/25, 12.46 - Bayu: testing selesai, ada 3 isu minor
+04/09/25, 13.13 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+04/09/25, 14.07 - Bayu: regresi di fitur export, ketahuan kan
+04/09/25, 14.22 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+04/09/25, 14.42 - Dimas: migrasi data selesai, tinggal verifikasi
+04/09/25, 15.10 - Fajar: noted bang
+04/09/25, 15.19 - Dimas: sebentar lagi selesai kok
+05/09/25, 09.04 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+05/09/25, 09.35 - Sekar: kenapa tombolnya jadi merah di production?
+05/09/25, 09.37 - Sekar: warna biru yang mana lagi sih yang klien mau
+05/09/25, 10.21 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+05/09/25, 10.49 - Dimas: deploy dulu ya, semoga aman
+05/09/25, 11.25 - Bayu: nemu bug lagi di halaman laporan
+05/09/25, 11.28 - Pak Hendra: Saya tidak mau tahu, Jumat harus naik
+05/09/25, 11.29 - Fajar: noted bang
+05/09/25, 11.30 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+05/09/25, 12.08 - Sekar: font-nya sudah sesuai brand guideline kok
+05/09/25, 12.15 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+05/09/25, 12.19 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+05/09/25, 12.43 - Dimas: jangan Jumat, aku capek
+05/09/25, 12.44 - Dimas: udah aku fix, cek di staging
+05/09/25, 13.46 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+08/09/25, 09.43 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+08/09/25, 10.02 - Dimas: lagi lembur nih, jangan ada yang ganggu
+08/09/25, 10.49 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+08/09/25, 10.53 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+08/09/25, 11.23 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+08/09/25, 12.51 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+09/09/25, 09.15 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+09/09/25, 10.33 - Dimas: kok bisa jalan di laptopku ya
+09/09/25, 10.40 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+09/09/25, 10.42 - Fajar: siap
+09/09/25, 11.20 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+09/09/25, 11.23 - Sekar: desain halaman login sudah aku update di Figma
+09/09/25, 12.10 - Fajar: noted bang
+09/09/25, 12.33 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+10/09/25, 08.41 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+10/09/25, 10.21 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+10/09/25, 10.29 - Dimas: udah aku fix, cek di staging
+10/09/25, 10.47 - Fajar: noted
+10/09/25, 10.48 - Dimas: sebentar lagi selesai kok
+10/09/25, 10.52 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+10/09/25, 10.56 - Fajar: siap
+10/09/25, 11.07 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+11/09/25, 09.20 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+11/09/25, 10.35 - Dimas: siapa yang ubah config tanpa bilang?
+11/09/25, 11.44 - Anton: siapa bisa bantu demo besok?
+11/09/25, 11.45 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+11/09/25, 12.24 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+11/09/25, 12.28 - Citra: tolong cek email dari HR ya
+11/09/25, 13.55 - Sekar: kenapa tombolnya jadi merah di production?
+11/09/25, 14.44 - Dimas: sebentar lagi selesai kok
+11/09/25, 15.10 - Dimas: siapa yang ubah config tanpa bilang?
+11/09/25, 15.13 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+11/09/25, 15.16 - Dimas: sebentar lagi selesai kok
+11/09/25, 15.22 - Fajar: makan di Padang yuk, kapan nih?
+11/09/25, 15.24 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+11/09/25, 15.38 - Dimas: jangan Jumat, aku capek
+11/09/25, 15.53 - Dimas: migrasi data selesai, tinggal verifikasi
+12/09/25, 09.57 - Fajar: oke bos
+12/09/25, 10.35 - Citra: jangan lupa isi timesheet sebelum Jumat
+12/09/25, 10.41 - Pak Hendra: Bagus. Lanjutkan.
+12/09/25, 10.44 - Dimas: sebentar lagi selesai kok
+12/09/25, 11.00 - Bayu: testing selesai, ada 3 isu minor
+12/09/25, 11.04 - Fajar: aku di kantor kok, cuma lagi di pantry
+12/09/25, 12.07 - Fajar: noted
+12/09/25, 12.31 - Sekar: warna biru yang mana lagi sih yang klien mau
+12/09/25, 12.37 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+12/09/25, 13.44 - Fajar: noted
+12/09/25, 13.48 - Bayu: testing selesai, ada 3 isu minor
+14/09/25, 10.53 - Dimas: lagi lembur nih, jangan ada yang ganggu
+14/09/25, 11.27 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+14/09/25, 12.11 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+14/09/25, 12.15 - Fajar: aku cek dulu ya
+15/09/25, 08.27 - Citra: tolong cek email dari HR ya
+15/09/25, 10.01 - Bayu: testing selesai, ada 3 isu minor
+15/09/25, 10.02 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+15/09/25, 10.04 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+15/09/25, 10.37 - Bayu: siap aku test ulang
+15/09/25, 11.00 - Dimas: siapa yang ubah config tanpa bilang?
+15/09/25, 12.18 - Dimas: udah aku fix, cek di staging
+15/09/25, 12.20 - Sekar: kenapa tombolnya jadi merah di production?
+15/09/25, 12.54 - Dimas: jangan Jumat, aku capek
+15/09/25, 12.57 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+15/09/25, 13.05 - Dimas: lagi lembur nih, jangan ada yang ganggu
+15/09/25, 13.12 - Bayu: regresi di fitur export, ketahuan kan
+15/09/25, 13.13 - Anton: klien baru tertarik nih
+15/09/25, 14.02 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+15/09/25, 14.05 - Bayu: siap aku test ulang
+15/09/25, 14.08 - Fajar: siap
+15/09/25, 14.20 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+15/09/25, 14.36 - Pak Hendra: Selamat pagi tim, semangat pagi!
+15/09/25, 14.37 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+15/09/25, 15.02 - Dimas: jangan Jumat, aku capek
+15/09/25, 16.18 - Fajar: siap
+15/09/25, 17.58 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+16/09/25, 10.02 - Dimas: migrasi data selesai, tinggal verifikasi
+16/09/25, 10.40 - Fajar: noted bang
+16/09/25, 10.40 - Fajar: aku di kantor kok, cuma lagi di pantry
+16/09/25, 10.43 - Dimas: siapa yang ubah config tanpa bilang?
+16/09/25, 10.57 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+16/09/25, 11.09 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+16/09/25, 11.11 - Dimas: deploy dulu ya, semoga aman
+16/09/25, 11.49 - Fajar: aku cek dulu ya
+16/09/25, 11.51 - Fajar: otw
+16/09/25, 12.09 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+16/09/25, 13.03 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+16/09/25, 13.07 - Sekar: desain halaman login sudah aku update di Figma
+17/09/25, 08.22 - Citra: jangan lupa isi timesheet sebelum Jumat
+17/09/25, 08.35 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+17/09/25, 10.01 - Dimas: sebentar lagi selesai kok
+17/09/25, 10.34 - Dimas: jangan Jumat, aku capek
+17/09/25, 10.49 - Dimas: udah aku fix, cek di staging
+17/09/25, 11.13 - Dimas: lagi lembur nih, jangan ada yang ganggu
+17/09/25, 12.09 - Bayu: tolong jangan bilang "works on my machine" lagi
+17/09/25, 13.26 - Bayu: regresi di fitur export, ketahuan kan
+17/09/25, 13.40 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+17/09/25, 13.42 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+18/09/25, 09.50 - Citra: tolong cek email dari HR ya
+18/09/25, 10.17 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+18/09/25, 11.31 - Fajar: makan di Padang yuk, kapan nih?
+18/09/25, 12.34 - Fajar: oke bos
+18/09/25, 12.37 - Sekar: font-nya sudah sesuai brand guideline kok
+18/09/25, 12.52 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+18/09/25, 13.15 - Bayu: siap aku test ulang
+18/09/25, 14.03 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+18/09/25, 14.04 - Fajar: noted
+18/09/25, 15.05 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+18/09/25, 15.47 - Dimas: deploy dulu ya, semoga aman
+18/09/25, 15.50 - Fajar: oke bos
+18/09/25, 15.56 - Citra: pengingat: absen jangan lupa ya
+18/09/25, 15.57 - Sekar: font-nya sudah sesuai brand guideline kok
+18/09/25, 16.05 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+18/09/25, 16.43 - Dimas: migrasi data selesai, tinggal verifikasi
+18/09/25, 17.31 - Sekar: warna biru yang mana lagi sih yang klien mau
+18/09/25, 17.34 - Sekar: desain halaman login sudah aku update di Figma
+19/09/25, 10.58 - Dimas: siapa yang ubah config tanpa bilang?
+19/09/25, 11.07 - Fajar: noted
+19/09/25, 12.07 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+19/09/25, 12.09 - Dimas: kok bisa jalan di laptopku ya
+19/09/25, 12.11 - Dimas: siapa yang ubah config tanpa bilang?
+19/09/25, 12.55 - Sekar: kenapa tombolnya jadi merah di production?
+19/09/25, 12.58 - Sekar: tolong kasih feedback sebelum jam 3 ya
+19/09/25, 13.28 - Dimas: migrasi data selesai, tinggal verifikasi
+19/09/25, 13.29 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+19/09/25, 14.11 - Bayu: tolong jangan bilang "works on my machine" lagi
+19/09/25, 14.13 - Dimas: sebentar lagi selesai kok
+19/09/25, 14.13 - Anton: noted
+19/09/25, 14.14 - Dimas: udah aku fix, cek di staging
+19/09/25, 14.14 - Dimas: udah aku fix, cek di staging
+19/09/25, 14.27 - Fajar: otw
+19/09/25, 14.28 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+19/09/25, 15.36 - Citra: jangan lupa isi timesheet sebelum Jumat
+19/09/25, 15.46 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+19/09/25, 15.50 - Pak Hendra: Selamat pagi tim, semangat pagi!
+21/09/25, 09.13 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+21/09/25, 09.15 - Bayu: testing selesai, ada 3 isu minor
+21/09/25, 09.22 - Fajar: aku di kantor kok, cuma lagi di pantry
+21/09/25, 10.42 - Dimas: kok bisa jalan di laptopku ya
+22/09/25, 09.48 - Fajar: aku cek dulu ya
+22/09/25, 09.52 - Fajar: wkwk iya bener
+22/09/25, 09.53 - Fajar: otw
+22/09/25, 09.54 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+22/09/25, 10.17 - Bayu: nemu bug lagi di halaman laporan
+22/09/25, 10.18 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+22/09/25, 10.21 - Sekar: tolong kasih feedback sebelum jam 3 ya
+22/09/25, 10.23 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+22/09/25, 10.33 - Citra: tolong cek email dari HR ya
+22/09/25, 11.15 - Citra: tolong cek email dari HR ya
+22/09/25, 12.22 - Bayu: regresi di fitur export, ketahuan kan
+22/09/25, 13.17 - Pak Hendra: Kenapa belum ada update dari kemarin?
+22/09/25, 13.48 - Dimas: siapa yang ubah config tanpa bilang?
+22/09/25, 13.49 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+22/09/25, 14.29 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+22/09/25, 15.58 - Dimas: lagi lembur nih, jangan ada yang ganggu
+23/09/25, 09.16 - Fajar: noted
+23/09/25, 09.19 - Bayu: nemu bug lagi di halaman laporan
+23/09/25, 09.23 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+23/09/25, 09.43 - Citra: pengingat: absen jangan lupa ya
+23/09/25, 09.44 - Sekar: desain halaman login sudah aku update di Figma
+23/09/25, 09.44 - Dimas: kok bisa jalan di laptopku ya
+23/09/25, 10.18 - Sekar: tolong kasih feedback sebelum jam 3 ya
+23/09/25, 11.04 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+23/09/25, 11.05 - Dimas: jangan Jumat, aku capek
+23/09/25, 11.10 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+23/09/25, 11.13 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+23/09/25, 11.14 - Fajar: otw
+23/09/25, 11.27 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+23/09/25, 12.38 - Bayu: nemu bug lagi di halaman laporan
+24/09/25, 09.01 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+24/09/25, 09.05 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+24/09/25, 09.09 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+24/09/25, 09.26 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+24/09/25, 09.28 - Fajar: makan di Padang yuk, kapan nih?
+24/09/25, 09.29 - Fajar: noted
+24/09/25, 09.30 - Sekar: tolong kasih feedback sebelum jam 3 ya
+24/09/25, 09.37 - Sekar: tolong kasih feedback sebelum jam 3 ya
+24/09/25, 10.02 - Dimas: kok bisa jalan di laptopku ya
+24/09/25, 10.41 - Citra: pengingat: absen jangan lupa ya
+24/09/25, 10.44 - Fajar: wkwk iya bener
+24/09/25, 11.32 - Citra: jangan lupa isi timesheet sebelum Jumat
+24/09/25, 11.34 - Citra: pengingat: absen jangan lupa ya
+24/09/25, 12.39 - Dimas: udah aku fix, cek di staging
+24/09/25, 12.41 - Dimas: siapa yang ubah config tanpa bilang?
+24/09/25, 13.57 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+24/09/25, 14.26 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+24/09/25, 15.44 - Bayu: siap aku test ulang
+24/09/25, 15.50 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+24/09/25, 15.53 - Dimas: siapa yang ubah config tanpa bilang?
+25/09/25, 10.45 - Dimas: deploy dulu ya, semoga aman
+25/09/25, 11.16 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+25/09/25, 12.06 - Fajar: wkwk iya bener
+25/09/25, 12.09 - Dimas: lagi lembur nih, jangan ada yang ganggu
+25/09/25, 13.19 - Fajar: aku cek dulu ya
+25/09/25, 13.50 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+25/09/25, 14.31 - Pak Hendra: Kenapa belum ada update dari kemarin?
+25/09/25, 15.23 - Dimas: udah aku fix, cek di staging
+25/09/25, 15.27 - Fajar: noted
+25/09/25, 15.30 - Sekar: desain halaman login sudah aku update di Figma
+25/09/25, 15.32 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+25/09/25, 16.03 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+25/09/25, 16.10 - Fajar: siap
+25/09/25, 16.51 - Dimas: lagi lembur nih, jangan ada yang ganggu
+25/09/25, 16.54 - Fajar: makan di Padang yuk, kapan nih?
+25/09/25, 16.58 - Dimas: siapa yang ubah config tanpa bilang?
+25/09/25, 17.22 - Citra: pengingat: absen jangan lupa ya
+25/09/25, 17.25 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+25/09/25, 17.29 - Bayu: nemu bug lagi di halaman laporan
+26/09/25, 08.36 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+26/09/25, 08.48 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+26/09/25, 10.02 - Dimas: jangan Jumat, aku capek
+26/09/25, 11.22 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+26/09/25, 11.23 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+26/09/25, 11.49 - Dimas: siapa yang ubah config tanpa bilang?
+26/09/25, 12.25 - Dimas: deploy dulu ya, semoga aman
+26/09/25, 13.11 - Bayu: siap aku test ulang
+26/09/25, 14.51 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+26/09/25, 15.49 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+26/09/25, 16.07 - Sekar: kenapa tombolnya jadi merah di production?
+26/09/25, 16.11 - Pak Hendra: Besok klien datang, pastikan semua beres
+26/09/25, 16.34 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+26/09/25, 16.37 - Dimas: jangan Jumat, aku capek
+26/09/25, 16.48 - Pak Hendra: Saya tidak mau tahu, Jumat harus naik
+26/09/25, 17.28 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+28/09/25, 08.18 - Citra: tolong cek email dari HR ya
+28/09/25, 09.44 - Fajar: wkwk iya bener
+28/09/25, 09.47 - Pak Hendra: Besok klien datang, pastikan semua beres
+28/09/25, 10.34 - Fajar: otw
+28/09/25, 10.35 - Fajar: makan di Padang yuk, kapan nih?
+29/09/25, 10.04 - Dimas: kok bisa jalan di laptopku ya
+29/09/25, 10.35 - Sekar: desain halaman login sudah aku update di Figma
+29/09/25, 10.38 - Bayu: nemu bug lagi di halaman laporan
+29/09/25, 10.40 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+29/09/25, 11.23 - Citra: jangan lupa isi timesheet sebelum Jumat
+29/09/25, 12.02 - Sekar: desain halaman login sudah aku update di Figma
+29/09/25, 12.06 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+29/09/25, 12.22 - Fajar: makan di Padang yuk, kapan nih?
+30/09/25, 08.11 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+30/09/25, 10.41 - Dimas: deploy dulu ya, semoga aman
+30/09/25, 11.11 - Dimas: kok bisa jalan di laptopku ya
+30/09/25, 11.11 - Dimas: jangan Jumat, aku capek
+30/09/25, 11.14 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+30/09/25, 11.14 - Fajar: noted
+30/09/25, 12.41 - Dimas: kok bisa jalan di laptopku ya
+30/09/25, 13.05 - Citra: jangan lupa isi timesheet sebelum Jumat
+30/09/25, 13.18 - Fajar: wkwk iya bener
+30/09/25, 13.28 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+30/09/25, 13.33 - Dimas: lagi lembur nih, jangan ada yang ganggu
+30/09/25, 13.47 - Fajar: otw
+30/09/25, 14.38 - Fajar: siap
+30/09/25, 15.17 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+30/09/25, 15.33 - Citra: tolong cek email dari HR ya
+30/09/25, 15.34 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+30/09/25, 16.04 - Dimas: migrasi data selesai, tinggal verifikasi
+30/09/25, 17.14 - Dimas: siapa yang ubah config tanpa bilang?
+01/10/25, 09.24 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+01/10/25, 09.25 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+01/10/25, 10.33 - Fajar: noted
+01/10/25, 10.34 - Dimas: siapa yang ubah config tanpa bilang?
+01/10/25, 11.22 - Dimas: migrasi data selesai, tinggal verifikasi
+01/10/25, 11.45 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+01/10/25, 11.47 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+01/10/25, 11.56 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+01/10/25, 11.57 - Sekar: tolong kasih feedback sebelum jam 3 ya
+01/10/25, 12.03 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+01/10/25, 12.25 - Bayu: tolong jangan bilang "works on my machine" lagi
+01/10/25, 12.29 - Fajar: oke bos
+01/10/25, 13.13 - Dimas: migrasi data selesai, tinggal verifikasi
+01/10/25, 14.07 - Dimas: udah aku fix, cek di staging
+01/10/25, 14.10 - Bayu: nemu bug lagi di halaman laporan
+01/10/25, 15.39 - Dimas: jangan Jumat, aku capek
+02/10/25, 10.08 - Dimas: sebentar lagi selesai kok
+02/10/25, 10.26 - Pak Hendra: Besok klien datang, pastikan semua beres
+02/10/25, 10.30 - Dimas: kok bisa jalan di laptopku ya
+02/10/25, 10.38 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+02/10/25, 10.47 - Pak Hendra: Kenapa belum ada update dari kemarin?
+02/10/25, 11.44 - Citra: ada rencana outing bulan depan, tolong isi polling
+02/10/25, 11.45 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+02/10/25, 11.47 - Dimas: jangan Jumat, aku capek
+02/10/25, 12.30 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+02/10/25, 12.49 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+02/10/25, 12.56 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+02/10/25, 13.00 - Fajar: wkwk iya bener
+02/10/25, 13.19 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+02/10/25, 13.53 - Fajar: siap
+02/10/25, 14.16 - Dimas: jangan Jumat, aku capek
+02/10/25, 14.18 - Fajar: noted bang
+03/10/25, 10.37 - Dimas: migrasi data selesai, tinggal verifikasi
+03/10/25, 10.39 - Bayu: tolong jangan bilang "works on my machine" lagi
+03/10/25, 11.35 - Fajar: wkwk iya bener
+03/10/25, 11.37 - Dimas: lagi lembur nih, jangan ada yang ganggu
+03/10/25, 12.05 - Dimas: siapa yang ubah config tanpa bilang?
+03/10/25, 12.08 - Dimas: udah aku fix, cek di staging
+03/10/25, 12.26 - Sekar: kenapa tombolnya jadi merah di production?
+03/10/25, 12.50 - Dimas: siapa yang ubah config tanpa bilang?
+03/10/25, 13.09 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+03/10/25, 13.11 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+03/10/25, 13.11 - Dimas: deploy dulu ya, semoga aman
+03/10/25, 13.35 - Fajar: siap
+06/10/25, 10.00 - Citra: jangan lupa isi timesheet sebelum Jumat
+06/10/25, 10.01 - Anton: klien baru tertarik nih
+06/10/25, 10.05 - Citra: pengingat: absen jangan lupa ya
+06/10/25, 10.30 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+06/10/25, 11.00 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+06/10/25, 11.06 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+06/10/25, 11.24 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+06/10/25, 11.26 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+06/10/25, 11.36 - Dimas: udah aku fix, cek di staging
+06/10/25, 11.37 - Fajar: noted bang
+06/10/25, 11.37 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+06/10/25, 11.38 - Bayu: testing selesai, ada 3 isu minor
+06/10/25, 12.03 - Fajar: aku cek dulu ya
+07/10/25, 10.09 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+07/10/25, 10.22 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+07/10/25, 10.23 - Fajar: siap
+07/10/25, 10.40 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+07/10/25, 10.44 - Dimas: udah aku fix, cek di staging
+07/10/25, 10.47 - Dimas: migrasi data selesai, tinggal verifikasi
+07/10/25, 10.49 - Fajar: oke bos
+07/10/25, 11.02 - Bayu: nemu bug lagi di halaman laporan
+07/10/25, 12.15 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+07/10/25, 13.50 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+07/10/25, 14.49 - Dimas: kok bisa jalan di laptopku ya
+07/10/25, 14.51 - Bayu: siap aku test ulang
+07/10/25, 15.01 - Dimas: lagi lembur nih, jangan ada yang ganggu
+07/10/25, 15.35 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+07/10/25, 16.18 - Dimas: jangan Jumat, aku capek
+07/10/25, 16.39 - Anton: kita bisa janji fitur itu kan?
+08/10/25, 09.25 - Sekar: tolong kasih feedback sebelum jam 3 ya
+08/10/25, 10.09 - Pak Hendra: Besok klien datang, pastikan semua beres
+08/10/25, 10.11 - Bayu: regresi di fitur export, ketahuan kan
+08/10/25, 10.26 - Dimas: sebentar lagi selesai kok
+08/10/25, 11.27 - Bayu: nemu bug lagi di halaman laporan
+08/10/25, 12.07 - Fajar: otw
+08/10/25, 12.12 - Bayu: regresi di fitur export, ketahuan kan
+08/10/25, 12.13 - Dimas: siapa yang ubah config tanpa bilang?
+08/10/25, 12.58 - Dimas: jangan Jumat, aku capek
+08/10/25, 13.07 - Pak Hendra: Kenapa belum ada update dari kemarin?
+08/10/25, 14.10 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+08/10/25, 14.14 - Bayu: siap aku test ulang
+08/10/25, 14.37 - Bayu: siap aku test ulang
+08/10/25, 14.42 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+09/10/25, 09.07 - Fajar: noted bang
+09/10/25, 09.21 - Pak Hendra: Bagus. Lanjutkan.
+09/10/25, 09.54 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+09/10/25, 09.55 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+09/10/25, 10.18 - Pak Hendra: Kenapa belum ada update dari kemarin?
+09/10/25, 10.22 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+09/10/25, 11.11 - Citra: tolong cek email dari HR ya
+09/10/25, 11.19 - Fajar: noted
+10/10/25, 08.26 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+10/10/25, 09.30 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+10/10/25, 09.32 - Dimas: lagi lembur nih, jangan ada yang ganggu
+10/10/25, 10.43 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+10/10/25, 11.58 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+10/10/25, 12.14 - Dimas: kok bisa jalan di laptopku ya
+10/10/25, 12.17 - Bayu: testing selesai, ada 3 isu minor
+10/10/25, 12.45 - Sekar: tolong kasih feedback sebelum jam 3 ya
+10/10/25, 13.20 - Sekar: desain halaman login sudah aku update di Figma
+10/10/25, 13.21 - Fajar: wkwk iya bener
+10/10/25, 13.25 - Dimas: jangan Jumat, aku capek
+10/10/25, 14.12 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+10/10/25, 14.13 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+10/10/25, 15.37 - Pak Hendra: Kenapa belum ada update dari kemarin?
+10/10/25, 16.20 - Dimas: jangan Jumat, aku capek
+10/10/25, 16.23 - Bayu: regresi di fitur export, ketahuan kan
+13/10/25, 09.12 - Fajar: noted bang
+13/10/25, 10.27 - Citra: tolong cek email dari HR ya
+13/10/25, 10.44 - Citra: pengingat: absen jangan lupa ya
+13/10/25, 11.10 - Fajar: oke bos
+13/10/25, 11.53 - Fajar: aku cek dulu ya
+13/10/25, 11.54 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+13/10/25, 12.06 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+13/10/25, 12.08 - Dimas: kok bisa jalan di laptopku ya
+13/10/25, 12.35 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+13/10/25, 12.38 - Dimas: migrasi data selesai, tinggal verifikasi
+13/10/25, 12.43 - Dimas: kok bisa jalan di laptopku ya
+13/10/25, 13.01 - Sekar: kenapa tombolnya jadi merah di production?
+13/10/25, 13.01 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+13/10/25, 13.03 - Dimas: siapa yang ubah config tanpa bilang?
+13/10/25, 13.14 - Bayu: regresi di fitur export, ketahuan kan
+13/10/25, 13.31 - Sekar: kenapa tombolnya jadi merah di production?
+13/10/25, 13.35 - Dimas: siapa yang ubah config tanpa bilang?
+14/10/25, 09.07 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+14/10/25, 09.11 - Dimas: migrasi data selesai, tinggal verifikasi
+14/10/25, 10.07 - Anton: klien baru tertarik nih
+14/10/25, 10.10 - Dimas: kok bisa jalan di laptopku ya
+14/10/25, 10.25 - Anton: noted
+14/10/25, 10.27 - Fajar: wkwk iya bener
+14/10/25, 10.45 - Dimas: lagi lembur nih, jangan ada yang ganggu
+14/10/25, 10.56 - Fajar: aku cek dulu ya
+14/10/25, 11.00 - Anton: siapa bisa bantu demo besok?
+14/10/25, 11.19 - Pak Hendra: Selamat pagi tim, semangat pagi!
+14/10/25, 11.29 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+14/10/25, 11.53 - Anton: kita bisa janji fitur itu kan?
+14/10/25, 11.58 - Dimas: lagi lembur nih, jangan ada yang ganggu
+14/10/25, 12.21 - Dimas: siapa yang ubah config tanpa bilang?
+14/10/25, 13.16 - Fajar: oke bos
+14/10/25, 13.31 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+14/10/25, 13.35 - Anton: klien baru tertarik nih
+15/10/25, 09.14 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+15/10/25, 10.00 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+15/10/25, 10.01 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+15/10/25, 10.25 - Citra: pengingat: absen jangan lupa ya
+15/10/25, 11.34 - Fajar: noted bang
+15/10/25, 11.54 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+16/10/25, 09.11 - Bayu: regresi di fitur export, ketahuan kan
+16/10/25, 10.07 - Bayu: siap aku test ulang
+16/10/25, 10.47 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+16/10/25, 10.49 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+16/10/25, 11.04 - Sekar: kenapa tombolnya jadi merah di production?
+16/10/25, 11.07 - Dimas: siapa yang ubah config tanpa bilang?
+16/10/25, 12.33 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+16/10/25, 12.36 - Sekar: warna biru yang mana lagi sih yang klien mau
+17/10/25, 08.07 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+17/10/25, 10.01 - Fajar: aku cek dulu ya
+17/10/25, 10.28 - Dimas: sebentar lagi selesai kok
+17/10/25, 10.29 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+17/10/25, 10.30 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+17/10/25, 10.30 - Sekar: font-nya sudah sesuai brand guideline kok
+17/10/25, 10.35 - Fajar: otw
+17/10/25, 11.16 - Dimas: sebentar lagi selesai kok
+17/10/25, 11.25 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+17/10/25, 12.05 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+17/10/25, 12.20 - Dimas: deploy dulu ya, semoga aman
+17/10/25, 13.41 - Dimas: sebentar lagi selesai kok
+17/10/25, 13.42 - Dimas: migrasi data selesai, tinggal verifikasi
+17/10/25, 13.44 - Fajar: noted
+17/10/25, 13.45 - Sekar: desain halaman login sudah aku update di Figma
+20/10/25, 08.42 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+20/10/25, 08.43 - Pak Hendra: Selamat pagi tim, semangat pagi!
+20/10/25, 09.20 - Bayu: regresi di fitur export, ketahuan kan
+20/10/25, 10.13 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+20/10/25, 10.14 - Bayu: tolong jangan bilang "works on my machine" lagi
+20/10/25, 11.04 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+20/10/25, 12.00 - Sekar: font-nya sudah sesuai brand guideline kok
+20/10/25, 12.15 - Sekar: warna biru yang mana lagi sih yang klien mau
+20/10/25, 12.36 - Bayu: regresi di fitur export, ketahuan kan
+20/10/25, 12.49 - Fajar: wkwk iya bener
+20/10/25, 12.53 - Bayu: nemu bug lagi di halaman laporan
+21/10/25, 08.10 - Citra: pengingat: absen jangan lupa ya
+21/10/25, 10.24 - Dimas: deploy dulu ya, semoga aman
+21/10/25, 10.27 - Dimas: migrasi data selesai, tinggal verifikasi
+21/10/25, 11.13 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+21/10/25, 11.15 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+21/10/25, 11.39 - Bayu: regresi di fitur export, ketahuan kan
+21/10/25, 11.42 - Bayu: tolong jangan bilang "works on my machine" lagi
+21/10/25, 11.45 - Dimas: deploy dulu ya, semoga aman
+21/10/25, 12.52 - Pak Hendra: Bagus. Lanjutkan.
+21/10/25, 13.09 - Fajar: aku di kantor kok, cuma lagi di pantry
+21/10/25, 14.44 - Fajar: siap
+21/10/25, 14.52 - Dimas: deploy dulu ya, semoga aman
+21/10/25, 15.06 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+21/10/25, 15.09 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+21/10/25, 15.29 - Fajar: aku cek dulu ya
+21/10/25, 15.33 - Dimas: migrasi data selesai, tinggal verifikasi
+21/10/25, 15.55 - Fajar: oke bos
+22/10/25, 10.52 - Dimas: jangan Jumat, aku capek
+22/10/25, 11.01 - Sekar: kenapa tombolnya jadi merah di production?
+22/10/25, 11.04 - Sekar: desain halaman login sudah aku update di Figma
+22/10/25, 12.07 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+22/10/25, 13.12 - Sekar: font-nya sudah sesuai brand guideline kok
+22/10/25, 13.15 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+22/10/25, 13.18 - Bayu: nemu bug lagi di halaman laporan
+22/10/25, 13.29 - Citra: jangan lupa isi timesheet sebelum Jumat
+22/10/25, 13.30 - Sekar: warna biru yang mana lagi sih yang klien mau
+22/10/25, 13.42 - Dimas: deploy dulu ya, semoga aman
+22/10/25, 13.43 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+22/10/25, 13.54 - Dimas: deploy dulu ya, semoga aman
+22/10/25, 13.58 - Fajar: noted
+22/10/25, 14.35 - Dimas: kok bisa jalan di laptopku ya
+22/10/25, 15.04 - Sekar: kenapa tombolnya jadi merah di production?
+22/10/25, 15.08 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+22/10/25, 16.20 - Fajar: aku cek dulu ya
+23/10/25, 09.29 - Fajar: aku cek dulu ya
+23/10/25, 10.01 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+23/10/25, 10.03 - Dimas: deploy dulu ya, semoga aman
+23/10/25, 10.06 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+23/10/25, 10.10 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+23/10/25, 10.47 - Fajar: makan di Padang yuk, kapan nih?
+23/10/25, 11.05 - Pak Hendra: Bagus. Lanjutkan.
+23/10/25, 11.08 - Dimas: deploy dulu ya, semoga aman
+23/10/25, 11.12 - Anton: kita bisa janji fitur itu kan?
+23/10/25, 11.43 - Sekar: warna biru yang mana lagi sih yang klien mau
+23/10/25, 11.53 - Dimas: deploy dulu ya, semoga aman
+23/10/25, 11.54 - Bayu: regresi di fitur export, ketahuan kan
+23/10/25, 12.11 - Fajar: noted
+23/10/25, 12.56 - Pak Hendra: Bagus. Lanjutkan.
+24/10/25, 09.45 - Bayu: nemu bug lagi di halaman laporan
+24/10/25, 10.39 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+24/10/25, 10.56 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+24/10/25, 10.57 - Fajar: makan di Padang yuk, kapan nih?
+24/10/25, 11.06 - Fajar: aku cek dulu ya
+24/10/25, 11.17 - Dimas: udah aku fix, cek di staging
+24/10/25, 11.19 - Sekar: font-nya sudah sesuai brand guideline kok
+24/10/25, 11.46 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+24/10/25, 12.08 - Dimas: sebentar lagi selesai kok
+24/10/25, 12.14 - Bayu: regresi di fitur export, ketahuan kan
+24/10/25, 12.41 - Pak Hendra: Besok klien datang, pastikan semua beres
+24/10/25, 13.27 - Bayu: regresi di fitur export, ketahuan kan
+24/10/25, 13.43 - Fajar: siap
+24/10/25, 13.45 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+24/10/25, 13.55 - Fajar: oke bos
+24/10/25, 13.58 - Fajar: noted
+25/10/25, 09.16 - Fajar: aku cek dulu ya
+25/10/25, 10.50 - Sekar: font-nya sudah sesuai brand guideline kok
+25/10/25, 10.51 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+25/10/25, 10.54 - Dimas: sebentar lagi selesai kok
+27/10/25, 08.44 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+27/10/25, 09.12 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+27/10/25, 10.21 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+27/10/25, 10.24 - Dimas: migrasi data selesai, tinggal verifikasi
+27/10/25, 10.27 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+27/10/25, 11.12 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+28/10/25, 09.11 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+28/10/25, 09.12 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+28/10/25, 09.18 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+28/10/25, 10.35 - Fajar: siap
+28/10/25, 10.56 - Dimas: deploy dulu ya, semoga aman
+28/10/25, 10.56 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+28/10/25, 10.59 - Dimas: siapa yang ubah config tanpa bilang?
+28/10/25, 11.34 - Anton: siapa bisa bantu demo besok?
+28/10/25, 12.42 - Fajar: noted bang
+28/10/25, 13.38 - Bayu: testing selesai, ada 3 isu minor
+28/10/25, 13.38 - Fajar: siap
+28/10/25, 14.05 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+28/10/25, 15.12 - Citra: pengingat: absen jangan lupa ya
+28/10/25, 16.17 - Fajar: siap
+28/10/25, 16.19 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+28/10/25, 16.47 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+28/10/25, 17.01 - Fajar: oke bos
+29/10/25, 09.25 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+29/10/25, 10.42 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+29/10/25, 11.14 - Sekar: tolong kasih feedback sebelum jam 3 ya
+29/10/25, 12.33 - Dimas: deploy dulu ya, semoga aman
+29/10/25, 12.42 - Citra: pengingat: absen jangan lupa ya
+29/10/25, 12.44 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+29/10/25, 13.53 - Anton: siapa bisa bantu demo besok?
+29/10/25, 13.56 - Bayu: regresi di fitur export, ketahuan kan
+29/10/25, 14.07 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+29/10/25, 14.34 - Fajar: otw
+29/10/25, 14.58 - Sekar: desain halaman login sudah aku update di Figma
+29/10/25, 15.50 - Dimas: lagi lembur nih, jangan ada yang ganggu
+29/10/25, 15.52 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+30/10/25, 09.29 - Fajar: noted bang
+30/10/25, 10.34 - Dimas: udah aku fix, cek di staging
+30/10/25, 10.36 - Fajar: aku cek dulu ya
+30/10/25, 11.17 - Dimas: lagi lembur nih, jangan ada yang ganggu
+30/10/25, 11.24 - Sekar: desain halaman login sudah aku update di Figma
+30/10/25, 12.22 - Fajar: makan di Padang yuk, kapan nih?
+30/10/25, 12.25 - Bayu: nemu bug lagi di halaman laporan
+30/10/25, 13.12 - Citra: tolong cek email dari HR ya
+30/10/25, 13.13 - Pak Hendra: Besok klien datang, pastikan semua beres
+30/10/25, 14.38 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+30/10/25, 14.39 - Dimas: jangan Jumat, aku capek
+31/10/25, 09.42 - Sekar: font-nya sudah sesuai brand guideline kok
+31/10/25, 10.21 - Sekar: kenapa tombolnya jadi merah di production?
+31/10/25, 11.13 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+31/10/25, 11.17 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+31/10/25, 12.58 - Fajar: noted
+31/10/25, 13.02 - Bayu: siap aku test ulang
+31/10/25, 14.20 - Anton: klien baru tertarik nih
+31/10/25, 14.24 - Dimas: siapa yang ubah config tanpa bilang?
+01/11/25, 09.46 - Fajar: otw
+01/11/25, 10.08 - Fajar: makan di Padang yuk, kapan nih?
+01/11/25, 10.50 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+01/11/25, 10.51 - Dimas: jangan Jumat, aku capek
+03/11/25, 08.43 - Citra: tolong cek email dari HR ya
+03/11/25, 09.49 - Sekar: kenapa tombolnya jadi merah di production?
+03/11/25, 09.50 - Fajar: otw
+03/11/25, 10.57 - Dimas: siapa yang ubah config tanpa bilang?
+03/11/25, 11.51 - Sekar: tolong kasih feedback sebelum jam 3 ya
+03/11/25, 12.43 - Dimas: migrasi data selesai, tinggal verifikasi
+03/11/25, 12.44 - Fajar: aku cek dulu ya
+03/11/25, 13.20 - Fajar: aku di kantor kok, cuma lagi di pantry
+03/11/25, 13.24 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+03/11/25, 14.33 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+03/11/25, 15.07 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+03/11/25, 15.11 - Pak Hendra: Kenapa belum ada update dari kemarin?
+03/11/25, 15.40 - Anton: klien baru tertarik nih
+04/11/25, 08.18 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+04/11/25, 08.27 - Citra: pengingat: absen jangan lupa ya
+04/11/25, 09.23 - Sekar: kenapa tombolnya jadi merah di production?
+04/11/25, 09.43 - Fajar: otw
+04/11/25, 09.46 - Dimas: kok bisa jalan di laptopku ya
+04/11/25, 09.58 - Citra: pengingat: absen jangan lupa ya
+04/11/25, 10.24 - Dimas: sebentar lagi selesai kok
+04/11/25, 10.26 - Citra: tolong cek email dari HR ya
+04/11/25, 11.19 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+04/11/25, 11.27 - Dimas: migrasi data selesai, tinggal verifikasi
+04/11/25, 11.31 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+04/11/25, 11.34 - Sekar: font-nya sudah sesuai brand guideline kok
+04/11/25, 12.06 - Fajar: siap
+04/11/25, 12.09 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+04/11/25, 13.00 - Anton: siapa bisa bantu demo besok?
+04/11/25, 13.24 - Dimas: jangan Jumat, aku capek
+04/11/25, 13.25 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+04/11/25, 13.29 - Dimas: deploy dulu ya, semoga aman
+04/11/25, 13.50 - Fajar: noted bang
+05/11/25, 10.03 - Dimas: lagi lembur nih, jangan ada yang ganggu
+05/11/25, 11.39 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+05/11/25, 11.42 - Bayu: tolong jangan bilang "works on my machine" lagi
+05/11/25, 12.00 - Fajar: noted bang
+05/11/25, 13.29 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+05/11/25, 13.33 - Pak Hendra: Saya tidak mau tahu, Jumat harus naik
+05/11/25, 14.52 - Bayu: nemu bug lagi di halaman laporan
+05/11/25, 14.55 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+05/11/25, 14.55 - Anton: kita bisa janji fitur itu kan?
+06/11/25, 09.29 - Sekar: warna biru yang mana lagi sih yang klien mau
+06/11/25, 09.47 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+06/11/25, 10.29 - Citra: pengingat: absen jangan lupa ya
+06/11/25, 10.32 - Bayu: tolong jangan bilang "works on my machine" lagi
+06/11/25, 11.22 - Dimas: lagi lembur nih, jangan ada yang ganggu
+06/11/25, 12.07 - Pak Hendra: Bagus. Lanjutkan.
+06/11/25, 13.38 - Fajar: aku cek dulu ya
+06/11/25, 14.01 - Dimas: lagi lembur nih, jangan ada yang ganggu
+06/11/25, 15.00 - Dimas: udah aku fix, cek di staging
+06/11/25, 15.14 - Sekar: kenapa tombolnya jadi merah di production?
+06/11/25, 16.58 - Fajar: siap
+06/11/25, 17.53 - Bayu: siap aku test ulang
+06/11/25, 17.54 - Pak Hendra: Selamat pagi tim, semangat pagi!
+06/11/25, 18.37 - Anton: noted
+06/11/25, 18.48 - Fajar: noted bang
+06/11/25, 18.50 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+07/11/25, 09.10 - Fajar: aku di kantor kok, cuma lagi di pantry
+07/11/25, 09.12 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+07/11/25, 09.39 - Bayu: regresi di fitur export, ketahuan kan
+07/11/25, 10.04 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+07/11/25, 10.07 - Fajar: aku cek dulu ya
+07/11/25, 11.41 - Fajar: oke bos
+07/11/25, 12.34 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+07/11/25, 12.36 - Bayu: tolong jangan bilang "works on my machine" lagi
+07/11/25, 12.55 - Bayu: tolong jangan bilang "works on my machine" lagi
+07/11/25, 13.11 - Fajar: aku cek dulu ya
+07/11/25, 13.14 - Bayu: nemu bug lagi di halaman laporan
+07/11/25, 13.42 - Pak Hendra: Besok klien datang, pastikan semua beres
+07/11/25, 13.45 - Fajar: aku cek dulu ya
+07/11/25, 13.46 - Pak Hendra: Kenapa belum ada update dari kemarin?
+07/11/25, 13.46 - Bayu: nemu bug lagi di halaman laporan
+07/11/25, 14.14 - Citra: jangan lupa isi timesheet sebelum Jumat
+07/11/25, 14.24 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+07/11/25, 15.35 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+10/11/25, 09.44 - Pak Hendra: Selamat pagi tim, semangat pagi!
+10/11/25, 09.47 - Dimas: deploy dulu ya, semoga aman
+10/11/25, 10.15 - Fajar: oke bos
+10/11/25, 10.53 - Bayu: regresi di fitur export, ketahuan kan
+10/11/25, 11.13 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+10/11/25, 11.31 - Anton: klien baru tertarik nih
+10/11/25, 11.54 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+10/11/25, 12.34 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+10/11/25, 12.36 - Dimas: kok bisa jalan di laptopku ya
+10/11/25, 13.47 - Citra: ada rencana outing bulan depan, tolong isi polling
+20/11/25, 09.03 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+20/11/25, 09.07 - Sekar: tolong kasih feedback sebelum jam 3 ya
+20/11/25, 09.10 - Bayu: testing selesai, ada 3 isu minor
+20/11/25, 09.55 - Fajar: noted
+20/11/25, 10.19 - Fajar: wkwk iya bener
+20/11/25, 11.57 - Fajar: aku cek dulu ya
+20/11/25, 12.17 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+20/11/25, 13.29 - Pak Hendra: Besok klien datang, pastikan semua beres
+21/11/25, 09.54 - Fajar: noted
+21/11/25, 09.56 - Fajar: oke bos
+21/11/25, 10.02 - Sekar: warna biru yang mana lagi sih yang klien mau
+21/11/25, 10.33 - Dimas: deploy dulu ya, semoga aman
+21/11/25, 11.11 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+21/11/25, 12.49 - Dimas: lagi lembur nih, jangan ada yang ganggu
+24/11/25, 09.26 - Sekar: tolong kasih feedback sebelum jam 3 ya
+24/11/25, 10.01 - Sekar: tolong kasih feedback sebelum jam 3 ya
+24/11/25, 11.06 - Sekar: desain halaman login sudah aku update di Figma
+24/11/25, 11.25 - Bayu: testing selesai, ada 3 isu minor
+24/11/25, 11.38 - Sekar: warna biru yang mana lagi sih yang klien mau
+24/11/25, 11.53 - Fajar: aku cek dulu ya
+24/11/25, 11.58 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+24/11/25, 12.50 - Fajar: siap
+25/11/25, 09.02 - Bayu: siap aku test ulang
+25/11/25, 09.17 - Fajar: oke bos
+25/11/25, 09.20 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+25/11/25, 10.38 - Dimas: lagi lembur nih, jangan ada yang ganggu
+25/11/25, 11.15 - Dimas: deploy dulu ya, semoga aman
+25/11/25, 12.07 - Dimas: deploy dulu ya, semoga aman
+26/11/25, 09.15 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+26/11/25, 09.35 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+26/11/25, 10.30 - Dimas: sebentar lagi selesai kok
+26/11/25, 11.16 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+26/11/25, 12.08 - Anton: noted
+26/11/25, 12.21 - Citra: ada rencana outing bulan depan, tolong isi polling
+26/11/25, 12.21 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+26/11/25, 12.23 - Fajar: oke bos
+26/11/25, 13.52 - Bayu: siap aku test ulang
+26/11/25, 13.53 - Citra: tolong cek email dari HR ya
+26/11/25, 14.04 - Fajar: otw
+26/11/25, 14.05 - Fajar: aku cek dulu ya
+26/11/25, 14.25 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+26/11/25, 14.28 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+26/11/25, 15.34 - Fajar: oke bos
+27/11/25, 09.45 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+27/11/25, 09.49 - Dimas: migrasi data selesai, tinggal verifikasi
+27/11/25, 09.57 - Bayu: regresi di fitur export, ketahuan kan
+27/11/25, 09.59 - Fajar: otw
+27/11/25, 10.49 - Dimas: sebentar lagi selesai kok
+27/11/25, 10.50 - Dimas: kok bisa jalan di laptopku ya
+27/11/25, 10.54 - Dimas: migrasi data selesai, tinggal verifikasi
+27/11/25, 11.43 - Sekar: warna biru yang mana lagi sih yang klien mau
+27/11/25, 12.08 - Citra: ada rencana outing bulan depan, tolong isi polling
+28/11/25, 10.23 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+28/11/25, 10.50 - Dimas: migrasi data selesai, tinggal verifikasi
+28/11/25, 10.57 - Dimas: deploy dulu ya, semoga aman
+28/11/25, 11.21 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+28/11/25, 11.24 - Fajar: noted
+28/11/25, 12.47 - Fajar: makan di Padang yuk, kapan nih?
+28/11/25, 13.54 - Bayu: siap aku test ulang
+28/11/25, 14.06 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+28/11/25, 14.07 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+28/11/25, 14.45 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+28/11/25, 15.08 - Sekar: desain halaman login sudah aku update di Figma
+28/11/25, 16.21 - Dimas: lagi lembur nih, jangan ada yang ganggu
+28/11/25, 17.13 - Bayu: siap aku test ulang
+28/11/25, 17.58 - Dimas: lagi lembur nih, jangan ada yang ganggu
+30/11/25, 09.56 - Bayu: siap aku test ulang
+30/11/25, 10.23 - Sekar: desain halaman login sudah aku update di Figma
+30/11/25, 11.04 - Bayu: siap aku test ulang
+01/12/25, 09.01 - Fajar: siap
+01/12/25, 09.09 - Sekar: warna biru yang mana lagi sih yang klien mau
+01/12/25, 09.19 - Pak Hendra: Selamat pagi tim, semangat pagi!
+01/12/25, 10.29 - Dimas: jangan Jumat, aku capek
+01/12/25, 10.33 - Sekar: desain halaman login sudah aku update di Figma
+01/12/25, 11.01 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+01/12/25, 11.03 - Pak Hendra: Kenapa belum ada update dari kemarin?
+01/12/25, 11.51 - Bayu: tolong jangan bilang "works on my machine" lagi
+01/12/25, 12.08 - Citra: ada rencana outing bulan depan, tolong isi polling
+01/12/25, 12.44 - Dimas: sebentar lagi selesai kok
+02/12/25, 10.17 - Dimas: lagi lembur nih, jangan ada yang ganggu
+02/12/25, 10.37 - Sekar: desain halaman login sudah aku update di Figma
+02/12/25, 11.32 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+02/12/25, 12.18 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+02/12/25, 13.43 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+03/12/25, 09.25 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+03/12/25, 09.41 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+03/12/25, 10.52 - Sekar: tolong kasih feedback sebelum jam 3 ya
+03/12/25, 11.29 - Dimas: siapa yang ubah config tanpa bilang?
+03/12/25, 12.02 - Bayu: tolong jangan bilang "works on my machine" lagi
+03/12/25, 13.07 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+03/12/25, 14.00 - Pak Hendra: Besok klien datang, pastikan semua beres
+03/12/25, 15.26 - Sekar: warna biru yang mana lagi sih yang klien mau
+03/12/25, 16.14 - Dimas: deploy dulu ya, semoga aman
+03/12/25, 17.03 - Fajar: makan di Padang yuk, kapan nih?
+03/12/25, 17.09 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+03/12/25, 17.11 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+03/12/25, 17.48 - Bayu: regresi di fitur export, ketahuan kan
+03/12/25, 17.51 - Bayu: siap aku test ulang
+03/12/25, 18.21 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+03/12/25, 18.32 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+03/12/25, 19.58 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+04/12/25, 09.28 - Fajar: oke bos
+04/12/25, 09.48 - Sekar: kenapa tombolnya jadi merah di production?
+04/12/25, 10.17 - Pak Hendra: Bagus. Lanjutkan.
+04/12/25, 10.18 - Dimas: sebentar lagi selesai kok
+04/12/25, 11.42 - Fajar: aku cek dulu ya
+04/12/25, 11.51 - Dimas: jangan Jumat, aku capek
+04/12/25, 11.53 - Fajar: aku di kantor kok, cuma lagi di pantry
+04/12/25, 11.54 - Pak Hendra: Selamat pagi tim, semangat pagi!
+04/12/25, 12.03 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+04/12/25, 12.04 - Pak Hendra: Besok klien datang, pastikan semua beres
+04/12/25, 12.08 - Fajar: noted
+04/12/25, 12.38 - Citra: jangan lupa isi timesheet sebelum Jumat
+04/12/25, 12.41 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+04/12/25, 13.23 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+04/12/25, 13.36 - Fajar: noted bang
+04/12/25, 13.39 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+04/12/25, 13.52 - Pak Hendra: Kenapa belum ada update dari kemarin?
+04/12/25, 13.53 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+04/12/25, 13.53 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+04/12/25, 13.55 - Sekar: warna biru yang mana lagi sih yang klien mau
+04/12/25, 14.19 - Citra: ada rencana outing bulan depan, tolong isi polling
+05/12/25, 09.02 - Bayu: siap aku test ulang
+05/12/25, 09.32 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+05/12/25, 10.48 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+05/12/25, 11.55 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+05/12/25, 11.56 - Citra: jangan lupa isi timesheet sebelum Jumat
+05/12/25, 12.11 - Fajar: noted bang
+05/12/25, 12.32 - Dimas: udah aku fix, cek di staging
+05/12/25, 12.36 - Dimas: migrasi data selesai, tinggal verifikasi
+05/12/25, 12.37 - Sekar: tolong kasih feedback sebelum jam 3 ya
+05/12/25, 12.58 - Citra: pengingat: absen jangan lupa ya
+05/12/25, 13.54 - Dimas: jangan Jumat, aku capek
+05/12/25, 14.16 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+05/12/25, 14.18 - Citra: jangan lupa isi timesheet sebelum Jumat
+05/12/25, 15.18 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+05/12/25, 15.20 - Fajar: noted bang
+05/12/25, 15.42 - Fajar: noted bang
+05/12/25, 16.43 - Fajar: siap
+05/12/25, 16.46 - Fajar: aku di kantor kok, cuma lagi di pantry
+06/12/25, 09.43 - Fajar: noted bang
+06/12/25, 10.15 - Dimas: deploy dulu ya, semoga aman
+06/12/25, 11.39 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+06/12/25, 11.41 - Citra: jangan lupa isi timesheet sebelum Jumat
+08/12/25, 09.01 - Citra: pengingat: absen jangan lupa ya
+08/12/25, 09.05 - Fajar: aku di kantor kok, cuma lagi di pantry
+08/12/25, 10.02 - Anton: noted
+08/12/25, 10.03 - Fajar: otw
+08/12/25, 10.04 - Sekar: warna biru yang mana lagi sih yang klien mau
+08/12/25, 11.57 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+08/12/25, 12.01 - Citra: pengingat: absen jangan lupa ya
+08/12/25, 12.33 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+08/12/25, 12.36 - Dimas: kok bisa jalan di laptopku ya
+08/12/25, 13.56 - Citra: ada rencana outing bulan depan, tolong isi polling
+08/12/25, 14.15 - Bayu: testing selesai, ada 3 isu minor
+08/12/25, 14.26 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+08/12/25, 15.19 - Sekar: tolong kasih feedback sebelum jam 3 ya
+08/12/25, 16.21 - Dimas: sebentar lagi selesai kok
+08/12/25, 16.23 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+08/12/25, 17.07 - Anton: noted
+08/12/25, 17.52 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+08/12/25, 17.56 - Fajar: aku cek dulu ya
+09/12/25, 10.09 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+09/12/25, 11.53 - Fajar: noted
+09/12/25, 12.16 - Bayu: regresi di fitur export, ketahuan kan
+09/12/25, 12.24 - Sekar: kenapa tombolnya jadi merah di production?
+09/12/25, 12.32 - Sekar: tolong kasih feedback sebelum jam 3 ya
+09/12/25, 13.50 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+09/12/25, 13.53 - Bayu: nemu bug lagi di halaman laporan
+09/12/25, 14.28 - Bayu: tolong jangan bilang "works on my machine" lagi
+09/12/25, 15.00 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+09/12/25, 15.03 - Fajar: aku cek dulu ya
+09/12/25, 15.04 - Sekar: font-nya sudah sesuai brand guideline kok
+09/12/25, 15.09 - Fajar: otw
+09/12/25, 15.37 - Dimas: migrasi data selesai, tinggal verifikasi
+09/12/25, 16.38 - Fajar: noted bang
+09/12/25, 17.01 - Dimas: lagi lembur nih, jangan ada yang ganggu
+09/12/25, 17.21 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+09/12/25, 17.31 - Bayu: nemu bug lagi di halaman laporan
+09/12/25, 17.35 - Citra: pengingat: absen jangan lupa ya
+10/12/25, 08.50 - Citra: pengingat: absen jangan lupa ya
+10/12/25, 09.54 - Fajar: noted bang
+10/12/25, 09.57 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+10/12/25, 09.58 - Citra: jangan lupa isi timesheet sebelum Jumat
+10/12/25, 09.59 - Sekar: font-nya sudah sesuai brand guideline kok
+10/12/25, 10.18 - Sekar: font-nya sudah sesuai brand guideline kok
+10/12/25, 10.18 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+10/12/25, 10.19 - Dimas: deploy dulu ya, semoga aman
+10/12/25, 10.32 - Citra: tolong cek email dari HR ya
+11/12/25, 09.05 - Bayu: siap aku test ulang
+11/12/25, 10.40 - Fajar: makan di Padang yuk, kapan nih?
+11/12/25, 11.20 - Anton: noted
+11/12/25, 11.34 - Fajar: aku di kantor kok, cuma lagi di pantry
+11/12/25, 11.57 - Bayu: tolong jangan bilang "works on my machine" lagi
+11/12/25, 12.00 - Pak Hendra: Saya tidak mau tahu, Jumat harus naik
+11/12/25, 12.31 - Fajar: wkwk iya bener
+11/12/25, 13.45 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+11/12/25, 13.48 - Dimas: siapa yang ubah config tanpa bilang?
+11/12/25, 14.02 - Bayu: regresi di fitur export, ketahuan kan
+11/12/25, 14.11 - Fajar: oke bos
+11/12/25, 14.34 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+11/12/25, 15.10 - Pak Hendra: Siapa yang bertanggung jawab di bagian ini?
+11/12/25, 15.27 - Citra: jangan lupa isi timesheet sebelum Jumat
+11/12/25, 15.42 - Bayu: tolong jangan bilang "works on my machine" lagi
+11/12/25, 15.56 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+12/12/25, 08.26 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+12/12/25, 09.05 - Sekar: desain halaman login sudah aku update di Figma
+12/12/25, 09.33 - Pak Hendra: Selamat pagi tim, semangat pagi!
+12/12/25, 10.36 - Pak Hendra: Selamat pagi tim, semangat pagi!
+12/12/25, 11.09 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+12/12/25, 11.14 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+12/12/25, 11.22 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+12/12/25, 11.41 - Fajar: noted
+12/12/25, 11.43 - Citra: jangan lupa isi timesheet sebelum Jumat
+12/12/25, 11.48 - Dimas: lagi lembur nih, jangan ada yang ganggu
+12/12/25, 12.13 - Dimas: lagi lembur nih, jangan ada yang ganggu
+12/12/25, 12.51 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+12/12/25, 12.52 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+12/12/25, 12.55 - Pak Hendra: Besok klien datang, pastikan semua beres
+12/12/25, 12.55 - Dimas: jangan Jumat, aku capek
+15/12/25, 09.39 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+15/12/25, 09.40 - Fajar: noted
+15/12/25, 09.44 - Dimas: kok bisa jalan di laptopku ya
+15/12/25, 10.43 - Pak Hendra: Selamat pagi tim, semangat pagi!
+15/12/25, 10.56 - Sekar: tolong kasih feedback sebelum jam 3 ya
+15/12/25, 10.58 - Fajar: aku cek dulu ya
+15/12/25, 11.20 - Dimas: siapa yang ubah config tanpa bilang?
+15/12/25, 11.30 - Bayu: regresi di fitur export, ketahuan kan
+15/12/25, 12.02 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+15/12/25, 13.09 - Dimas: sebentar lagi selesai kok
+15/12/25, 14.32 - Dimas: udah aku fix, cek di staging
+15/12/25, 15.54 - Fajar: aku di kantor kok, cuma lagi di pantry
+15/12/25, 16.08 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+15/12/25, 16.58 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+16/12/25, 10.15 - Dimas: sebentar lagi selesai kok
+16/12/25, 11.51 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+16/12/25, 12.07 - Fajar: noted
+16/12/25, 12.41 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+16/12/25, 12.56 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+16/12/25, 13.53 - Anton: siapa bisa bantu demo besok?
+16/12/25, 14.22 - Fajar: otw
+16/12/25, 14.25 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+16/12/25, 15.31 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+16/12/25, 16.55 - Dimas: lagi lembur nih, jangan ada yang ganggu
+16/12/25, 17.10 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+16/12/25, 17.49 - Fajar: noted
+16/12/25, 17.53 - Citra: ada rencana outing bulan depan, tolong isi polling
+16/12/25, 17.58 - Dimas: lagi lembur nih, jangan ada yang ganggu
+16/12/25, 18.45 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+17/12/25, 09.29 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+17/12/25, 09.33 - Fajar: wkwk iya bener
+17/12/25, 10.05 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+17/12/25, 10.27 - Bayu: tolong jangan bilang "works on my machine" lagi
+17/12/25, 10.29 - Fajar: aku cek dulu ya
+17/12/25, 10.37 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+17/12/25, 11.35 - Pak Hendra: Bagus. Lanjutkan.
+17/12/25, 11.37 - Fajar: aku cek dulu ya
+17/12/25, 12.25 - Pak Hendra: Bagus. Lanjutkan.
+17/12/25, 12.29 - Pak Hendra: Besok klien datang, pastikan semua beres
+17/12/25, 13.58 - Pak Hendra: Kenapa belum ada update dari kemarin?
+17/12/25, 14.30 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+17/12/25, 15.08 - Citra: tolong cek email dari HR ya
+17/12/25, 16.30 - Bayu: nemu bug lagi di halaman laporan
+17/12/25, 16.32 - Sekar: tolong kasih feedback sebelum jam 3 ya
+17/12/25, 16.42 - Bayu: siap aku test ulang
+17/12/25, 17.23 - Fajar: otw
+18/12/25, 09.40 - Sekar: warna biru yang mana lagi sih yang klien mau
+18/12/25, 09.50 - Sekar: kenapa tombolnya jadi merah di production?
+18/12/25, 09.53 - Fajar: noted bang
+18/12/25, 10.07 - Dimas: migrasi data selesai, tinggal verifikasi
+18/12/25, 11.33 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+18/12/25, 12.15 - Dimas: udah aku fix, cek di staging
+19/12/25, 10.30 - Dimas: lagi lembur nih, jangan ada yang ganggu
+19/12/25, 10.43 - Citra: jangan lupa isi timesheet sebelum Jumat
+19/12/25, 10.44 - Anton: klien baru tertarik nih
+19/12/25, 10.47 - Dimas: sebentar lagi selesai kok
+19/12/25, 10.48 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+19/12/25, 11.32 - Anton: siapa bisa bantu demo besok?
+19/12/25, 11.35 - Pak Hendra: Tolong dicek lagi, kemarin saya lihat masih error
+19/12/25, 12.32 - Sekar: kenapa tombolnya jadi merah di production?
+19/12/25, 12.36 - Dimas: kok bisa jalan di laptopku ya
+19/12/25, 12.47 - Mbak Rina: Tolong jangan deploy hari Jumat, please
+19/12/25, 13.09 - Pak Hendra: Besok klien datang, pastikan semua beres
+19/12/25, 13.24 - Dimas: lagi lembur nih, jangan ada yang ganggu
+19/12/25, 13.29 - Bayu: nemu bug lagi di halaman laporan
+19/12/25, 13.32 - Fajar: noted
+19/12/25, 14.18 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+19/12/25, 14.22 - Sekar: kenapa tombolnya jadi merah di production?
+19/12/25, 14.26 - Dimas: deploy dulu ya, semoga aman
+19/12/25, 14.28 - Fajar: aku cek dulu ya
+19/12/25, 15.11 - Mbak Rina: Guys, update progres Migrasi CRM hari ini ya
+19/12/25, 15.15 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+19/12/25, 15.22 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+19/12/25, 15.33 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+22/12/25, 10.15 - Dimas: migrasi data selesai, tinggal verifikasi
+22/12/25, 11.15 - Mbak Rina: Deadline mundur dua hari, tapi jangan senang dulu
+22/12/25, 11.36 - Fajar: noted bang
+22/12/25, 12.54 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+22/12/25, 13.10 - Sekar: aku sudah revisi tiga kali, ini yang keempat
+22/12/25, 13.28 - Bayu: testing selesai, ada 3 isu minor
+22/12/25, 13.30 - Dimas: siapa yang ubah config tanpa bilang?
+22/12/25, 13.55 - Fajar: makan di Padang yuk, kapan nih?
+23/12/25, 09.39 - Fajar: aku di kantor kok, cuma lagi di pantry
+23/12/25, 09.40 - Fajar: noted
+23/12/25, 09.47 - Pak Hendra: Bagus. Lanjutkan.
+23/12/25, 09.54 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+23/12/25, 10.36 - Pak Hendra: Besok klien datang, pastikan semua beres
+23/12/25, 11.31 - Dimas: kok bisa jalan di laptopku ya
+24/12/25, 10.20 - Dimas: udah aku fix, cek di staging
+24/12/25, 11.05 - Dimas: siapa yang ubah config tanpa bilang?
+24/12/25, 11.17 - Citra: ada rencana outing bulan depan, tolong isi polling
+24/12/25, 12.56 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+24/12/25, 13.54 - Sekar: desain halaman login sudah aku update di Figma
+24/12/25, 14.05 - Bayu: siap aku test ulang
+24/12/25, 14.14 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+24/12/25, 14.19 - Sekar: desain halaman login sudah aku update di Figma
+24/12/25, 14.22 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+24/12/25, 14.39 - Bayu: regresi di fitur export, ketahuan kan
+24/12/25, 14.43 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+24/12/25, 15.24 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+25/12/25, 10.21 - Dimas: kok bisa jalan di laptopku ya
+25/12/25, 11.33 - Dimas: udah aku fix, cek di staging
+25/12/25, 12.36 - Bayu: regresi di fitur export, ketahuan kan
+25/12/25, 13.44 - Citra: jangan lupa isi timesheet sebelum Jumat
+25/12/25, 14.46 - Fajar: aku di kantor kok, cuma lagi di pantry
+25/12/25, 14.49 - Mbak Rina: Siapa yang pegang ticket ini? Tolong tag dirimu sendiri
+25/12/25, 15.51 - Dimas: ini bug dari kemarin ternyata kurang satu titik koma
+25/12/25, 15.53 - Dimas: sebentar lagi selesai kok
+25/12/25, 15.54 - Mbak Rina: Klien minta revisi lagi, katanya tombolnya kurang biru
+25/12/25, 16.35 - Mbak Rina: Kita butuh keputusan hari ini, bukan minggu depan
+25/12/25, 16.38 - Mbak Rina: Notulen rapat sudah aku kirim, mohon dibaca bukan cuma di-noted
+25/12/25, 16.51 - Anton: noted
+26/12/25, 09.58 - Pak Hendra: Besok klien datang, pastikan semua beres
+26/12/25, 10.36 - Dimas: lagi lembur nih, jangan ada yang ganggu
+26/12/25, 11.53 - Fajar: aku cek dulu ya
+26/12/25, 11.58 - Dimas: deploy dulu ya, semoga aman
+26/12/25, 12.29 - Sekar: font-nya sudah sesuai brand guideline kok
+26/12/25, 12.38 - Bayu: siap aku test ulang
+26/12/25, 13.37 - Citra: selamat ulang tahun untuk Fajar! kue di pantry ya
+26/12/25, 14.41 - Mbak Rina: Aku follow up lagi ke PT Maju Jaya, mereka belum balas dari kemarin
+29/12/25, 08.11 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir
+29/12/25, 10.07 - Sekar: font-nya sudah sesuai brand guideline kok
+29/12/25, 10.40 - Dimas: migrasi data selesai, tinggal verifikasi
+29/12/25, 10.45 - Anton: kita bisa janji fitur itu kan?
+29/12/25, 10.49 - Pak Hendra: Gampang itu, tinggal dikerjakan saja
+29/12/25, 10.51 - Dimas: udah aku fix, cek di staging
+29/12/25, 11.06 - Dimas: siapa yang ubah config tanpa bilang?
+29/12/25, 11.08 - Sekar: font-nya sudah sesuai brand guideline kok
+29/12/25, 11.55 - Dimas: deploy dulu ya, semoga aman
+29/12/25, 12.29 - Pak Hendra: Rapat jam 4 ya, semua wajib hadir

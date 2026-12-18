@@ -1,0 +1,129 @@
+'use client'
+
+import Link from 'next/link'
+import { useState } from 'react'
+import { Button, ButtonLink } from '@/components/ui/Button'
+import type { PublicReport } from '@/lib/report/types'
+import { Blocks } from './Blocks'
+import { LockCard, StickyUnlockBar } from './LockCard'
+
+const PERSONA_NAME = { 'mas-topik': 'Mas Topik', 'mbak-gendis': 'Mbak Gendis' } as const
+
+interface Props {
+  report: PublicReport
+  onUnlocked: () => Promise<void>
+  onDelete: () => Promise<void>
+}
+
+export function ReportView({ report, onUnlocked, onDelete }: Props) {
+  const [isConfirmingDelete, setIsConfirmingDelete] = useState(false)
+  const [copied, setCopied] = useState(false)
+  const firstLocked = report.sections.find((s) => s.locked)
+  const intro = report.sections.find((s) => s.key === 'intro')
+  const body = report.sections.filter((s) => s.key !== 'intro')
+
+  async function copyLink(): Promise<void> {
+    await navigator.clipboard.writeText(window.location.href)
+    setCopied(true)
+  }
+
+  return (
+    <div className="ruled margin-line">
+      <main id="utama" className="mx-auto max-w-3xl px-5 pt-10 pb-32 pl-12 md:pl-24">
+        <header>
+          <p className="font-hand text-2xl text-pen">rapor dari {PERSONA_NAME[report.persona]}</p>
+          <div className="mt-2 flex flex-wrap items-start gap-4">
+            <h1 className="min-w-0 flex-1 basis-72 font-serif text-3xl leading-tight md:text-5xl">{report.title}</h1>
+            {report.grade && (
+              <span
+                aria-label={`Nilai keseluruhan ${report.grade}`}
+                className="-rotate-6 rounded-full border-4 border-ink px-5 py-1 font-hand text-6xl text-ink"
+              >
+                {report.grade}
+              </span>
+            )}
+          </div>
+          <p className="mt-3 text-sm text-pencil-soft">
+            {report.chatName ? `${report.chatName}, ` : ''}
+            {report.messageCount.toLocaleString('id-ID')} pesan, dibaca untuk {report.me}
+          </p>
+        </header>
+
+        {intro && (
+          <section className="mt-8" aria-label="Pembuka">
+            <Blocks blocks={intro.blocks} persona={report.persona} />
+          </section>
+        )}
+
+        {body.map((section) => (
+          <section key={section.position} className="mt-12" aria-labelledby={`s-${section.position}`}>
+            {section === firstLocked && <LockCard report={report} onUnlocked={onUnlocked} />}
+            <h2 id={`s-${section.position}`} className="font-serif text-3xl">
+              {section.title}
+            </h2>
+            {section.subtitle && <p className="mt-1 font-hand text-2xl text-pencil-soft">{section.subtitle}</p>}
+            {section.locked ? (
+              <div className="mt-4">
+                <p className="sr-only">Bagian ini terkunci. Buka laporan lengkap untuk membacanya.</p>
+                <Blocks blocks={section.blocks} persona={report.persona} locked />
+              </div>
+            ) : (
+              <div className="mt-4">
+                <Blocks blocks={section.blocks} persona={report.persona} />
+              </div>
+            )}
+          </section>
+        ))}
+
+        {report.nextIdeas.length > 0 && (
+          <aside className="mt-12 rounded-card border-2 border-pen bg-paper p-5" aria-labelledby="next-ideas">
+            <h2 id="next-ideas" className="font-serif text-2xl">
+              Laporan berikutnya
+            </h2>
+            <ul className="mt-3 list-disc space-y-2 pl-5">
+              {report.nextIdeas.map((idea) => (
+                <li key={idea}>{idea}</li>
+              ))}
+            </ul>
+          </aside>
+        )}
+
+        <footer className="mt-12 space-y-4 border-t-2 border-rule pt-6">
+          <p className="text-sm text-pencil-soft">
+            Laporan ini dibuat AI dari chat yang kamu unggah. Bukan konseling atau diagnosis. Disimpan sampai{' '}
+            {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+            .
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Button variant="secondary" type="button" onClick={() => void copyLink()}>
+              {copied ? 'Link tersalin' : 'Salin link laporan'}
+            </Button>
+            <ButtonLink href="/mulai" variant="secondary">
+              Coba chat lain
+            </ButtonLink>
+            {isConfirmingDelete ? (
+              <>
+                <Button variant="danger" type="button" onClick={() => void onDelete()}>
+                  Ya, hapus sekarang
+                </Button>
+                <Button variant="ghost" type="button" onClick={() => setIsConfirmingDelete(false)}>
+                  Batal
+                </Button>
+              </>
+            ) : (
+              <Button variant="danger" type="button" onClick={() => setIsConfirmingDelete(true)}>
+                Hapus laporan ini
+              </Button>
+            )}
+          </div>
+          <p className="text-sm">
+            <Link href="/privasi" className="text-pen-dark underline underline-offset-4">
+              Kebijakan privasi
+            </Link>
+          </p>
+        </footer>
+      </main>
+      {firstLocked && <StickyUnlockBar report={report} onUnlocked={onUnlocked} />}
+    </div>
+  )
+}
