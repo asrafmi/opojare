@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import { Button, ButtonLink } from '@/components/ui/Button'
+import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
 import type { PublicReport } from '@/lib/report/types'
 import { Blocks } from './Blocks'
 import { LockCard, StickyUnlockBar } from './LockCard'
@@ -31,7 +32,10 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
     <div className="ruled margin-line">
       <main id="utama" className="mx-auto max-w-3xl px-5 pt-10 pb-32 pl-12 md:pl-24">
         <header>
-          <p className="font-hand text-2xl text-pen">rapor dari {PERSONA_NAME[report.persona]}</p>
+          <div className="flex items-center gap-3">
+            <PersonaAvatar persona={report.persona} size={48} />
+            <p className="font-hand text-2xl text-pen">rapor dari {PERSONA_NAME[report.persona]}</p>
+          </div>
           <div className="mt-2 flex flex-wrap items-start gap-4">
             <h1 className="min-w-0 flex-1 basis-72 font-serif text-3xl leading-tight md:text-5xl">{report.title}</h1>
             {report.grade && (

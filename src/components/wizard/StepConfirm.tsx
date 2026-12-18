@@ -3,6 +3,7 @@
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 import { Button } from '@/components/ui/Button'
+import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
 import { cn } from '@/lib/cn'
 import { toWireMessages } from '@/lib/parser/participants'
 import { defaultPersonaFor, PERSONAS } from '@/lib/personas'
@@ -83,8 +84,11 @@ export function StepConfirm({ data, update, back }: StepProps) {
                   onChange={() => update({ persona: p.id })}
                   className="sr-only"
                 />
-                <span className="text-lg font-bold">{p.name}</span>
-                <span className="text-sm text-pencil-soft">{p.tagline}</span>
+                <span className="flex items-center gap-3">
+                  <PersonaAvatar persona={p.id} size={48} className={disabled ? 'grayscale' : undefined} />
+                  <span className="text-lg font-bold">{p.name}</span>
+                </span>
+                <span className="mt-2 text-sm text-pencil-soft">{p.tagline}</span>
                 {disabled && <span className="mt-1 text-sm font-semibold text-ink-dark">Hanya untuk chat berdua.</span>}
               </label>
             )

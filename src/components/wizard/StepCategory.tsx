@@ -1,6 +1,7 @@
 'use client'
 
 import { Button } from '@/components/ui/Button'
+import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
 import { cn } from '@/lib/cn'
 import { CATEGORIES, type StepProps } from './types'
 
@@ -37,9 +38,14 @@ export function StepCategory({ data, update, next }: StepProps) {
                   onChange={() => update({ category: c.id, ageConfirmed: false, persona: null })}
                   className="sr-only"
                 />
-                <span className="text-lg font-bold">{c.label}</span>
-                <span className="text-sm text-pencil-soft">{c.hint}</span>
-                <span className="mt-2 text-sm font-semibold text-pen-dark">Dibaca oleh {c.persona}</span>
+                <span className="flex items-center gap-3">
+                  <span className="flex min-w-0 flex-1 flex-col">
+                    <span className="text-lg font-bold">{c.label}</span>
+                    <span className="text-sm text-pencil-soft">{c.hint}</span>
+                    <span className="mt-2 text-sm font-semibold text-pen-dark">Dibaca oleh {c.persona}</span>
+                  </span>
+                  <PersonaAvatar persona={c.personaId} size={56} />
+                </span>
               </label>
             )
           })}

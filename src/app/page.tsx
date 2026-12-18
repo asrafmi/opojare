@@ -1,5 +1,7 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { ButtonLink } from '@/components/ui/Button'
+import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
 import { PERSONAS } from '@/lib/personas'
 
 const STEPS = [
@@ -19,10 +21,10 @@ const STEPS = [
 ]
 
 const COMING_SOON = [
-  { name: 'Bang Ojan', role: 'Tongkrongan' },
-  { name: 'Kak Sasa', role: 'Sahabat berdua' },
-  { name: 'Bude Sri', role: 'Keluarga' },
-]
+  { id: 'bang-ojan', name: 'Bang Ojan', role: 'Tongkrongan' },
+  { id: 'kak-sasa', name: 'Kak Sasa', role: 'Sahabat berdua' },
+  { id: 'bude-sri', name: 'Bude Sri', role: 'Keluarga' },
+] as const
 
 export default function HomePage() {
   return (
@@ -39,6 +41,20 @@ export default function HomePage() {
             <ButtonLink href="/mulai">Unggah chat WhatsApp</ButtonLink>
             <span className="text-sm text-pencil-soft">Gratis: Chat Wrapped dan awal rapor. Tanpa akun.</span>
           </div>
+          <figure className="mt-10 max-w-2xl rotate-1 rounded-card border-2 border-pen bg-paper p-2 pb-3 shadow-sm">
+            <Image
+              src="/landing/ngopi-bareng.jpg"
+              alt="Lima persona Opo Jare Liyane ngobrol sambil ngopi di teras: Bude Sri, Kak Sasa, Mas Topik, Mbak Gendis, dan Bang Ojan"
+              width={1200}
+              height={675}
+              preload
+              sizes="(min-width: 768px) 672px, 100vw"
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-2 px-1 font-hand text-2xl text-pen">
+              geng yang bakal membaca chatmu, sambil ngopi
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -58,21 +74,18 @@ export default function HomePage() {
       <section className="mx-auto max-w-4xl px-5 pb-14">
         <h2 className="font-serif text-3xl">Siapa yang membaca chatmu</h2>
         <p className="mt-2 text-pencil-soft">
-          Satu persona, satu bidang, satu cara membaca. Bukan sekadar ganti gaya bicara.
+          Tiap persona punya bidang dan cara bacanya sendiri, jadi isi laporannya ikut beda, bukan cuma gaya bicaranya.
         </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {Object.values(PERSONAS).map((p) => (
             <article key={p.id} className="rounded-card border-2 border-pen bg-paper p-5">
-              <div
-                aria-hidden="true"
-                className="flex size-14 items-center justify-center rounded-full border-2 border-pen bg-wash font-serif text-2xl text-pen-dark"
-              >
-                {p.name.split(' ')[1][0]}
-              </div>
+              <PersonaAvatar persona={p.id} size={80} />
               <h3 className="mt-3 font-serif text-2xl">{p.name}</h3>
               <p className="mt-1 text-pencil-soft">{p.tagline}</p>
               <p className="mt-3 text-sm font-semibold text-pen-dark">
-                {p.id === 'mas-topik' ? 'Grup kerja, tongkrongan, keluarga, sahabat' : 'Chat berdua yang romantis'}
+                {p.id === 'mas-topik'
+                  ? 'Cocok buat grup kantor, tongkrongan, keluarga, atau chat berdua sama sahabat.'
+                  : 'Cocok buat chat berdua yang romantis, entah sama pacar, gebetan, atau mantan.'}
               </p>
             </article>
           ))}
@@ -81,9 +94,12 @@ export default function HomePage() {
           {COMING_SOON.map((p) => (
             <li
               key={p.name}
-              className="rounded-lg border-2 border-dashed border-rule px-4 py-2 text-sm text-pencil-soft"
+              className="flex items-center gap-2 rounded-full border-2 border-dashed border-rule py-1.5 pr-4 pl-1.5 text-sm text-pencil-soft"
             >
-              <span className="font-semibold">{p.name}</span> ({p.role}), segera hadir
+              <PersonaAvatar persona={p.id} size={36} className="border-rule" />
+              <span>
+                <span className="font-semibold">{p.name}</span> ({p.role}), segera hadir
+              </span>
             </li>
           ))}
         </ul>
