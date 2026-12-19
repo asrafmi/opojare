@@ -30,10 +30,10 @@ export function StepParticipants({ data, update, next, back }: StepProps) {
 
   return (
     <div>
-      <h2 className="font-serif text-3xl">Cek pesertanya</h2>
+      <h2 className="font-serif text-3xl">Cek pesertanya duluuu</h2>
       <p className="mt-2 text-pencil-soft">
         {parsed.chatName ? `${parsed.chatName}: ` : ''}
-        {humanCount.toLocaleString('id-ID')} pesan, {from} sampai {to}. Terbaca {mergedCount} peserta.
+        {humanCount.toLocaleString('id-ID')} pesan, {from} sampai {to}. Ada {mergedCount} peserta yang kebacaa.
       </p>
 
       <div className="mt-5 overflow-x-auto rounded-card border-2 border-rule">
@@ -48,7 +48,7 @@ export function StepParticipants({ data, update, next, back }: StepProps) {
                 Pesan
               </th>
               <th scope="col" className="p-3">
-                Orang yang sama dengan
+                Orang yang sama kayak
               </th>
             </tr>
           </thead>
@@ -75,7 +75,7 @@ export function StepParticipants({ data, update, next, back }: StepProps) {
                       disabled={isTarget}
                       onChange={(e) => setMerge(p.name, e.target.value)}
                     >
-                      <option value="">Orang yang berbeda</option>
+                      <option value="">Orang yang beda</option>
                       {options.map((o) => (
                         <option key={o.name} value={o.name}>
                           {o.name}
@@ -90,22 +90,23 @@ export function StepParticipants({ data, update, next, back }: StepProps) {
         </table>
       </div>
       <p className="mt-2 text-sm text-pencil-soft">
-        Satu orang punya dua nama atau nomor? Gabungkan supaya hitungannya benar. Nomor tak tersimpan sudah disamarkan
-        jadi &quot;Nomor Misterius&quot;.
+        Satu orang punya dua nama atau nomorrr? Gabungin ajaa biar hitungannya benerrr. Nomor yang ngga ada di kontak udah
+        disamarin jadi &quot;Nomor Misterius&quot;, gituuu.
       </p>
 
       {mergedCount < 2 && (
         <p role="alert" className="mt-4 rounded-lg border-2 border-ink-dark p-3 text-ink-dark">
-          Chat ini hanya punya satu pengirim, jadi belum bisa dibaca. Pisahkan lagi gabungan nama atau unggah chat lain.
+          Chat ini cuma punya satu pengirim, jadi belum bisa dibacaaa. Pisahin lagi nama yang digabung, atau unggah chat yang
+          lainn yaaa.
         </p>
       )}
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Button variant="ghost" onClick={back} type="button">
-          Kembali
+          Kembalii
         </Button>
         <Button onClick={next} disabled={mergedCount < 2} type="button">
-          Lanjut
+          Lanjutt
         </Button>
       </div>
     </div>

@@ -13,7 +13,7 @@ export function parseInWorker(file: File): Promise<ParsedChat> {
     }
     worker.onerror = () => {
       worker.terminate()
-      reject(new Error('File ini tidak bisa dibaca. Coba export ulang chatnya dari WhatsApp.'))
+      reject(new Error('Filenya ngga bisa dibacaaa. Coba export ulang chatnya dari WhatsApp yaaa.'))
     }
     worker.postMessage(file)
   })

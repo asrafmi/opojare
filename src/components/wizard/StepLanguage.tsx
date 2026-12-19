@@ -6,8 +6,8 @@ import type { ReportLanguage } from '@/lib/types/chat'
 import type { StepProps } from './types'
 
 const OPTIONS: { id: ReportLanguage; label: string; hint: string }[] = [
-  { id: 'id', label: 'Bahasa Indonesia', hint: 'Bawaan. Gaya bicara persona paling pas di sini.' },
-  { id: 'en', label: 'English', hint: 'Laporan ditulis dalam bahasa Inggris.' },
+  { id: 'id', label: 'Bahasa Indonesia', hint: 'Pilihan bawaannn. Gaya ngomong persona paling pas di siniii.' },
+  { id: 'en', label: 'English', hint: 'Laporannya ditulis pakai bahasa Inggrisss.' },
 ]
 
 export function StepLanguage({ data, update, next, back }: StepProps) {
@@ -19,8 +19,8 @@ export function StepLanguage({ data, update, next, back }: StepProps) {
       }}
     >
       <fieldset>
-        <legend className="font-serif text-3xl">Bahasa laporan</legend>
-        <p className="mt-2 text-pencil-soft">Bahasa daerah menyusul nanti.</p>
+        <legend className="font-serif text-3xl">Laporannya pakai bahasa apaaa?</legend>
+        <p className="mt-2 text-pencil-soft">Bahasa daerah nyusul nanti yaaa.</p>
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
           {OPTIONS.map((o) => (
             <label
@@ -45,9 +45,9 @@ export function StepLanguage({ data, update, next, back }: StepProps) {
       </fieldset>
       <div className="mt-6 flex flex-wrap gap-3">
         <Button variant="ghost" onClick={back} type="button">
-          Kembali
+          Kembalii
         </Button>
-        <Button type="submit">Lihat Chat Wrapped</Button>
+        <Button type="submit">Lihat Chat Wrapped yukk</Button>
       </div>
     </form>
   )

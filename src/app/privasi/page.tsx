@@ -5,28 +5,28 @@ export const metadata: Metadata = { title: 'Privasi' }
 
 const ITEMS = [
   {
-    title: 'Apa yang terjadi di browsermu',
-    body: 'Zip chat dibuka dan dibaca di browser. Statistik Chat Wrapped dihitung di sana juga. Nomor HP, nomor rekening panjang, dan alamat email di dalam pesan disamarkan sebelum ada data yang dikirim.',
+    title: 'Yang terjadi di browser kamuuu',
+    body: 'Zip chat dibuka dan dibaca di browser. Statistik Chat Wrapped juga dihitung di sana. Nomor HP, nomor rekening yang panjang, dan alamat email di dalam pesan disamarin dulu sebelum ada data yang dikirimmm.',
   },
   {
-    title: 'Apa yang dikirim ke server',
-    body: 'Teks pesan yang sudah disamarkan, nama panggilan peserta yang kamu pilih, dan pilihanmu (jenis chat, bahasa). Foto, video, dan audio dari zip tidak pernah diunggah.',
+    title: 'Yang dikirim ke serverrr',
+    body: 'Teks pesan yang udah disamarin, nama panggilan peserta yang kamu pilih, dan pilihan kamu (jenis chat sama bahasa). Foto, video, dan audio dari zip ngga pernah diunggah yaaa.',
   },
   {
-    title: 'Penyedia model AI',
-    body: 'Untuk menulis laporan, teks chat dikirim ke API Anthropic. Kebijakan retensi dan pemakaian data oleh penyedia itu belum kami verifikasi untuk versi publik. Jangan unggah chat yang tidak ingin kamu bagikan dengan penyedia model.',
+    title: 'Penyedia model AIII',
+    body: 'Buat nulis laporan, teks chat dikirim ke API Anthropic. Kebijakan retensi dan pemakaian data dari penyedia itu belum kami verifikasi buat versi publik. Jadi jangan unggah chat yang ngga mau kamu bagiin ke penyedia model yaaa.',
   },
   {
-    title: 'Berapa lama disimpan',
-    body: 'Teks chat dihapus 24 jam setelah laporan selesai. Laporan disimpan 1 bulan lalu dihapus otomatis. Log server tidak memuat isi chat.',
+    title: 'Disimpen berapa lamaaa?',
+    body: 'Teks chat dihapus 24 jam setelah laporan selesaiii. Laporannya disimpen 1 bulan, terus dihapus otomatiss. Log server ngga memuat isi chattt.',
   },
   {
-    title: 'Tanpa akun, link adalah kunci',
-    body: 'Siapa pun yang memegang link laporan bisa membukanya. Link dibuat panjang dan tidak bisa ditebak, dan halaman tidak diindeks mesin pencari. Tombol "Hapus laporan ini" ada di setiap laporan.',
+    title: 'Tanpa akun, link itu kuncinyaaa',
+    body: 'Siapa pun yang pegang link laporan bisa bukaaa. Linknya dibuat panjang dan susah ditebak, dan halamannya ngga diindeks mesin pencarii. Tombol "Hapus laporan ini" ada di setiap laporannn.',
   },
   {
-    title: 'Chat orang lain',
-    body: 'Chat berisi pesan orang lain yang tidak ikut memberi izin. Unggah hanya chat yang kamu ikuti, dan pikirkan dulu sebelum membagikan laporannya.',
+    title: 'Soal chat orang laiinn',
+    body: 'Chat berisi pesan orang lain yang ngga ikut kasih izinnn. Unggah cuma chat yang kamu ikutin, dan pikirin dulu sebelum bagiin laporannyaaa.',
   },
 ]
 
@@ -34,9 +34,10 @@ export default function PrivacyPage() {
   return (
     <main id="utama" className="mx-auto max-w-2xl px-5 py-12">
       <p className="rounded-lg border-2 border-dashed border-ink-dark p-3 text-sm text-ink-dark">
-        Draf untuk prototype. Kajian hukum (UU PDP) belum dilakukan dan wajib selesai sebelum versi berbayar.
+        Ini masih draf buat prototype yaaa. Kajian hukumnya (UU PDP) belum dikerjain, dan wajib kelar sebelum versi
+        berbayarrr.
       </p>
-      <h1 className="mt-6 font-serif text-4xl">Privasi, apa adanya</h1>
+      <h1 className="mt-6 font-serif text-4xl">Soal privasi, jujur apa adanyaaa</h1>
       <div className="mt-6 space-y-6">
         {ITEMS.map((item) => (
           <section key={item.title}>
@@ -47,7 +48,7 @@ export default function PrivacyPage() {
       </div>
       <div className="mt-10">
         <ButtonLink href="/" variant="secondary">
-          Kembali ke beranda
+          Balik ke beranda yukk
         </ButtonLink>
       </div>
     </main>

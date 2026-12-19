@@ -16,7 +16,7 @@ import {
 
 const SCREENS = [
   { id: 'kalender', label: 'Hari demi hari', Component: CalendarScreen },
-  { id: 'siapa', label: 'Siapa bicara', Component: SpeakersScreen },
+  { id: 'siapa', label: 'Siapa ngomong', Component: SpeakersScreen },
   { id: 'ritme', label: 'Ritme', Component: RhythmScreen },
   { id: 'terpanjang', label: 'Pesan terpanjang', Component: LongestScreen },
   { id: 'awal', label: 'Awal mula', Component: BeginningScreen },
@@ -31,7 +31,7 @@ export function Wrapped({ stats, onDone, onBack }: { stats: WrappedStats; onDone
 
   return (
     <section aria-labelledby="wrapped-title">
-      <p className="font-hand text-2xl text-ink-dark">Chat Wrapped, gratis</p>
+      <p className="font-hand text-2xl text-ink-dark">Chat Wrapped, gratisss</p>
       <h2 id="wrapped-title" className="sr-only">
         Chat Wrapped
       </h2>
@@ -64,15 +64,15 @@ export function Wrapped({ stats, onDone, onBack }: { stats: WrappedStats; onDone
 
       <div className="mt-4 flex flex-wrap justify-between gap-3">
         <Button variant="ghost" type="button" onClick={index === 0 ? onBack : () => setIndex(index - 1)}>
-          {index === 0 ? 'Kembali' : 'Sebelumnya'}
+          {index === 0 ? 'Kembalii' : 'Sebelumnyaa'}
         </Button>
         {isLast ? (
           <Button type="button" onClick={onDone}>
-            Lihat laporan
+            Lihat laporannyaa
           </Button>
         ) : (
           <Button type="button" onClick={() => setIndex(index + 1)}>
-            Berikutnya
+            Berikutnyaa
           </Button>
         )}
       </div>

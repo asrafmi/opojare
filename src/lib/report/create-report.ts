@@ -21,22 +21,22 @@ export function sanitizePayload(payload: CreateReportPayload): CreateReportPaylo
   if (payload.category === 'romantis' && !payload.ageConfirmed) {
     throw new PayloadError(
       'age_unconfirmed',
-      'Untuk kategori romantis kamu perlu mengonfirmasi usia 18 tahun atau lebih.',
+      'Buat kategori romantis, kamu perlu konfirmasi dulu kalo udah 18 tahun atau lebih yaaa.',
     )
   }
   if (!payload.participants.includes(payload.me)) {
-    throw new PayloadError('me_missing', 'Tandai salah satu peserta sebagai "ini saya".')
+    throw new PayloadError('me_missing', 'Tandain salah satu peserta sebagai "ini aku" duluu yaaa.')
   }
   if (payload.persona === 'mbak-gendis' && payload.participants.length > 2) {
-    throw new PayloadError('persona_group', 'Mbak Gendis hanya membaca chat berdua. Coba pilih Mas Topik untuk grup.')
+    throw new PayloadError('persona_group', 'Mbak Gendis cuma baca chat berduaaa. Coba pilih Mas Topik buat grup yaaa.')
   }
   if (payload.messages.length > limits.maxMessages) {
-    throw new PayloadError('too_many_messages', `Chat ini terlalu panjang. Batas saat ini ${limits.maxMessages} pesan.`)
+    throw new PayloadError('too_many_messages', `Chat ini kepanjangan nihh. Batas saat ini ${limits.maxMessages} pesan yaaa.`)
   }
   if (payload.messages.length < limits.minMessages) {
     throw new PayloadError(
       'too_few_messages',
-      `Chat ini terlalu pendek untuk dibaca. Minimal ${limits.minMessages} pesan.`,
+      `Chat ini kependekan buat dibacaaa. Minimal ${limits.minMessages} pesan yaaa.`,
     )
   }
 
@@ -49,7 +49,7 @@ export function sanitizePayload(payload: CreateReportPayload): CreateReportPaylo
   const participants = payload.participants.map(rename)
   const messages = payload.messages.map((m): WireMessage => {
     const [ts, senderIndex, kind, text, media] = m
-    if (senderIndex >= participants.length) throw new PayloadError('bad_sender', 'Data chat tidak konsisten.')
+    if (senderIndex >= participants.length) throw new PayloadError('bad_sender', 'Data chatnya ngga konsisten nihhh.')
     const clean = kind === 'text' ? maskSensitiveText(text) : ''
     return media ? [ts, senderIndex, kind, clean, media] : [ts, senderIndex, kind, clean]
   })
@@ -67,7 +67,7 @@ export async function createReportFromPayload(raw: CreateReportPayload): Promise
   const payload = sanitizePayload(raw)
   const stats = computeStats(fromWireMessages(payload.participants, payload.messages))
   if (stats.people.length < 2)
-    throw new PayloadError('single_sender', 'Chat ini hanya punya satu pengirim, tidak bisa dianalisis.')
+    throw new PayloadError('single_sender', 'Chat ini cuma punya satu pengirim, jadi ngga bisa dianalisisss.')
   const { publicId } = await createReport({ payload, stats })
   return { publicId }
 }

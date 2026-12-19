@@ -6,17 +6,17 @@ import { PERSONAS } from '@/lib/personas'
 
 const STEPS = [
   {
-    title: 'Pilih jenis chat',
-    body: 'Kerja, tongkrongan, keluarga, sahabat, atau urusan hati. Persona yang cocok dipilihkan.',
+    title: 'Pilih dulu chatnyaaa',
+    body: 'Grup teman atau chat romantiss, bebas aja. Nanti kami pilihin persona yang paling cocok buat bacainnyaaa.',
   },
   {
-    title: 'Unggah export WhatsApp',
-    body: 'Zip dibuka di browsermu. Nomor HP disamarkan sebelum ada yang dikirim ke server.',
+    title: 'Unggah file exportnya yukkk',
+    body: 'Zipnya dibuka di browser kamuu. Nomor HP disamarin dulu sebelum ada yang dikirim ke serverrr.',
   },
-  { title: 'Tonton Chat Wrapped', body: 'Tujuh layar statistik chatmu, gratis. Semua dihitung di browser.' },
+  { title: 'Nonton Chat Wrapped duluuu', body: 'Tujuh layar statistik chat kamuu, gratiss. Semuanya dihitung di browserrr.' },
   {
-    title: 'Baca rapornya',
-    body: 'Persona membaca seluruh chat dan menulis laporan panjang penuh kutipan asli dan angka yang bisa dicek.',
+    title: 'Baca rapornyaaa',
+    body: 'Persona baca seluruh chat kamu terus nulis laporan panjang yang penuh kutipan asli dan angka yang bisa dicekkk.',
   },
 ]
 
@@ -31,20 +31,22 @@ export default function HomePage() {
     <main id="utama">
       <section className="ruled margin-line">
         <div className="mx-auto max-w-4xl px-5 pt-14 pb-16 pl-12 md:pl-24">
-          <p className="font-hand text-2xl text-ink-dark">apa kata mereka soal chat kamu?</p>
+          <p className="font-hand text-2xl text-ink-dark">apa sihh kata mereka soal chat kamuuu?</p>
           <h1 className="mt-2 font-serif text-5xl leading-tight text-pencil md:text-7xl">Opo Jare Liyane?</h1>
           <p className="mt-5 max-w-xl text-lg text-pencil-soft">
-            Bahasa Jawa untuk &quot;apa kata yang lain?&quot;. Unggah chat WhatsApp, lalu satu persona membacanya sampai
-            habis dan menulis rapornya: lucu, kadang menohok, dan selalu pakai kutipan asli.
+            Bahasa Jawa buat &quot;apa kata yang lain?&quot;, gituuu. Unggah chat WhatsApp kamuu, terus satu persona
+            bakal baca sampai habiss dan nulis rapornyaaa. Lucu, kadang nyelekit, dan selalu pakai kutipan asliii.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
-            <ButtonLink href="/mulai">Unggah chat WhatsApp</ButtonLink>
-            <span className="text-sm text-pencil-soft">Gratis: Chat Wrapped dan awal rapor. Tanpa akun.</span>
+            <ButtonLink href="/mulai">Unggah chat WhatsApp yukk</ButtonLink>
+            <span className="text-sm text-pencil-soft">
+              Gratiss: Chat Wrapped sama awal rapornyaaa. Tanpa akunnn.
+            </span>
           </div>
           <figure className="mt-10 max-w-2xl rotate-1 rounded-card border-2 border-pen bg-paper p-2 pb-3 shadow-sm">
             <Image
               src="/landing/ngopi-bareng.jpg"
-              alt="Lima persona Opo Jare Liyane ngobrol sambil ngopi di teras: Bude Sri, Kak Sasa, Mas Topik, Mbak Gendis, dan Bang Ojan"
+              alt="Lima persona Opo Jare Liyane lagi ngobrol sambil ngopi di teras: Bude Sri, Kak Sasa, Mas Topik, Mbak Gendis, dan Bang Ojan"
               width={1200}
               height={675}
               preload
@@ -52,14 +54,14 @@ export default function HomePage() {
               className="h-auto w-full rounded-lg"
             />
             <figcaption className="mt-2 px-1 font-hand text-2xl text-pen">
-              geng yang bakal membaca chatmu, sambil ngopi
+              geng yang bakal bacain chat kamuu, sambil ngopiii
             </figcaption>
           </figure>
         </div>
       </section>
 
       <section className="mx-auto max-w-4xl px-5 py-14">
-        <h2 className="font-serif text-3xl">Cara kerjanya</h2>
+        <h2 className="font-serif text-3xl">Cara kerjanyaaa</h2>
         <ol className="mt-6 grid gap-4 sm:grid-cols-2">
           {STEPS.map((step, i) => (
             <li key={step.title} className="rounded-card border-2 border-rule bg-wash p-5">
@@ -72,9 +74,10 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-4xl px-5 pb-14">
-        <h2 className="font-serif text-3xl">Siapa yang membaca chatmu</h2>
+        <h2 className="font-serif text-3xl">Siapa yang bakal baca chat kamuuu?</h2>
         <p className="mt-2 text-pencil-soft">
-          Tiap persona punya bidang dan cara bacanya sendiri, jadi isi laporannya ikut beda, bukan cuma gaya bicaranya.
+          Tiap persona punya bidang dan cara baca sendiri, jadi isi laporannya ikut beda, ngga cuma gaya
+          ngomongnyaaa.
         </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {Object.values(PERSONAS).map((p) => (
@@ -84,8 +87,8 @@ export default function HomePage() {
               <p className="mt-1 text-pencil-soft">{p.tagline}</p>
               <p className="mt-3 text-sm font-semibold text-pen-dark">
                 {p.id === 'mas-topik'
-                  ? 'Cocok buat grup kantor, tongkrongan, keluarga, atau chat berdua sama sahabat.'
-                  : 'Cocok buat chat berdua yang romantis, entah sama pacar, gebetan, atau mantan.'}
+                  ? 'Cocok buat grup teman, entah itu tongkrongan, alumni, atau komunitasss.'
+                  : 'Cocok buat chat berdua yang romantiss, entah sama pacar, gebetan, atau mantannn.'}
               </p>
             </article>
           ))}
@@ -98,7 +101,7 @@ export default function HomePage() {
             >
               <PersonaAvatar persona={p.id} size={36} className="border-rule" />
               <span>
-                <span className="font-semibold">{p.name}</span> ({p.role}), segera hadir
+                <span className="font-semibold">{p.name}</span> ({p.role}), segera hadirrr
               </span>
             </li>
           ))}
@@ -107,28 +110,30 @@ export default function HomePage() {
 
       <section className="border-t-2 border-rule bg-wash">
         <div className="mx-auto max-w-4xl px-5 py-12">
-          <h2 className="font-serif text-3xl">Soal privasi, apa adanya</h2>
+          <h2 className="font-serif text-3xl">Soal privasi, jujur apa adanyaaa</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-pencil-soft">
-            <li>Zip dibuka dan dihitung di browsermu. Nomor HP dan email disamarkan sebelum dikirim.</li>
+            <li>Zipnya dibuka dan dihitung di browser kamuu. Nomor HP dan email disamarin dulu sebelum dikirimmm.</li>
             <li>
-              Teks chat yang sudah disamarkan dikirim ke server kami dan ke penyedia model AI (Anthropic) untuk ditulis
-              jadi laporan.
+              Teks chat yang udah disamarin dikirim ke server kami dan ke penyedia model AI (Anthropic) buat ditulis jadi
+              laporannn.
             </li>
-            <li>Teks chat dihapus 24 jam setelah laporan jadi. Laporan disimpan 1 bulan lalu dihapus otomatis.</li>
+            <li>Teks chat dihapus 24 jam setelah laporan jadiii. Laporannya disimpen 1 bulan, terus dihapus otomatisss.</li>
             <li>
-              Tanpa akun: siapa pun yang memegang link laporan bisa membukanya. Kamu bisa menghapus laporan kapan saja.
+              Tanpa akun, jadi siapa pun yang pegang link laporan bisa bukaaa. Tapi kamu bisa hapus laporannya kapan
+              ajaaa.
             </li>
           </ul>
           <p className="mt-4">
             <Link href="/privasi" className="font-semibold text-pen-dark underline underline-offset-4">
-              Baca selengkapnya
+              Baca selengkapnyaaa
             </Link>
           </p>
         </div>
       </section>
 
       <footer className="mx-auto max-w-4xl px-5 py-8 text-sm text-pencil-soft">
-        Opo Jare Liyane? Versi prototype. Bukan alat konseling atau terapi, dan tidak untuk memata matai.
+        Opo Jare Liyane? Masih versi prototype yaaa. Ini bukan alat konseling atau terapi, dan ngga buat mata matain
+        oranggg.
       </footer>
     </main>
   )

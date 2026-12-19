@@ -10,19 +10,19 @@ import { createReportSchema } from '@/lib/types/payload'
 export async function POST(request: Request) {
   const { maxBodyBytes } = limitsEnv()
   const declared = Number(request.headers.get('content-length') ?? 0)
-  if (declared > maxBodyBytes) return fail('too_large', 'File chat terlalu besar untuk diproses.', 413)
+  if (declared > maxBodyBytes) return fail('too_large', 'File chatnya kegedean buat diprosesss.', 413)
 
   const text = await request.text()
-  if (text.length > maxBodyBytes) return fail('too_large', 'File chat terlalu besar untuk diproses.', 413)
+  if (text.length > maxBodyBytes) return fail('too_large', 'File chatnya kegedean buat diprosesss.', 413)
 
   let json: unknown
   try {
     json = JSON.parse(text)
   } catch {
-    return fail('bad_json', 'Data yang dikirim tidak bisa dibaca.', 400)
+    return fail('bad_json', 'Data yang dikirim ngga bisa dibacaaa.', 400)
   }
   const parsed = createReportSchema.safeParse(json)
-  if (!parsed.success) return fail('invalid', 'Data yang dikirim belum lengkap atau salah format.', 400)
+  if (!parsed.success) return fail('invalid', 'Data yang dikirim belum lengkap atau formatnya salahhh.', 400)
 
   try {
     const { publicId } = await createReportFromPayload(parsed.data)
@@ -34,6 +34,6 @@ export async function POST(request: Request) {
       reason: error instanceof Error ? error.name : 'unknown',
       detail: error instanceof DbError ? error.message.slice(0, 300) : undefined,
     })
-    return fail('server_error', 'Ada masalah di server. Coba lagi sebentar lagi.', 500)
+    return fail('server_error', 'Ada masalah di server nihh. Coba lagi bentar lagi yaaa.', 500)
   }
 }

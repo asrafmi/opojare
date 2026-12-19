@@ -18,7 +18,7 @@ interface StatusData {
 
 const FAILURE_COPY: Record<string, string> = {
   refused_minor:
-    'Mbak Gendis tidak bisa menulis analisis romantis untuk chat ini. Kalau chatnya bukan romantis, coba ulang dengan kategori lain.',
+    'Mbak Gendis ngga bisa nulis analisis romantis buat chat iniii. Kalo chatnya bukan romantis, coba ulang pakai kategori yang lainn yaaa.',
 }
 
 export function ReportClient({ publicId }: { publicId: string }) {
@@ -68,7 +68,7 @@ export function ReportClient({ publicId }: { publicId: string }) {
     case 'loading':
       return (
         <p className="p-8 text-center text-pencil-soft" role="status">
-          Membuka laporan...
+          Lagi bukain laporannyaaa...
         </p>
       )
     case 'processing':
@@ -78,21 +78,21 @@ export function ReportClient({ publicId }: { publicId: string }) {
     case 'failed':
       return (
         <Message
-          title="Laporan ini gagal dibuat"
+          title="Yaah, laporannya gagal dibuattt"
           body={
             (state.code && FAILURE_COPY[state.code]) ||
-            'Ada masalah saat menulis laporan. Chatmu tidak ikut tersimpan lama, jadi silakan coba unggah lagi.'
+            'Ada masalah pas nulis laporannyaaa. Chat kamu ngga ikut disimpen lama kok, jadi coba unggah lagi yaaa.'
           }
           onDelete={remove}
         />
       )
     case 'deleted':
-      return <Message title="Laporan sudah dihapus" body="Laporan dan data chatmu sudah dihapus dari server." />
+      return <Message title="Laporannya udah dihapusss" body="Laporan sama data chat kamu udah dihapus dari server yaaa." />
     case 'missing':
       return (
         <Message
-          title="Laporan tidak ditemukan"
-          body="Link ini salah, atau laporannya sudah dihapus atau kedaluwarsa."
+          title="Laporannya ngga ketemuuu"
+          body="Linknya mungkin salah, atau laporannya udah dihapus atau kedaluwarsaaa."
         />
       )
   }
@@ -104,14 +104,14 @@ function Message({ title, body, onDelete }: { title: string; body: string; onDel
       <h1 className="font-serif text-3xl">{title}</h1>
       <p className="mt-3 text-pencil-soft">{body}</p>
       <div className="mt-6 flex flex-wrap justify-center gap-3">
-        <ButtonLink href="/mulai">Mulai lagi</ButtonLink>
+        <ButtonLink href="/mulai">Mulai lagii</ButtonLink>
         {onDelete && (
           <button
             type="button"
             onClick={onDelete}
             className="min-h-11 px-4 font-semibold text-ink-dark underline underline-offset-4"
           >
-            Hapus data ini
+            Hapus data inii
           </button>
         )}
       </div>

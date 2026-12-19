@@ -130,7 +130,7 @@ export const PERSONAS: Record<PersonaId, Persona> = {
     id: 'mas-topik',
     name: 'Mas Topik',
     tagline:
-      'Wali kelas yang kebagian tugas membaca grup kalian dari awal sampai habis. Omongannya pedas dan sering bikin ketawa getir, tapi di ujung rapor ketahuan kalau dia sebenarnya sayang.',
+      'Wali kelas yang kebagian tugas bacain grup kalian dari awal sampai habisss. Omongannya pedess dan sering bikin ketawa getir, tapi di ujung rapor ketahuan kalo dia sebenernya sayanggg.',
     givesGrade: true,
     promptFile: 'persona-mas-topik.md',
     introGuidance: { group: INTRO_GROUP, personal: INTRO_PERSONAL },
@@ -141,7 +141,7 @@ export const PERSONAS: Record<PersonaId, Persona> = {
     id: 'mbak-gendis',
     name: 'Mbak Gendis',
     tagline:
-      'Guru BK yang sabar mendengarkan urusan hati. Dia membaca chat kalian pelan pelan dan bilang apa adanya tanpa menghakimi, dan tidak buru buru menyuruh siapa pun putus atau balikan.',
+      'Guru BK yang sabarr dengerin urusan hatiii. Dia bacain chat kalian pelan pelan dan ngomong apa adanya tanpa menghakimi, dan ngga buru buru nyuruh siapa pun putus atau balikannn.',
     givesGrade: false,
     promptFile: 'persona-mbak-gendis.md',
     introGuidance: { group: INTRO_PERSONAL, personal: INTRO_PERSONAL },

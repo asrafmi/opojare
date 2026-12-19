@@ -11,6 +11,8 @@ import type { CreateReportPayload, PersonaId } from '@/lib/types/chat'
 import { displayName, useFinalChat } from './use-final-chat'
 import type { StepProps } from './types'
 
+const CREATE_FAILED_COPY = 'Laporannya belum bisa dibuat nihh. Coba lagi bentar lagi yaaa.'
+
 export function StepConfirm({ data, update, back }: StepProps) {
   const router = useRouter()
   const final = useFinalChat(data)
@@ -46,11 +48,10 @@ export function StepConfirm({ data, update, back }: StepProps) {
         body: JSON.stringify(payload),
       })
       const json = (await res.json()) as { data?: { publicId: string }; error?: { message: string } }
-      if (!res.ok || !json.data)
-        throw new Error(json.error?.message ?? 'Laporan belum bisa dibuat. Coba lagi sebentar lagi.')
+      if (!res.ok || !json.data) throw new Error(json.error?.message ?? CREATE_FAILED_COPY)
       router.push(`/laporan/${json.data.publicId}`)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Laporan belum bisa dibuat. Coba lagi sebentar lagi.')
+      setError(e instanceof Error ? e.message : CREATE_FAILED_COPY)
       setIsSending(false)
     }
   }
@@ -63,7 +64,7 @@ export function StepConfirm({ data, update, back }: StepProps) {
       }}
     >
       <fieldset>
-        <legend className="font-serif text-3xl">Siapa yang menulis rapornya?</legend>
+        <legend className="font-serif text-3xl">Siapa nihh yang nulis rapornyaaa?</legend>
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
           {Object.values(PERSONAS).map((p) => {
             const disabled = p.id === 'mbak-gendis' && isGroup
@@ -89,7 +90,7 @@ export function StepConfirm({ data, update, back }: StepProps) {
                   <span className="text-lg font-bold">{p.name}</span>
                 </span>
                 <span className="mt-2 text-sm text-pencil-soft">{p.tagline}</span>
-                {disabled && <span className="mt-1 text-sm font-semibold text-ink-dark">Hanya untuk chat berdua.</span>}
+                {disabled && <span className="mt-1 text-sm font-semibold text-ink-dark">Cuma buat chat berdua yaaa.</span>}
               </label>
             )
           })}
@@ -101,11 +102,11 @@ export function StepConfirm({ data, update, back }: StepProps) {
           <strong className="text-pencil">
             {final.chat.messages.filter((m) => m.kind !== 'system').length.toLocaleString('id-ID')} pesan
           </strong>{' '}
-          dari {final.mergedNames.length} peserta akan dibaca. Kamu: <strong className="text-pencil">{me}</strong>.
+          dari {final.mergedNames.length} peserta bakal dibacaaa. Kamuu adalah <strong className="text-pencil">{me}</strong> yaaa.
         </p>
         <p className="mt-2">
-          Versi prototype ini belum memakai pembayaran dan email. Setelah laporan dibuat, simpan link-nya: tanpa akun,
-          link itulah kuncinya.
+          Ini masih versi prototype, jadi belum ada pembayaran dan emailll. Abis laporannya jadi, simpan linknya yaa,
+          soalnya tanpa akun, link itu satu satunya kunci kamuuu.
         </p>
       </div>
 
@@ -117,8 +118,8 @@ export function StepConfirm({ data, update, back }: StepProps) {
           className="mt-1 size-5 accent-pen"
         />
         <span>
-          Saya adalah peserta chat ini dan boleh mengunggahnya. Saya paham teks chat (nomor HP sudah disamarkan) dikirim
-          ke server dan penyedia model AI untuk ditulis jadi laporan.
+          Aku peserta chat ini dan boleh ngunggahnyaaa. Aku ngerti teks chat (nomor HP udah disamarin) dikirim ke server dan
+          penyedia model AI buat ditulis jadi laporannn.
         </span>
       </label>
 
@@ -130,10 +131,10 @@ export function StepConfirm({ data, update, back }: StepProps) {
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Button variant="ghost" type="button" onClick={back} disabled={isSending}>
-          Kembali
+          Kembalii
         </Button>
         <Button type="submit" disabled={!hasConsent || isSending}>
-          {isSending ? 'Mengirim chat...' : 'Buat laporan'}
+          {isSending ? 'Lagi ngirim chatnya...' : 'Buat laporannyaa'}
         </Button>
       </div>
     </form>

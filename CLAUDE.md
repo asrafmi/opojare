@@ -31,4 +31,6 @@ Konvensi kode: `docs/CODING_CONVENTIONS.md`. Cara menjalankan dan hasil ukur Fas
 Lihat PRD bagian 13. Tanpa pembayaran dan tanpa akun. Fokus: alur unggah, Chat Wrapped, pipeline laporan Mas Topik dan Mbak Gendis, dan mengukur biaya token per 1.000 pesan.
 
 ## Gaya tulisan
-Teks UI dan laporan dalam Bahasa Indonesia yang natural. Jangan pakai tanda hubung atau em dash di teks yang ditulis untuk user.
+* Semua teks yang dirender di UI memakai bahasa kekinian, jangan baku (`tidak` jadi `ngga`, `sudah` jadi `udah`, dst), dan "typing ganteng": gandakan huruf terakhir kata yang diucapkan agak panjang (`gratiss`, `kamuu`), dan kata terakhir tiap kalimat diberi 3 huruf akhir, misalnya "kamuu pasti bakal sukaa dengan hasilnyaaa". Aturan lengkap, pengecualian, dan contoh ada di `docs/CODING_CONVENTIONS.md` bagian 8 (Copy).
+* Isi laporan yang ditulis persona mengikuti prompt persona, bukan aturan di atas.
+* Jangan pakai tanda hubung atau em dash di teks yang ditulis untuk user.

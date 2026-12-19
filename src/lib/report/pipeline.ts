@@ -214,7 +214,7 @@ export async function runPipeline(
           saved.set(idx, result)
           doneChunks++
         }
-        await store.setProgress('membaca chat', 5 + Math.round((doneChunks / chunks.length) * 40))
+        await store.setProgress('baca chatnya', 5 + Math.round((doneChunks / chunks.length) * 40))
       },
     )
     notes.push(...[...saved.entries()].sort(([a], [b]) => a - b).map(([, n]) => n))
@@ -225,7 +225,7 @@ export async function runPipeline(
   let existing = await store.loadSections()
   let skeleton: Skeleton | null = null
   if (existing.length === 0) {
-    await store.setProgress('menyusun kerangka', 48)
+    await store.setProgress('nyusun kerangka', 48)
     const prompt = [
       await loadPrompt('skeleton.md'),
       `## Petunjuk intro\n${persona.introGuidance[mode]}`,
@@ -321,7 +321,7 @@ export async function runPipeline(
     await store.saveSection(state.position, blocks)
     written++
     await store.setProgress(
-      `menulis bagian (${written} dari ${existing.length})`,
+      `nulis bagian ${written} dari ${existing.length}`,
       50 + Math.round((written / existing.length) * 45),
     )
   }

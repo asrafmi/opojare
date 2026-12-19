@@ -9,7 +9,7 @@ const rubikMono = Rubik_Mono_One({ weight: '400', subsets: ['latin'], variable: 
 
 export const metadata: Metadata = {
   title: { default: 'Opo Jare Liyane? Apa kata mereka soal chat kamu?', template: '%s | Opo Jare Liyane?' },
-  description: 'Unggah chat WhatsApp, lalu Mas Topik atau Mbak Gendis membacanya sampai habis dan menulis rapornya.',
+  description: 'Unggah chat WhatsApp kamuu, terus Mas Topik atau Mbak Gendis bakal baca sampai habiss dan nulis rapornyaaa.',
 }
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 }
@@ -22,7 +22,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           href="#utama"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-paper focus:px-3 focus:py-2"
         >
-          Lewati ke isi utama
+          Loncat ke isi utama
         </a>
         {children}
       </body>

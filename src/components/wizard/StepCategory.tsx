@@ -3,7 +3,7 @@
 import { Button } from '@/components/ui/Button'
 import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
 import { cn } from '@/lib/cn'
-import { CATEGORIES, type StepProps } from './types'
+import { CATEGORIES, ENABLED_CATEGORY_IDS, type StepProps } from './types'
 
 export function StepCategory({ data, update, next }: StepProps) {
   const isRomantic = data.category === 'romantis'
@@ -17,10 +17,10 @@ export function StepCategory({ data, update, next }: StepProps) {
       }}
     >
       <fieldset>
-        <legend className="font-serif text-3xl">Chat apa yang mau dibaca?</legend>
-        <p className="mt-2 text-pencil-soft">Pilihanmu menentukan persona yang membaca dan cara chatnya dibedah.</p>
+        <legend className="font-serif text-3xl">Chat apa nihh yang mau dibacaaa?</legend>
+        <p className="mt-2 text-pencil-soft">Pilihan kamuu bakal nentuin persona yang baca dan cara chatnya dibedahhh.</p>
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
-          {CATEGORIES.map((c) => {
+          {CATEGORIES.filter((c) => ENABLED_CATEGORY_IDS.includes(c.id)).map((c) => {
             const selected = data.category === c.id
             return (
               <label
@@ -42,7 +42,7 @@ export function StepCategory({ data, update, next }: StepProps) {
                   <span className="flex min-w-0 flex-1 flex-col">
                     <span className="text-lg font-bold">{c.label}</span>
                     <span className="text-sm text-pencil-soft">{c.hint}</span>
-                    <span className="mt-2 text-sm font-semibold text-pen-dark">Dibaca oleh {c.persona}</span>
+                    <span className="mt-2 text-sm font-semibold text-pen-dark">Dibacain sama {c.persona} yaaa</span>
                   </span>
                   <PersonaAvatar persona={c.personaId} size={56} />
                 </span>
@@ -60,13 +60,13 @@ export function StepCategory({ data, update, next }: StepProps) {
             onChange={(e) => update({ ageConfirmed: e.target.checked })}
             className="mt-1 size-5 accent-pen"
           />
-          <span>Saya berusia 18 tahun atau lebih.</span>
+          <span>Aku udah 18 tahun atau lebihhh.</span>
         </label>
       )}
 
       <div className="mt-6">
         <Button type="submit" disabled={!canContinue}>
-          Lanjut
+          Lanjutt
         </Button>
       </div>
     </form>

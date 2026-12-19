@@ -15,19 +15,19 @@ export function StepNames({ data, update, next, back }: StepProps) {
         if (data.me) next()
       }}
     >
-      <h2 className="font-serif text-3xl">Rapikan nama</h2>
+      <h2 className="font-serif text-3xl">Rapiin namanya duluuu</h2>
       <p className="mt-2 text-pencil-soft">
-        Ganti nama kontak atau emoji dengan nama panggilan, lalu tandai yang mana kamu. Persona akan memanggil dengan
-        nama ini.
+        Ganti nama kontak atau emoji jadi nama panggilan, terus tandain yang mana kamuuu. Persona bakal manggil kalian
+        pakai nama iniii.
       </p>
 
       <fieldset className="mt-5 space-y-3">
-        <legend className="sr-only">Nama panggilan dan penanda &quot;ini saya&quot;</legend>
+        <legend className="sr-only">Nama panggilan dan penanda &quot;ini aku&quot;</legend>
         {final.mergedNames.map((key) => (
           <div key={key} className="flex flex-wrap items-end gap-3 rounded-card border-2 border-rule p-3">
             <div className="min-w-0 flex-1 basis-48">
               <label htmlFor={`name-${key}`} className="text-sm font-semibold">
-                Nama panggilan untuk {key}
+                Nama panggilan buat {key}
               </label>
               <input
                 id={`name-${key}`}
@@ -46,23 +46,25 @@ export function StepNames({ data, update, next, back }: StepProps) {
                 onChange={() => update({ me: key })}
                 className="size-5 accent-pen"
               />
-              Ini saya
+              Ini akuu
             </label>
           </div>
         ))}
       </fieldset>
 
       {!data.me && (
-        <p className="mt-3 text-sm text-pencil-soft">Tandai satu peserta sebagai &quot;ini saya&quot; untuk lanjut.</p>
+        <p className="mt-3 text-sm text-pencil-soft">
+          Tandain satu peserta sebagai &quot;ini aku&quot; duluu biar bisa lanjut yaaa.
+        </p>
       )}
       {data.me && <p className="sr-only">Kamu: {displayName(data, data.me)}</p>}
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Button variant="ghost" onClick={back} type="button">
-          Kembali
+          Kembalii
         </Button>
         <Button type="submit" disabled={!data.me}>
-          Lanjut
+          Lanjutt
         </Button>
       </div>
     </form>

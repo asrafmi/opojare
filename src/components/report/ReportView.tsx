@@ -49,7 +49,7 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
           </div>
           <p className="mt-3 text-sm text-pencil-soft">
             {report.chatName ? `${report.chatName}, ` : ''}
-            {report.messageCount.toLocaleString('id-ID')} pesan, dibaca untuk {report.me}
+            {report.messageCount.toLocaleString('id-ID')} pesan, dibaca buat {report.me}
           </p>
         </header>
 
@@ -68,7 +68,7 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
             {section.subtitle && <p className="mt-1 font-hand text-2xl text-pencil-soft">{section.subtitle}</p>}
             {section.locked ? (
               <div className="mt-4">
-                <p className="sr-only">Bagian ini terkunci. Buka laporan lengkap untuk membacanya.</p>
+                <p className="sr-only">Bagian ini masih terkunci. Buka laporan lengkap buat baca.</p>
                 <Blocks blocks={section.blocks} persona={report.persona} locked />
               </div>
             ) : (
@@ -82,7 +82,7 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
         {report.nextIdeas.length > 0 && (
           <aside className="mt-12 rounded-card border-2 border-pen bg-paper p-5" aria-labelledby="next-ideas">
             <h2 id="next-ideas" className="font-serif text-2xl">
-              Laporan berikutnya
+              Laporan selanjutnyaa
             </h2>
             <ul className="mt-3 list-disc space-y-2 pl-5">
               {report.nextIdeas.map((idea) => (
@@ -94,35 +94,35 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
 
         <footer className="mt-12 space-y-4 border-t-2 border-rule pt-6">
           <p className="text-sm text-pencil-soft">
-            Laporan ini dibuat AI dari chat yang kamu unggah. Bukan konseling atau diagnosis. Disimpan sampai{' '}
+            Laporan ini dibuat sama AI dari chat yang kamu unggahhh. Ini bukan konseling atau diagnosis yaaa. Disimpen sampai{' '}
             {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
-            .
+            , yaaa.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button variant="secondary" type="button" onClick={() => void copyLink()}>
-              {copied ? 'Link tersalin' : 'Salin link laporan'}
+              {copied ? 'Linknya udah kesalinn' : 'Salin link laporannyaa'}
             </Button>
             <ButtonLink href="/mulai" variant="secondary">
-              Coba chat lain
+              Coba chat lainn
             </ButtonLink>
             {isConfirmingDelete ? (
               <>
                 <Button variant="danger" type="button" onClick={() => void onDelete()}>
-                  Ya, hapus sekarang
+                  Iya, hapus sekarangg
                 </Button>
                 <Button variant="ghost" type="button" onClick={() => setIsConfirmingDelete(false)}>
-                  Batal
+                  Batall
                 </Button>
               </>
             ) : (
               <Button variant="danger" type="button" onClick={() => setIsConfirmingDelete(true)}>
-                Hapus laporan ini
+                Hapus laporan inii
               </Button>
             )}
           </div>
           <p className="text-sm">
             <Link href="/privasi" className="text-pen-dark underline underline-offset-4">
-              Kebijakan privasi
+              Kebijakan privasii
             </Link>
           </p>
         </footer>

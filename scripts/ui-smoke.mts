@@ -14,37 +14,37 @@ const shot = (name: string) => page.screenshot({ path: `eval-output/shots/${name
 
 await page.goto(base)
 await shot('01-landing')
-await page.getByRole('link', { name: 'Unggah chat WhatsApp' }).click()
-await page.getByText('Kerja', { exact: true }).click()
+await page.getByRole('link', { name: 'Unggah chat WhatsApp yukk' }).click()
+await page.getByText('Grup teman', { exact: true }).click()
 await shot('02-kategori')
-await page.getByRole('button', { name: 'Lanjut' }).click()
+await page.getByRole('button', { name: 'Lanjutt' }).click()
 
 await page.setInputFiles('#chat-file', 'fixtures/office-group.txt')
-await page.getByRole('heading', { name: 'Cek pesertanya' }).waitFor()
+await page.getByRole('heading', { name: 'Cek pesertanya duluuu' }).waitFor()
 await shot('03-peserta')
-await page.getByRole('button', { name: 'Lanjut' }).click()
+await page.getByRole('button', { name: 'Lanjutt' }).click()
 
-await page.getByLabel('Ini saya').first().check()
+await page.getByLabel('Ini akuu').first().check()
 await shot('04-nama')
-await page.getByRole('button', { name: 'Lanjut' }).click()
+await page.getByRole('button', { name: 'Lanjutt' }).click()
 await shot('05-bahasa')
-await page.getByRole('button', { name: 'Lihat Chat Wrapped' }).click()
+await page.getByRole('button', { name: 'Lihat Chat Wrapped yukk' }).click()
 
 for (let i = 1; i <= 7; i++) {
   await page.getByText(`Layar ${i} dari 7`).waitFor()
   await shot(`06-wrapped-${i}`)
-  if (i < 7) await page.getByRole('button', { name: 'Berikutnya' }).click()
+  if (i < 7) await page.getByRole('button', { name: 'Berikutnyaa' }).click()
 }
-await page.getByRole('button', { name: 'Lihat laporan' }).click()
-await page.getByLabel(/Saya adalah peserta chat/).check()
+await page.getByRole('button', { name: 'Lihat laporannyaa' }).click()
+await page.getByLabel(/Aku peserta chat/).check()
 await shot('07-konfirmasi')
-await page.getByRole('button', { name: 'Buat laporan' }).click()
+await page.getByRole('button', { name: 'Buat laporannyaa' }).click()
 await page.waitForURL(/\/laporan\//)
-await page.getByText('Rapormu sedang ditulis').waitFor()
+await page.getByText('Rapor kamu lagi ditulis nihhh').waitFor()
 await shot('08-menunggu')
 
 await page
-  .getByRole('button', { name: /Buka rapor lengkap|Lanjut baca/ })
+  .getByRole('button', { name: /Buka rapor lengkapnyaa|Lanjut bacaa/ })
   .first()
   .waitFor({ timeout: 360_000 })
 await page.screenshot({
@@ -54,7 +54,7 @@ await page.screenshot({
 })
 await page.locator('#buka-rapor').scrollIntoViewIfNeeded()
 await page.screenshot({ path: 'eval-output/shots/09-laporan-gembok.png' })
-await page.getByRole('button', { name: 'Buka rapor lengkap' }).click()
+await page.getByRole('button', { name: 'Buka rapor lengkapnyaa' }).click()
 await page.locator('#buka-rapor').waitFor({ state: 'detached', timeout: 30_000 })
 await page.screenshot({
   path: 'eval-output/shots/10-laporan-terbuka.png',
@@ -64,9 +64,9 @@ await page.screenshot({
 
 console.log(errors.length ? `Error di browser:\n${errors.join('\n')}` : 'Tanpa error di browser')
 const url = page.url()
-await page.getByRole('button', { name: 'Hapus laporan ini' }).click()
-await page.getByRole('button', { name: 'Ya, hapus sekarang' }).click()
-await page.getByText('Laporan sudah dihapus').waitFor()
+await page.getByRole('button', { name: 'Hapus laporan inii' }).click()
+await page.getByRole('button', { name: 'Iya, hapus sekarangg' }).click()
+await page.getByText('Laporannya udah dihapusss').waitFor()
 console.log('Selesai, URL laporan:', url.replace(/\/laporan\/.+/, '/laporan/<dihapus>'))
 await browser.close()
 if (errors.length) process.exitCode = 1

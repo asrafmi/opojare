@@ -20,13 +20,13 @@ export async function readChatFile(file: Blob & { name?: string }): Promise<Pars
   try {
     zip = await JSZip.loadAsync(file)
   } catch {
-    throw new ChatFileError('File ini bukan zip yang valid. Coba export ulang chatnya dari WhatsApp.')
+    throw new ChatFileError('Ini kayaknya bukan zip yang bener dehhh. Coba export ulang chatnya dari WhatsApp yaaa.')
   }
 
   const textFiles = Object.values(zip.files).filter((f) => !f.dir && f.name.toLowerCase().endsWith('.txt'))
   if (textFiles.length === 0) {
     throw new ChatFileError(
-      'Tidak ada file chat (.txt) di dalam zip. Pastikan kamu memakai fitur "Export chat" di WhatsApp.',
+      'Ngga ada file chat (.txt) di dalam zip ituuu. Pastiin kamu pakai fitur "Export chat" di WhatsApp yaaa.',
     )
   }
   const preferred =
@@ -36,7 +36,7 @@ export async function readChatFile(file: Blob & { name?: string }): Promise<Pars
 
   const parsed = parseChatText(await preferred.async('string'), chatNameFromFile(preferred.name))
   if (parsed.messages.length === 0) {
-    throw new ChatFileError('Isi chat tidak bisa dibaca. Format export ini belum kami kenali.')
+    throw new ChatFileError('Isi chatnya ngga bisa dibaca nihhh. Format export ini belum kami kenalinnn.')
   }
   return parsed
 }

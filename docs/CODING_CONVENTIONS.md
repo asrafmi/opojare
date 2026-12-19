@@ -226,11 +226,22 @@ Urutan tetap, dan laporan tidak disimpan sebagai `done` sebelum semuanya lewat:
 - Hormati `prefers-reduced-motion`.
 - Desain mobile dulu: sebagian besar user membuka dari ponsel. Cek di lebar 360 px.
 
-### Copy
-- Bahasa Indonesia yang natural, bukan terjemahan. Kalimat aktif, tombol menyebut aksinya ("Unggah chat", bukan "Submit").
-- **Jangan memakai tanda hubung atau em dash** di teks untuk user (aturan CLAUDE.md).
-- Error menjelaskan apa yang salah dan cara memperbaikinya.
-- Jangan mengklaim hal yang belum benar secara teknis (misalnya "data kamu aman" tanpa dasar). Teks privasi mengikuti kenyataan sistem.
+### Copy (gaya bahasa UI)
+Berlaku untuk **setiap kalimat yang dirender di UI**: judul, deskripsi, tombol, placeholder, pesan error, status, teks privasi, metadata halaman, dan pesan API yang bisa sampai ke layar. Suaranya: teman yang ngobrol, bukan formulir kantor.
+
+1. **Kekinian, jangan baku.** Pakai kata sehari hari: `tidak` jadi `ngga`, `sudah` jadi `udah`, `saja` jadi `aja`, `sangat` jadi `banget`, `kalau` jadi `kalo`, `supaya` jadi `biar`, `untuk` jadi `buat`, `kemudian` jadi `terus`, `bagaimana` jadi `gimana`, `saya` jadi `aku`, `hanya` jadi `cuma`, `sebentar` jadi `bentar`. Awalan `me-` boleh dilonggarkan (`membaca` jadi `baca`, `menulis` jadi `nulis`, `disamarkan` jadi `disamarin`). Sapaan ke user selalu `kamu`, tidak pernah `Anda` atau `Bapak/Ibu`.
+2. **Typing ganteng: gandakan huruf terakhir kata.** Contoh: `gratis` jadi `gratiss`, `kamu` jadi `kamuu`, `hasilnya` jadi `hasilnyaa`, `banget` jadi `bangett`, `yuk` jadi `yukk`, `nih` jadi `nihh`. Hurufnya apa pun di akhir kata (vokal maupun konsonan).
+   - **Pilih lewat intonasi.** Bayangkan kalimatnya diucapkan. Kata yang biasanya diucapkan agak panjang (kata penekanan, sapaan, kata sifat, kata kerja, kata penutup seperti `yaa`, `nihh`, `dongg`) digandakan. Kata tugas pendek (`yang`, `di`, `ke`, `dan`, `atau`) dibiarkan. Kira kira 1 dari 2 sampai 3 kata per kalimat.
+   - **Kata terakhir tiap kalimat memakai 3 huruf akhir**, bukan 2: `hasilnyaaa`, `gratisss`, `yukkk`, `bangettt`. Berlaku untuk judul dan subjudul yang berbentuk kalimat, deskripsi, error, dan catatan kaki.
+   - Contoh utuh: "Kamuu pasti bakal sukaa dengan hasilnyaaa."
+   - **Tombol dan label singkat:** huruf akhir cukup 2 kali (`Lanjutt`, `Kembalii`, `Pilih filee`).
+   - **Jangan digandakan:** angka, tanggal, nama persona (Mas Topik), nama produk atau platform (WhatsApp, Wrapped, Anthropic), singkatan (HP, AI, UU PDP), dan data milik user (nama, jumlah pesan). Kalau kalimat berakhir dengan salah satunya, tambahkan kata penutup (`yaa`, `nihh`, `dehh`) dan tiga hurufkan kata itu, atau susun ulang kalimatnya.
+3. **Pengecualian:** `aria-label`, `alt`, dan teks `sr-only` ditulis santai tapi **tanpa** huruf yang digandakan, supaya pembaca layar tidak membacanya aneh.
+4. **Teks sensitif** (privasi, persetujuan, error, hapus data): tetap bergaya santai, tapi fakta (durasi 24 jam atau 1 bulan, siapa yang bisa akses, nama layanan) harus jelas dan tidak berubah makna.
+5. **Tetap berlaku:** tombol menyebut aksinya, error menjelaskan apa yang salah dan cara memperbaikinya, kalimat aktif. **Jangan memakai tanda hubung atau em dash** di teks untuk user (aturan CLAUDE.md); tulis `linknya`, `zipnya`, `pelan pelan`, bukan `link-nya`, `zip-nya`, `pelan-pelan`.
+6. Jangan mengklaim hal yang belum benar secara teknis (misalnya "data kamu aman" tanpa dasar). Teks privasi mengikuti kenyataan sistem.
+7. **Di luar aturan ini:** isi laporan yang ditulis persona. Suaranya diatur prompt persona (`prompts/persona-*.md`, panduan di `docs/panduan-laporan.md`), bukan oleh aturan copy UI.
+8. Teks baru atau diubah wajib mengikuti aturan ini sebelum commit. Cek di checklist bagian 12.
 
 ---
 
@@ -287,4 +298,5 @@ Conventional Commits:
 - [ ] Komentar baru singkat dan hanya menjelaskan alasan.
 - [ ] `pnpm lint`, `typecheck`, `test`, `build` hijau.
 - [ ] UI baru: token + checklist aksesibilitas, dicek di 360 px dan desktop, tanpa em dash di copy.
+- [ ] Copy UI baru memakai gaya kekinian dengan huruf akhir digandakan, dan kata terakhir tiap kalimat 3 huruf (bagian 8, Copy).
 - [ ] Pesan commit mengikuti Conventional Commits.

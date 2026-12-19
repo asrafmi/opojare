@@ -49,11 +49,11 @@ export function CalendarScreen({ stats }: { stats: WrappedStats }) {
   const years = Array.from({ length: lastYear - firstYear + 1 }, (_, i) => lastYear - i)
   return (
     <div className="space-y-4">
-      <Heading title="Hari demi hari" note="makin terang, makin ramai" />
+      <Heading title="Hari demi hari" note="makin terang, makin ramaiii" />
       <p className="text-pencil-soft">
-        Chat ini hidup di {formatNumber(stats.activeDays)} hari dari rentang {formatNumber(stats.spanDays)} hari. Hari
-        paling ramai: <strong>{formatDay(stats.busiestDay.date)}</strong> dengan {formatNumber(stats.busiestDay.count)}{' '}
-        pesan.
+        Chat ini idup di {formatNumber(stats.activeDays)} hari dari rentang {formatNumber(stats.spanDays)} hariii. Hari
+        paling ramaii: <strong>{formatDay(stats.busiestDay.date)}</strong>, sampe {formatNumber(stats.busiestDay.count)}{' '}
+        pesan dalam sehariii.
       </p>
       <div className="max-h-[22rem] space-y-4 overflow-y-auto">
         {years.map((year) => (
@@ -95,7 +95,7 @@ export function SpeakersScreen({ stats }: { stats: WrappedStats }) {
   const maxStarts = Math.max(1, ...stats.people.map((p) => p.starts))
   return (
     <div className="space-y-5">
-      <Heading title="Siapa bicara, siapa memulai" />
+      <Heading title="Siapa yang ngomong, siapa yang mulaiii" />
       <div className="flex flex-wrap items-center gap-6">
         <div
           role="img"
@@ -122,8 +122,8 @@ export function SpeakersScreen({ stats }: { stats: WrappedStats }) {
         </ul>
       </div>
       <div>
-        <h3 className="font-bold">Siapa yang memulai obrolan</h3>
-        <p className="text-sm text-pencil-soft">Memulai = pesan pertama setelah jeda lebih dari 6 jam.</p>
+        <h3 className="font-bold">Siapa yang mulai ngobrol duluannn</h3>
+        <p className="text-sm text-pencil-soft">Dianggap mulai kalo itu pesan pertama setelah jeda lebih dari 6 jam yaaa.</p>
         <ul className="mt-2 space-y-2">
           {stats.people.slice(0, 6).map((p) => (
             <li key={p.name} className="flex items-center gap-3">
@@ -148,7 +148,7 @@ function Podium({ people }: { people: PersonStats[] }) {
         <li key={p.name} className="rounded-card border-2 border-rule p-3">
           <span className="font-hand text-2xl text-ink-dark">#{i + 1}</span>
           <p className="font-bold">{p.name}</p>
-          <p className="text-sm text-pencil-soft">balas dalam {formatMinutes(p.medianReplyMinutes as number)}</p>
+          <p className="text-sm text-pencil-soft">bales dalam {formatMinutes(p.medianReplyMinutes as number)}</p>
         </li>
       ))}
     </ol>
@@ -161,7 +161,7 @@ export function RhythmScreen({ stats }: { stats: WrappedStats }) {
     <div className="space-y-4">
       <Heading title="Ritme" />
       <div>
-        <h3 className="font-bold">Paling cepat membalas (median)</h3>
+        <h3 className="font-bold">Paling cepet bales chat (median)</h3>
         <Podium people={stats.people} />
       </div>
       <dl className="grid gap-2 sm:grid-cols-3">
@@ -170,9 +170,9 @@ export function RhythmScreen({ stats }: { stats: WrappedStats }) {
           value={`${formatNumber(stats.busiestDay.count)} pesan`}
           hint={formatDay(stats.busiestDay.date)}
         />
-        <Stat label="Streak terpanjang" value={`${stats.longestStreak.days} hari`} hint="berturut turut" />
+        <Stat label="Streak terpanjang" value={`${stats.longestStreak.days} hari`} hint="berturut turut, nonstop" />
         <Stat
-          label="Diam terpanjang"
+          label="Paling lama hening"
           value={`${stats.longestSilence.days} hari`}
           hint={
             stats.longestSilence.days
@@ -182,7 +182,7 @@ export function RhythmScreen({ stats }: { stats: WrappedStats }) {
         />
       </dl>
       <div>
-        <h3 className="font-bold">Jam berapa chat ini hidup</h3>
+        <h3 className="font-bold">Jam berapa chat ini paling idup</h3>
         <div role="img" aria-label="Jumlah pesan per jam dalam sehari" className="mt-2 flex h-24 items-end gap-0.5">
           {stats.hours.map((count, hour) => (
             <span
@@ -200,7 +200,7 @@ export function RhythmScreen({ stats }: { stats: WrappedStats }) {
           <span>18</span>
           <span>23</span>
         </div>
-        <p className="mt-2 text-pencil-soft">{stats.afterTenShare}% pesan dikirim setelah jam 22.</p>
+        <p className="mt-2 text-pencil-soft">{stats.afterTenShare}% pesan dikirim setelah jam 22, lagi pada begadaang yaaa.</p>
       </div>
     </div>
   )
@@ -210,7 +210,7 @@ export function LongestScreen({ stats }: { stats: WrappedStats }) {
   const withLongest = stats.people.filter((p) => p.longest).slice(0, 4)
   return (
     <div className="space-y-4">
-      <Heading title="Pesan terpanjang" note="hanya untuk kamu, tidak ikut dibagikan" />
+      <Heading title="Pesan terpanjang" note="cuma buat kamuu, ngga ikut dibagiinnn" />
       <ul className="space-y-3">
         {withLongest.map((p) => (
           <li key={p.name} className="rounded-card bg-rule-soft p-3">
@@ -246,7 +246,7 @@ function SnippetList({ items }: { items: Snippet[] }) {
 export function BeginningScreen({ stats }: { stats: WrappedStats }) {
   return (
     <div className="space-y-4">
-      <Heading title="Awal mula" note="hanya untuk kamu, tidak ikut dibagikan" />
+      <Heading title="Awal mulaa" note="cuma buat kamuu, ngga ikut dibagiinnn" />
       <SnippetList items={stats.firstMessages} />
     </div>
   )
@@ -255,11 +255,11 @@ export function BeginningScreen({ stats }: { stats: WrappedStats }) {
 export function EndScreen({ stats }: { stats: WrappedStats }) {
   return (
     <div className="space-y-4">
-      <Heading title="Akhir sementara" note="hanya untuk kamu, tidak ikut dibagikan" />
+      <Heading title="Akhir sementara" note="cuma buat kamuu, ngga ikut dibagiinnn" />
       <SnippetList items={stats.lastMessages} />
       {stats.silentSinceLastDays > 0 && (
         <p className="text-pencil-soft">
-          Sudah {formatNumber(stats.silentSinceLastDays)} hari sejak pesan terakhir ini.
+          Udah {formatNumber(stats.silentSinceLastDays)} hari sejak pesan terakhir ini nihhh.
         </p>
       )}
     </div>
@@ -271,7 +271,7 @@ export function WordsScreen({ stats }: { stats: WrappedStats }) {
     <div className="space-y-4">
       <Heading title="Kata dan emoji khas" />
       <div>
-        <h3 className="font-bold">Lima kata teratas</h3>
+        <h3 className="font-bold">Lima kata paling sering muncul</h3>
         <ol className="mt-2 flex flex-wrap gap-2">
           {stats.topWords.map((w, i) => (
             <li key={w} className="rounded-lg bg-highlight px-3 py-1 font-bold">
@@ -279,7 +279,7 @@ export function WordsScreen({ stats }: { stats: WrappedStats }) {
             </li>
           ))}
         </ol>
-        <p className="mt-1 text-sm text-pencil-soft">Kata penghubung dan tawa (yang, aja, wkwk) sudah disaring.</p>
+        <p className="mt-1 text-sm text-pencil-soft">Kata sambung sama tawa (yang, aja, wkwk) udah disaring yaaa.</p>
       </div>
       {stats.topEmoji.length > 0 && (
         <div>

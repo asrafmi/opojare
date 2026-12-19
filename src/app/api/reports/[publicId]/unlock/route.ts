@@ -6,9 +6,9 @@ type Context = { params: Promise<{ publicId: string }> }
 
 // Prototype Fase 0: membuka tanpa bayar. Dimatikan kecuali ALLOW_FAKE_UNLOCK=true.
 export async function POST(_request: Request, { params }: Context) {
-  if (!canFakeUnlock()) return fail('unavailable', 'Pembayaran belum tersedia.', 403)
+  if (!canFakeUnlock()) return fail('unavailable', 'Pembayarannya belum tersedia yaaa.', 403)
   const { publicId } = await params
-  if (!isPublicId(publicId)) return fail('not_found', 'Laporan tidak ditemukan.', 404)
+  if (!isPublicId(publicId)) return fail('not_found', 'Laporannya ngga ketemuuu.', 404)
   const unlocked = await setUnlocked(publicId)
-  return unlocked ? ok({ unlocked: true }) : fail('not_found', 'Laporan tidak ditemukan.', 404)
+  return unlocked ? ok({ unlocked: true }) : fail('not_found', 'Laporannya ngga ketemuuu.', 404)
 }

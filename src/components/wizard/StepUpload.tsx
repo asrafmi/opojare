@@ -19,7 +19,7 @@ export function StepUpload({ update, next, back }: StepProps) {
       update({ parsed, merge: {}, rename: {}, me: null })
       next()
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'File ini tidak bisa dibaca.')
+      setError(e instanceof Error ? e.message : 'Filenya ngga bisa dibacaaa.')
     } finally {
       setIsReading(false)
     }
@@ -27,29 +27,29 @@ export function StepUpload({ update, next, back }: StepProps) {
 
   return (
     <div>
-      <h2 className="font-serif text-3xl">Unggah chat WhatsApp</h2>
+      <h2 className="font-serif text-3xl">Unggah chat WhatsApp kamuuu</h2>
 
-      <p className="mt-4 text-sm font-semibold">Sumber chat</p>
+      <p className="mt-4 text-sm font-semibold">Chatnya dari mana nihhh?</p>
       <ul className="mt-2 flex flex-wrap gap-2" aria-label="Sumber chat">
         <li className="rounded-lg border-2 border-pen bg-wash px-4 py-2 font-semibold text-pen-dark">WhatsApp</li>
         <li className="rounded-lg border-2 border-dashed border-rule px-4 py-2 text-pencil-soft">
-          Telegram, segera hadir
+          Telegram, segera hadirrr
         </li>
         <li className="rounded-lg border-2 border-dashed border-rule px-4 py-2 text-pencil-soft">
-          Instagram, segera hadir
+          Instagram, segera hadirrr
         </li>
       </ul>
 
       <details className="mt-5 rounded-card border-2 border-rule p-4">
-        <summary className="cursor-pointer font-semibold">Cara export chat dari WhatsApp</summary>
+        <summary className="cursor-pointer font-semibold">Gimana sih cara export chat dari WhatsApp yaaa?</summary>
         <div className="mt-3 space-y-3 text-pencil-soft">
           <p>
-            <strong className="text-pencil">Android:</strong> buka chat, ketuk titik tiga, pilih Lainnya, lalu Ekspor
-            chat. Pilih <em>Tanpa media</em>. Simpan file zip atau txt-nya.
+            <strong className="text-pencil">Android:</strong> buka chatnya, ketuk titik tiga, pilih Lainnya, terus Ekspor
+            chattt. Pilih <em>Tanpa media</em> yaaa. Simpan file zip atau txt hasilnyaaa.
           </p>
           <p>
-            <strong className="text-pencil">iPhone:</strong> buka chat, ketuk nama kontak atau grup di atas, gulir ke
-            bawah, pilih Ekspor chat, lalu <em>Tanpa media</em>. Simpan ke Berkas.
+            <strong className="text-pencil">iPhone:</strong> buka chatnya, ketuk nama kontak atau grup di atas, gulir ke
+            bawah, pilih Ekspor chat, terus pilih <em>Tanpa media</em> yaaa. Simpan ke Berkas yaaa.
           </p>
         </div>
       </details>
@@ -64,13 +64,13 @@ export function StepUpload({ update, next, back }: StepProps) {
           onChange={(e) => void handleFile(e.target.files?.[0])}
         />
         <label htmlFor="chat-file" className="block font-semibold">
-          File export chat (.zip atau .txt)
+          File export chat kamuu (.zip atau .txt)
         </label>
         <p className="mt-1 text-sm text-pencil-soft">
-          File dibuka di browsermu. Nomor HP disamarkan sebelum ada yang dikirim ke server.
+          Filenya dibuka di browser kamuu. Nomor HP disamarin dulu sebelum ada yang dikirim ke serverrr.
         </p>
         <Button className="mt-4" onClick={() => inputRef.current?.click()} disabled={isReading} type="button">
-          {isReading ? 'Membaca chat...' : 'Pilih file'}
+          {isReading ? 'Lagi dibaca, bentarr...' : 'Pilih filee'}
         </Button>
       </div>
 
@@ -82,7 +82,7 @@ export function StepUpload({ update, next, back }: StepProps) {
 
       <div className="mt-6">
         <Button variant="ghost" onClick={back} type="button">
-          Kembali
+          Kembalii
         </Button>
       </div>
     </div>

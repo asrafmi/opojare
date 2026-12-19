@@ -7,10 +7,10 @@ type Context = { params: Promise<{ publicId: string }> }
 
 export async function GET(_request: Request, { params }: Context) {
   const { publicId } = await params
-  if (!isPublicId(publicId)) return fail('not_found', 'Laporan tidak ditemukan.', 404)
+  if (!isPublicId(publicId)) return fail('not_found', 'Laporannya ngga ketemuuu.', 404)
 
   const report = await getReportByPublicId(publicId)
-  if (!report) return fail('not_found', 'Laporan tidak ditemukan atau sudah dihapus.', 404)
+  if (!report) return fail('not_found', 'Laporannya ngga ketemu atau udah dihapusss.', 404)
 
   if (report.status === 'queued' || report.status === 'processing') after(() => kickQueued())
 
