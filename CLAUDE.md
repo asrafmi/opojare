@@ -25,7 +25,7 @@ SaaS analisis chat WhatsApp untuk pasar Indonesia. User mengunggah export chat (
 
 ## Stack Fase 0 (menggantikan PRD bagian 10 untuk prototype)
 Next.js (frontend, parsing di browser), route handler Next.js (API), Supabase Postgres (migrasi SQL di `supabase/migrations/`, akses hanya dari server), Anthropic API sebagai satu-satunya LLM. Tanpa Redis/BullMQ: pekerjaan latar jalan di proses Node dengan status di tabel. Midtrans atau Xendit untuk QRIS baru di Fase 1.
-Konvensi kode: `docs/CODING_CONVENTIONS.md`. Cara menjalankan dan hasil ukur Fase 0: `README.md`.
+Konvensi kode: `docs/CODING_CONVENTIONS.md`. Cara menjalankan, hasil ukur Fase 0, dan **status progres (sudah dan belum dikerjakan)**: `README.md`. Perbarui bagian Status progres di README setiap selesai mengerjakan fitur.
 
 ## Fase sekarang: Fase 0 prototype
 Lihat PRD bagian 13. Tanpa pembayaran dan tanpa akun. Fokus: alur unggah, Chat Wrapped, pipeline laporan Mas Topik dan Mbak Gendis, dan mengukur biaya token per 1.000 pesan.

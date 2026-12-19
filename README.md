@@ -2,7 +2,49 @@
 
 SaaS analisis chat WhatsApp untuk pasar Indonesia. Produk dan keputusan ada di [docs/PRD.md](docs/PRD.md), aturan isi laporan di [docs/panduan-laporan.md](docs/panduan-laporan.md), konvensi kode di [docs/CODING_CONVENTIONS.md](docs/CODING_CONVENTIONS.md).
 
-Status: **Fase 0 (prototype)**. Tanpa pembayaran, tanpa email, tanpa akun.
+Status: **Fase 0 (prototype)**, alur utamanya sudah jalan dari unggah sampai laporan. Tanpa pembayaran, tanpa email, tanpa akun. Rincian ada di bagian [Status progres](#status-progres).
+
+## Status progres
+
+Terakhir diperbarui: 19 Desember 2026. Fase 0 hampir selesai: yang tersisa tinggal uji dengan chat nyata dan beberapa keputusan produk.
+
+### Selesai dan sudah dicek
+
+| Bagian | Keterangan |
+|---|---|
+| Wizard 7 langkah | Jenis chat, unggah, cek peserta, nama dan "ini saya", bahasa, konfirmasi. Saat ini hanya **Romantis** dan **Grup teman** yang tampil (flag `ENABLED_CATEGORY_IDS` di `src/components/wizard/types.ts`). Kategori lain disembunyikan sampai persona-nya siap. |
+| Parsing di browser | Zip dan txt, format Android dan iOS (sampel sintetis), nomor HP disamarkan sebelum dikirim. |
+| Chat Wrapped | 7 layar, dihitung di browser, gratis. |
+| Pipeline laporan | Mas Topik (grup) dan Mbak Gendis (romantis): catatan per periode, kerangka, tulis tiap bagian, validasi angka dan kutipan. Berjalan di proses Node lewat `after()`, status di tabel `reports`, klien polling. |
+| Halaman laporan | Bagian terkunci tidak pernah dikirim ke browser (teks pengisi dari server), buka kunci palsu lewat `ALLOW_FAKE_UNLOCK`, hapus laporan, retensi otomatis `pg_cron`. |
+| Pencatatan token | Tabel `llm_calls` mencatat token tiap panggilan, tanpa isi chat. |
+| Visual persona | Avatar lima persona, foto nongkrong di hero landing, tokoh berdiri di tiap section landing (Mas Topik, Mbak Gendis, Bude Sri) dan di halaman privasi (Bang Ojan dan Kak Sasa). Komponen: `PersonaAvatar`, `Standee`. |
+| Gaya bahasa UI | Semua teks UI sudah mengikuti aturan "kekinian dan typing ganteng" ([konvensi bagian 8](docs/CODING_CONVENTIONS.md)). Isi laporan persona tidak termasuk, itu diatur prompt persona. |
+| Tombol | Satu komponen `Button` dan `ButtonLink`: kursor pointer, hover mengecil 98% dan naik sedikit, tidak aktif saat disabled. |
+| Pengecekan | `pnpm typecheck`, `pnpm lint`, `pnpm test` (36 tes), `pnpm build`, dan `pnpm ui-smoke` (wizard sampai hapus laporan di layar 390px) lolos pada pemeriksaan terakhir. `pnpm e2e` lolos pada Fase 0 awal. |
+
+### Belum dikerjakan
+
+**Produk dan keputusan (menunggu keputusan Acho)**
+- Slot dan prompt Mas Topik masih berorientasi kantor (mis. "Hierarki Kekuasaan: Siapa Bos Asli, Siapa Badut"). Perlu diputuskan apakah disesuaikan untuk grup teman, karena sekarang Grup teman dibaca Mas Topik.
+- Label Bang Ojan "(Tongkrongan), segera hadir" di landing perlu ditinjau, karena tongkrongan sekarang sudah dibaca Mas Topik.
+- Halaman tunggu belum menampilkan avatar persona (respons status belum membawa persona).
+- Gambar Open Graph (bisa dari foto nongkrong) dan ikon aplikasi.
+
+**Kualitas dan verifikasi**
+- Uji dengan 5 sampai 10 export WhatsApp nyata (Android dan iOS). Sampai sekarang hanya chat sintetis, jadi ukuran kualitas laporan dan biaya belum mewakili dunia nyata (PRD bagian 13).
+- Pemeriksa deteksi krisis dan filter identitas masih lewat instruksi prompt, belum ada validator kode.
+- Komentar persona per layar Wrapped, dan stopword Jawa dan Sunda yang bisa diperbarui tanpa deploy.
+- Belum ada pengecek otomatis untuk aturan copy UI (huruf digandakan, tanpa tanda hubung). Saat ini dijaga manual lewat checklist di konvensi bagian 12.
+
+**Hukum dan keamanan (wajib sebelum versi berbayar)**
+- Kajian hukum UU PDP, dan verifikasi kebijakan retensi serta pemakaian data penyedia model (PRD bagian 14). Halaman privasi masih berlabel draf.
+- Kunci Anthropic dan Supabase pernah terpapar di percakapan, jadi sebaiknya diputar (rotate) sebelum dipakai di luar prototype.
+
+**Fase berikutnya (di luar Fase 0)**
+- Pembayaran QRIS (Midtrans atau Xendit), email berisi link rahasia, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1).
+- Persona Bang Ojan, Kak Sasa, Bude Sri, laporan lanjutan, kartu Instagram Story (PRD Fase 2).
+- Deploy ke host dengan proses Node yang hidup lama, dan beta tertutup 50 sampai 100 user.
 
 ## Stack
 
@@ -46,16 +88,6 @@ Fixture di `fixtures/` adalah chat sintetis (dibuat `fixtures/generate.ts`). Jan
 | Grup kantor (Mas Topik, dibaca langsung) | 1.074 | 88 dtk | 19,8 rb (+46,2 rb cache write) | 20,2 rb | 369,7 rb |
 | Berdua (Mbak Gendis, lewat catatan Haiku) | 2.665 | 117 sampai 145 dtk | 112 sampai 119 rb | 31 sampai 39 rb | 55 sampai 79 rb |
 
-Per 1.000 pesan: output sekitar 12 sampai 19 rb token. Harga per token belum diverifikasi, jadi biaya rupiah per laporan belum dihitung (PRD bagian 14). Bagian gratis sekitar 20 sampai 24 persen isi laporan. Validasi membuang 0 sampai 1 kalimat per laporan di fixture ini.
+Per 1.000 pesan: output sekitar 12 sampai 19 rb token. Model yang dipakai: Sonnet 5.5 untuk menulis dan Haiku 5.5 untuk catatan per periode. Dengan harga resmi (Sonnet 5.5: $2 input, $10 output per juta token; Haiku 5.5: $0,10 input, $0,50 output untuk prompt sampai 100 rb token; cache read jauh lebih murah), satu laporan sekitar $0,34 sampai $0,39, atau kira kira Rp5.600 sampai Rp6.500 dengan asumsi kurs Rp16.500 per dolar. Angka ini dari chat sintetis, jadi anggap perkiraan kasar. Bagian gratis sekitar 20 sampai 24 persen isi laporan. Validasi membuang 0 sampai 1 kalimat per laporan di fixture ini.
 
 Catatan: hasil sintetis terlalu rapi dibanding chat nyata. Angka asli baru bisa diambil dari 5 sampai 10 chat nyata (PRD 13).
-
-## Yang belum dikerjakan
-
-- Pembayaran (Midtrans atau Xendit), email, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1 dan 2).
-- Persona Bang Ojan, Kak Sasa, Bude Sri.
-- Kajian hukum UU PDP, verifikasi kebijakan retensi penyedia model, dan harga token (PRD bagian 14).
-- Avatar persona, ikon, dan gambar Open Graph (dibuat Acho).
-- Uji dengan export WhatsApp nyata Android dan iOS (parser baru diuji dengan sampel sintetis dan format yang didokumentasikan).
-- Komentar persona per layar Wrapped, stopword Jawa dan Sunda yang bisa diperbarui tanpa deploy.
-- Pemeriksa deteksi krisis dan filter identitas masih lewat instruksi prompt, belum ada validator kode.
