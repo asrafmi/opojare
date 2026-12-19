@@ -1,5 +1,6 @@
 import 'server-only'
-import { canFakeUnlock } from '@/lib/env'
+import { canFakeUnlock, isPaymentEnabled, priceEnv } from '@/lib/env'
+import { priceFor } from '@/lib/payments/pricing'
 import type { ReportRow, SectionRow } from '@/lib/supabase/rows'
 import { buildFillerBlocks, sentencesOf } from './filler'
 import type { Block, PublicReport, PublicSection } from './types'
@@ -45,6 +46,8 @@ export function toPublicReport(report: ReportRow, sections: SectionRow[]): Publi
     freePercent: report.unlocked || allWords === 0 ? 100 : Math.round((freeWords / allWords) * 100),
     unlocked: report.unlocked,
     canFakeUnlock: canFakeUnlock(),
+    canPay: isPaymentEnabled(),
+    price: priceFor(report.message_count, priceEnv()),
     expiresAt: report.expires_at,
     sections: publicSections,
     nextIdeas: report.next_ideas,

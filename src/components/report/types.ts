@@ -7,8 +7,3 @@ export type ReportState =
   | { kind: 'missing' }
   | { kind: 'deleted' }
   | { kind: 'ready'; report: PublicReport }
-
-export interface ApiEnvelope<T> {
-  data?: T
-  error?: { code: string; message: string }
-}

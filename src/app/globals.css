@@ -16,6 +16,16 @@
   --color-highlight: #ffe27a;
   --color-lime: #c6ff00;
   --radius-card: 0.75rem;
+  --animate-loading: loading 1.2s ease-in-out infinite;
+
+  @keyframes loading {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(200%);
+    }
+  }
 }
 
 @theme inline {
@@ -91,6 +101,11 @@
   background: linear-gradient(transparent 38%, var(--color-highlight) 38%, var(--color-highlight) 92%, transparent 92%);
   font-weight: 700;
   padding: 0 0.1em;
+}
+
+/* Cuma paragraf penutup yang memudar, sampai 60%: teks isi masih 4.5:1, label kutipan yang pucat ngga boleh ikut. */
+.fade-end > div > p:last-child {
+  mask-image: linear-gradient(to bottom, black calc(100% - 6rem), rgb(0 0 0 / 0.6));
 }
 
 .locked-blur {

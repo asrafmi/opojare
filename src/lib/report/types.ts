@@ -38,6 +38,9 @@ export interface PublicReport {
   freePercent: number
   unlocked: boolean
   canFakeUnlock: boolean
+  canPay: boolean
+  /** Rupiah, dihitung server dari jumlah pesan. */
+  price: number
   expiresAt: string
   sections: PublicSection[]
   nextIdeas: string[]

@@ -31,7 +31,10 @@ export function sanitizePayload(payload: CreateReportPayload): CreateReportPaylo
     throw new PayloadError('persona_group', 'Mbak Gendis cuma baca chat berduaaa. Coba pilih Mas Topik buat grup yaaa.')
   }
   if (payload.messages.length > limits.maxMessages) {
-    throw new PayloadError('too_many_messages', `Chat ini kepanjangan nihh. Batas saat ini ${limits.maxMessages} pesan yaaa.`)
+    throw new PayloadError(
+      'too_many_messages',
+      `Chat ini kepanjangan nihhh. Batas saat ini ${limits.maxMessages} pesan yaaa.`,
+    )
   }
   if (payload.messages.length < limits.minMessages) {
     throw new PayloadError(

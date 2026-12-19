@@ -24,11 +24,11 @@ SaaS analisis chat WhatsApp untuk pasar Indonesia. User mengunggah export chat (
 * Log tidak boleh berisi isi chat.
 
 ## Stack Fase 0 (menggantikan PRD bagian 10 untuk prototype)
-Next.js (frontend, parsing di browser), route handler Next.js (API), Supabase Postgres (migrasi SQL di `supabase/migrations/`, akses hanya dari server), Anthropic API sebagai satu-satunya LLM. Tanpa Redis/BullMQ: pekerjaan latar jalan di proses Node dengan status di tabel. Midtrans atau Xendit untuk QRIS baru di Fase 1.
+Next.js (frontend, parsing di browser), route handler Next.js (API), Supabase Postgres (migrasi SQL di `supabase/migrations/`, akses hanya dari server), Anthropic API sebagai satu-satunya LLM. Tanpa Redis/BullMQ: pekerjaan latar jalan di proses Node dengan status di tabel. Pembayaran QRIS lewat iPaymu (`docs/payment-ipaymu.md`).
 Konvensi kode: `docs/CODING_CONVENTIONS.md`. Cara menjalankan, hasil ukur Fase 0, dan **status progres (sudah dan belum dikerjakan)**: `README.md`. Perbarui bagian Status progres di README setiap selesai mengerjakan fitur.
 
 ## Fase sekarang: Fase 0 prototype
-Lihat PRD bagian 13. Tanpa pembayaran dan tanpa akun. Fokus: alur unggah, Chat Wrapped, pipeline laporan Mas Topik dan Mbak Gendis, dan mengukur biaya token per 1.000 pesan.
+Lihat PRD bagian 13. Tanpa akun. Pembayaran iPaymu sedang disiapkan di sandbox dan belum menerima uang asli (syaratnya di `docs/payment-ipaymu.md` Tahap 5). Fokus: alur unggah, Chat Wrapped, pipeline laporan Mas Topik dan Mbak Gendis, dan mengukur biaya token per 1.000 pesan.
 
 ## Gaya tulisan
 * Semua teks yang dirender di UI memakai bahasa kekinian, jangan baku (`tidak` jadi `ngga`, `sudah` jadi `udah`, dst), dan "typing ganteng": gandakan huruf terakhir kata yang diucapkan agak panjang (`gratiss`, `kamuu`), dan kata terakhir tiap kalimat diberi 3 huruf akhir, misalnya "kamuu pasti bakal sukaa dengan hasilnyaaa". Aturan lengkap, pengecualian, dan contoh ada di `docs/CODING_CONVENTIONS.md` bagian 8 (Copy).

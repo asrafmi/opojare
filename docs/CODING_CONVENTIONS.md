@@ -14,6 +14,7 @@ Repo ini baru mulai, jadi tidak ada "kode lama" sebagai alasan. Semua aturan ber
 | API | Route handler Next.js (`app/api/**/route.ts`) | Tanpa NestJS, tanpa server terpisah |
 | Database | Supabase (PostgreSQL), project hosted | Lewat `@supabase/supabase-js` + migrasi SQL ala `hris-app`. Tanpa Redis, tanpa Supabase Auth, tanpa ORM tambahan |
 | Pekerjaan latar | Proses Node yang sama, status di tabel Postgres | **Tanpa BullMQ**, lihat bagian 5 |
+| HTTP | axios, lewat `src/lib/http.ts` | Dipakai browser dan server |
 | LLM | Anthropic API (`@anthropic-ai/sdk`) | Satu-satunya provider. Nama model dari `process.env` |
 | Styling | Tailwind CSS v4 dengan token dari PRD 6B | Tanpa pustaka komponen berat |
 | Test | Vitest | Untuk logika murni (parser, statistik, validator) |
@@ -29,7 +30,7 @@ Tidak ada dependensi baru tanpa alasan tertulis di PR. Sebelum menambah paket, c
 
 ### KISS: tulis yang paling sederhana yang berfungsi
 - Pilih solusi paling lurus sebelum menambah abstraksi. Tiga baris yang mirip lebih baik daripada helper yang dipakai sekali.
-- Jangan menambah opsi, flag, atau config untuk kebutuhan yang belum ada. Fase 0 tanpa pembayaran dan tanpa akun: jangan menyiapkan tabel atau field untuk itu.
+- Jangan menambah opsi, flag, atau config untuk kebutuhan yang belum ada. Tanpa akun: jangan menyiapkan tabel atau field untuk itu. Pembayaran mengikuti [payment-ipaymu.md](payment-ipaymu.md).
 - Satu fungsi, satu alur yang bisa dibaca dari atas ke bawah. Hindari nesting lebih dari 3 level; pakai early return.
 - Kode yang jelas tidak butuh komentar (aturannya di bagian 3).
 
@@ -39,6 +40,19 @@ Tidak ada dependensi baru tanpa alasan tertulis di PR. Sebelum menambah paket, c
 - Konstanta, label, daftar stopword, dan konfigurasi persona didefinisikan sekali dan di-import.
 - Tipe data yang melewati batas browser ke server (hasil parse chat, payload laporan) didefinisikan **sekali** di `src/lib/types/` dan dipakai kedua sisi.
 - UI: warna, font, radius datang dari token (bagian 8), bukan ditulis ulang per komponen.
+
+### Pustaka pihak ketiga dibungkus
+Kode aplikasi memanggil modul kita, bukan pustakanya, supaya ganti pustaka cukup ubah satu tempat.
+
+| Pustaka | Satu satunya pengimpor |
+|---|---|
+| axios | `src/lib/http.ts` (dijaga ESLint). Jangan pakai `fetch` langsung di `src/` |
+| `@anthropic-ai/sdk` | `src/lib/llm/` |
+| `@supabase/supabase-js` | `src/lib/supabase/` |
+| JSZip | `src/lib/parser/read-zip.ts` |
+| clsx, tailwind-merge | `src/lib/cn.ts` |
+
+Dikecualikan: React dan Next (framework), zod (bahasa skema yang dipakai lintas modul), dan skrip di `scripts/`.
 
 ### SOLID
 | Prinsip | Artinya di repo ini | Contoh |
@@ -98,6 +112,9 @@ src/
     personas/             # definisi persona + prompt (lihat bagian 6)
     report/               # pipeline: ringkas, tulis, validasi, kunci/paywall
     llm/                  # satu-satunya tempat yang menyentuh SDK Anthropic
+    payments/             # harga dan iPaymu
+    api-client.ts         # satu-satunya tempat browser memanggil API
+    http.ts               # pembungkus axios
     supabase/             # klien admin, query per tabel, database.types.ts (hasil generate)
     types/                # tipe bersama browser dan server
     env.ts                # satu-satunya tempat membaca process.env

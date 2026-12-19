@@ -49,6 +49,11 @@ describe('toPublicReport', () => {
     expect(locked).toContain('Dimas: Julukan')
   })
 
+  it('menentukan harga di server dari jumlah pesan', () => {
+    expect(toPublicReport(report, sections).price).toBe(29_000)
+    expect(toPublicReport({ ...report, message_count: 10_001 }, sections).price).toBe(59_000)
+  })
+
   it('membuka semua bagian setelah dibuka kuncinya', () => {
     const open = toPublicReport({ ...report, unlocked: true }, sections)
     expect(open.sections.every((s) => !s.locked)).toBe(true)

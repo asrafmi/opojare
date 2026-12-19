@@ -20,8 +20,9 @@ Terakhir diperbarui: 19 Desember 2026. Fase 0 hampir selesai: yang tersisa tingg
 | Pencatatan token | Tabel `llm_calls` mencatat token tiap panggilan, tanpa isi chat. |
 | Visual persona | Avatar lima persona, foto nongkrong di hero landing, tokoh berdiri di tiap section landing (Mas Topik, Mbak Gendis, Bude Sri) dan di halaman privasi (Bang Ojan dan Kak Sasa). Komponen: `PersonaAvatar`, `Standee`. |
 | Gaya bahasa UI | Semua teks UI sudah mengikuti aturan "kekinian dan typing ganteng" ([konvensi bagian 8](docs/CODING_CONVENTIONS.md)). Isi laporan persona tidak termasuk, itu diatur prompt persona. |
+| Persiapan pembayaran iPaymu | Harga dihitung server (Rp29.000, Rp59.000 di atas 10.000 pesan), tanda tangan request beserta test, kartu gembok baru (harga, ikon gembok, ujung bagian gratis memudar) dan layar peralihan. Tombol bayar mati karena `PAYMENT_ENABLED=false`. Rencana dan sisa tahapan di [docs/payment-ipaymu.md](docs/payment-ipaymu.md). |
 | Tombol | Satu komponen `Button` dan `ButtonLink`: kursor pointer, hover mengecil 98% dan naik sedikit, tidak aktif saat disabled. |
-| Pengecekan | `pnpm typecheck`, `pnpm lint`, `pnpm test` (36 tes), `pnpm build`, dan `pnpm ui-smoke` (wizard sampai hapus laporan di layar 390px) lolos pada pemeriksaan terakhir. `pnpm e2e` lolos pada Fase 0 awal. |
+| Pengecekan | `pnpm typecheck`, `pnpm lint`, `pnpm test` (47 tes), dan `pnpm build` lolos pada pemeriksaan terakhir. `pnpm ui-smoke` (wizard sampai hapus laporan di layar 390px) dan `pnpm e2e` belum dijalankan ulang sejak perubahan kartu gembok. |
 
 ### Belum dikerjakan
 
@@ -42,7 +43,7 @@ Terakhir diperbarui: 19 Desember 2026. Fase 0 hampir selesai: yang tersisa tingg
 - Kunci Anthropic dan Supabase pernah terpapar di percakapan, jadi sebaiknya diputar (rotate) sebelum dipakai di luar prototype.
 
 **Fase berikutnya (di luar Fase 0)**
-- Pembayaran QRIS (Midtrans atau Xendit), email berisi link rahasia, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1).
+- Pembayaran iPaymu: tabel `orders`, route bayar dan callback ([rencana](docs/payment-ipaymu.md), uji sandbox sudah dilakukan). Lalu email berisi link rahasia, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1).
 - Persona Bang Ojan, Kak Sasa, Bude Sri, laporan lanjutan, kartu Instagram Story (PRD Fase 2).
 - Deploy ke host dengan proses Node yang hidup lama, dan beta tertutup 50 sampai 100 user.
 

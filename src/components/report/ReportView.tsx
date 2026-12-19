@@ -4,9 +4,12 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { Button, ButtonLink } from '@/components/ui/Button'
 import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
+import { cn } from '@/lib/cn'
 import type { PublicReport } from '@/lib/report/types'
 import { Blocks } from './Blocks'
 import { LockCard, StickyUnlockBar } from './LockCard'
+import { RedirectScreen } from './RedirectScreen'
+import { useUnlock } from './use-unlock'
 
 const PERSONA_NAME = { 'mas-topik': 'Mas Topik', 'mbak-gendis': 'Mbak Gendis' } as const
 
@@ -19,7 +22,9 @@ interface Props {
 export function ReportView({ report, onUnlocked, onDelete }: Props) {
   const [isConfirmingDelete, setIsConfirmingDelete] = useState(false)
   const [copied, setCopied] = useState(false)
+  const unlock = useUnlock(report, onUnlocked)
   const firstLocked = report.sections.find((s) => s.locked)
+  const lastFree = firstLocked && report.sections[report.sections.indexOf(firstLocked) - 1]
   const intro = report.sections.find((s) => s.key === 'intro')
   const body = report.sections.filter((s) => s.key !== 'intro')
 
@@ -54,14 +59,16 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
         </header>
 
         {intro && (
-          <section className="mt-8" aria-label="Pembuka">
+          <section className={cn('mt-8', intro === lastFree && 'fade-end')} aria-label="Pembuka">
             <Blocks blocks={intro.blocks} persona={report.persona} />
           </section>
         )}
 
         {body.map((section) => (
           <section key={section.position} className="mt-12" aria-labelledby={`s-${section.position}`}>
-            {section === firstLocked && <LockCard report={report} onUnlocked={onUnlocked} />}
+            {section === firstLocked && (
+              <LockCard freePercent={report.freePercent} price={report.price} unlock={unlock} />
+            )}
             <h2 id={`s-${section.position}`} className="font-serif text-3xl">
               {section.title}
             </h2>
@@ -72,7 +79,7 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
                 <Blocks blocks={section.blocks} persona={report.persona} locked />
               </div>
             ) : (
-              <div className="mt-4">
+              <div className={cn('mt-4', section === lastFree && 'fade-end')}>
                 <Blocks blocks={section.blocks} persona={report.persona} />
               </div>
             )}
@@ -94,9 +101,10 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
 
         <footer className="mt-12 space-y-4 border-t-2 border-rule pt-6">
           <p className="text-sm text-pencil-soft">
-            Laporan ini dibuat sama AI dari chat yang kamu unggahhh. Ini bukan konseling atau diagnosis yaaa. Disimpen sampai{' '}
-            {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
-            {" "} yaaa.
+            Laporan ini dibuat sama AI dari chat yang kamu unggahhh. Ini bukan konseling atau diagnosis yaaa. Disimpen
+            sampai{' '}
+            {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}{' '}
+            yaaa.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button variant="secondary" type="button" onClick={() => void copyLink()}>
@@ -127,7 +135,8 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
           </p>
         </footer>
       </main>
-      {firstLocked && <StickyUnlockBar report={report} onUnlocked={onUnlocked} />}
+      {firstLocked && <StickyUnlockBar freePercent={report.freePercent} unlock={unlock} />}
+      {unlock.isRedirecting && <RedirectScreen />}
     </div>
   )
 }

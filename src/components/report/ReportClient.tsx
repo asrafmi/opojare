@@ -2,19 +2,12 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { Button, ButtonLink } from '@/components/ui/Button'
-import type { PublicReport } from '@/lib/report/types'
+import { deleteReport, getReport, getReportStatus } from '@/lib/api-client'
 import { ProcessingView } from './ProcessingView'
 import { ReportView } from './ReportView'
-import type { ApiEnvelope, ReportState } from './types'
+import type { ReportState } from './types'
 
 const POLL_MS = 3000
-
-interface StatusData {
-  status: 'queued' | 'processing' | 'done' | 'failed'
-  stage: string | null
-  progress: number
-  errorCode: string | null
-}
 
 const FAILURE_COPY: Record<string, string> = {
   refused_minor:
@@ -25,10 +18,9 @@ export function ReportClient({ publicId }: { publicId: string }) {
   const [state, setState] = useState<ReportState>({ kind: 'loading' })
 
   const loadReport = useCallback(async () => {
-    const res = await fetch(`/api/reports/${publicId}`, { cache: 'no-store' })
-    const json = (await res.json()) as ApiEnvelope<PublicReport>
-    if (res.ok && json.data) setState({ kind: 'ready', report: json.data })
-    else if (res.status === 404) setState({ kind: 'missing' })
+    const { status, data } = await getReport(publicId)
+    if (data) setState({ kind: 'ready', report: data })
+    else if (status === 404) setState({ kind: 'missing' })
   }, [publicId])
 
   useEffect(() => {
@@ -37,11 +29,10 @@ export function ReportClient({ publicId }: { publicId: string }) {
 
     async function poll(): Promise<void> {
       try {
-        const res = await fetch(`/api/reports/${publicId}/status`, { cache: 'no-store' })
+        const res = await getReportStatus(publicId)
         if (cancelled) return
         if (res.status === 404) return setState({ kind: 'missing' })
-        const json = (await res.json()) as ApiEnvelope<StatusData>
-        const status = json.data
+        const status = res.data
         if (!status) throw new Error('status kosong')
         if (status.status === 'done') return await loadReport()
         if (status.status === 'failed') return setState({ kind: 'failed', code: status.errorCode })
@@ -60,8 +51,8 @@ export function ReportClient({ publicId }: { publicId: string }) {
   }, [publicId, loadReport])
 
   async function remove(): Promise<void> {
-    const res = await fetch(`/api/reports/${publicId}`, { method: 'DELETE' })
-    if (res.ok) setState({ kind: 'deleted' })
+    const { data } = await deleteReport(publicId)
+    if (data) setState({ kind: 'deleted' })
   }
 
   switch (state.kind) {
@@ -87,7 +78,9 @@ export function ReportClient({ publicId }: { publicId: string }) {
         />
       )
     case 'deleted':
-      return <Message title="Laporannya udah dihapusss" body="Laporan sama data chat kamu udah dihapus dari server yaaa." />
+      return (
+        <Message title="Laporannya udah dihapusss" body="Laporan sama data chat kamu udah dihapus dari server yaaa." />
+      )
     case 'missing':
       return (
         <Message

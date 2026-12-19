@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 import { Button } from '@/components/ui/Button'
 import { PersonaAvatar } from '@/components/ui/PersonaAvatar'
+import { createReport } from '@/lib/api-client'
 import { cn } from '@/lib/cn'
 import { toWireMessages } from '@/lib/parser/participants'
 import { defaultPersonaFor, PERSONAS } from '@/lib/personas'
@@ -11,7 +12,7 @@ import type { CreateReportPayload, PersonaId } from '@/lib/types/chat'
 import { displayName, useFinalChat } from './use-final-chat'
 import type { StepProps } from './types'
 
-const CREATE_FAILED_COPY = 'Laporannya belum bisa dibuat nihh. Coba lagi bentar lagi yaaa.'
+const CREATE_FAILED_COPY = 'Laporannya belum bisa dibuat nihhh. Coba lagi bentar lagi yaaa.'
 
 export function StepConfirm({ data, update, back }: StepProps) {
   const router = useRouter()
@@ -42,18 +43,13 @@ export function StepConfirm({ data, update, back }: StepProps) {
       messages: wire,
     }
     try {
-      const res = await fetch('/api/reports', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      })
-      const json = (await res.json()) as { data?: { publicId: string }; error?: { message: string } }
-      if (!res.ok || !json.data) throw new Error(json.error?.message ?? CREATE_FAILED_COPY)
-      router.push(`/laporan/${json.data.publicId}`)
-    } catch (e) {
-      setError(e instanceof Error ? e.message : CREATE_FAILED_COPY)
-      setIsSending(false)
+      const { data: created, error: failure } = await createReport(payload)
+      if (created) return router.push(`/laporan/${created.publicId}`)
+      setError(failure?.message ?? CREATE_FAILED_COPY)
+    } catch {
+      setError(CREATE_FAILED_COPY)
     }
+    setIsSending(false)
   }
 
   return (
@@ -90,7 +86,9 @@ export function StepConfirm({ data, update, back }: StepProps) {
                   <span className="text-lg font-bold">{p.name}</span>
                 </span>
                 <span className="mt-2 text-sm text-pencil-soft">{p.tagline}</span>
-                {disabled && <span className="mt-1 text-sm font-semibold text-ink-dark">Cuma buat chat berdua yaaa.</span>}
+                {disabled && (
+                  <span className="mt-1 text-sm font-semibold text-ink-dark">Cuma buat chat berdua yaaa.</span>
+                )}
               </label>
             )
           })}
@@ -102,7 +100,8 @@ export function StepConfirm({ data, update, back }: StepProps) {
           <strong className="text-pencil">
             {final.chat.messages.filter((m) => m.kind !== 'system').length.toLocaleString('id-ID')} pesan
           </strong>{' '}
-          dari {final.mergedNames.length} peserta bakal dibacaaa. Kamuu adalah <strong className="text-pencil">{me}</strong> yaaa.
+          dari {final.mergedNames.length} peserta bakal dibacaaa. Kamuu adalah{' '}
+          <strong className="text-pencil">{me}</strong> yaaa.
         </p>
         <p className="mt-2">
           Ini masih versi prototype, jadi belum ada pembayaran dan emailll. Abis laporannya jadi, simpan linknya yaa,
@@ -118,8 +117,8 @@ export function StepConfirm({ data, update, back }: StepProps) {
           className="mt-1 size-5 accent-pen"
         />
         <span>
-          Aku peserta chat ini dan boleh ngunggahnyaaa. Aku ngerti teks chat (nomor HP udah disamarin) dikirim ke server dan
-          penyedia model AI buat ditulis jadi laporannn.
+          Aku peserta chat ini dan boleh ngunggahnyaaa. Aku ngerti teks chat (nomor HP udah disamarin) dikirim ke server
+          dan penyedia model AI buat ditulis jadi laporannn.
         </span>
       </label>
 

@@ -34,6 +34,6 @@ export async function POST(request: Request) {
       reason: error instanceof Error ? error.name : 'unknown',
       detail: error instanceof DbError ? error.message.slice(0, 300) : undefined,
     })
-    return fail('server_error', 'Ada masalah di server nihh. Coba lagi bentar lagi yaaa.', 500)
+    return fail('server_error', 'Ada masalah di server nihhh. Coba lagi bentar lagi yaaa.', 500)
   }
 }

@@ -303,7 +303,7 @@ Avatar Mas Topik dan Mbak Gendis (dibuat dengan Gemini), ikon aplikasi, dan gamb
 * **Rekomendasi:** hybrid seperti di atas, yaitu bagian gratis plus kerangka dulu, sisanya setelah bayar. Dengan target konversi 10%, buka gembok instan tidak sepadan dengan biaya 9 laporan yang terbuang untuk setiap 1 laporan yang dibayar. Tampilkan progres yang jelas setelah bayar. [Medium Confidence], tergantung angka biaya per laporan yang baru diketahui di prototype.
 
 ### 7.5 Pembayaran
-* F17. QRIS dan e-wallet lewat payment gateway lokal (kandidat: Midtrans atau Xendit, **needs verification** soal biaya dan syarat merchant untuk produk digital).
+* F17. QRIS dan e-wallet lewat payment gateway lokal. Diputuskan 19 Desember 2026: **iPaymu** ([rencana](payment-ipaymu.md)). Syarat merchant untuk produk digital masih **needs verification**.
 * F18. Harga bertingkat berdasarkan jumlah pesan.
 * F19. Laporan lanjutan dan persona kedua untuk chat yang sama dengan harga lebih murah.
 
@@ -348,7 +348,7 @@ Mengikuti stack yang sudah dikuasai supaya cepat jalan.
 * **Database:** PostgreSQL untuk user, order, metadata laporan. Teks chat disimpan sementara di storage terenkripsi dengan TTL.
 * **LLM:** satu provider dulu. Tahap ringkas pakai model lebih murah, tahap tulis pakai model terbaik. Prompt per persona disimpan sebagai konfigurasi, bukan hardcode.
 * **Email:** layanan transactional email untuk kirim link laporan.
-* **Pembayaran:** Midtrans atau Xendit, webhook untuk mengubah status order.
+* **Pembayaran:** iPaymu, callback untuk mengubah status order.
 * **Deploy:** Docker, satu VPS atau layanan terkelola untuk awal. Pisahkan worker supaya bisa diskalakan sendiri.
 
 Risiko teknis utama: chat sangat besar melebihi konteks model, kutipan halusinasi, dan biaya. Validasi kutipan (F9) dan angka (F10) adalah pagar utama kualitas.
@@ -424,5 +424,5 @@ Semua target **[Low Confidence]**, belum ada baseline. Tujuan prototype adalah m
 
 * Harga per token model LLM yang akan dipakai, untuk menghitung biaya per laporan. **Needs verification.**
 * Kebijakan provider LLM soal pemakaian data API untuk pelatihan dan retensi. **Needs verification.**
-* Biaya dan syarat merchant Midtrans atau Xendit untuk produk digital. **Needs verification.**
+* Syarat merchant iPaymu untuk produk digital. **Needs verification.**
 * Format export WhatsApp terbaru di Android dan iOS, karena bisa berubah antar versi. **Needs verification** dengan contoh zip nyata dari kedua platform.

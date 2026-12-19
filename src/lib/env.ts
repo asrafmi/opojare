@@ -53,3 +53,25 @@ export function limitsEnv() {
 export function canFakeUnlock(): boolean {
   return process.env.ALLOW_FAKE_UNLOCK === 'true'
 }
+
+export function isPaymentEnabled(): boolean {
+  return process.env.PAYMENT_ENABLED === 'true'
+}
+
+export function ipaymuEnv() {
+  return {
+    baseUrl: strEnv('IPAYMU_BASE_URL', 'https://sandbox.ipaymu.com/api/v2'),
+    va: requireEnv('IPAYMU_VA'),
+    apiKey: requireEnv('IPAYMU_API_KEY'),
+    /** Cuma dipakai skrip uji sandbox. */
+    publicUrl: strEnv('PUBLIC_URL', ''),
+  }
+}
+
+export function priceEnv() {
+  return {
+    standard: intEnv('PRICE_STANDARD', 29_000, 1_000),
+    large: intEnv('PRICE_LARGE', 59_000, 1_000),
+    largeFromMessages: intEnv('PRICE_LARGE_FROM_MESSAGES', 10_001, 1),
+  }
+}
