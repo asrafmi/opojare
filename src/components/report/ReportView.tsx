@@ -96,7 +96,7 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
           <p className="text-sm text-pencil-soft">
             Laporan ini dibuat sama AI dari chat yang kamu unggahhh. Ini bukan konseling atau diagnosis yaaa. Disimpen sampai{' '}
             {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
-            , yaaa.
+            {" "} yaaa.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button variant="secondary" type="button" onClick={() => void copyLink()}>

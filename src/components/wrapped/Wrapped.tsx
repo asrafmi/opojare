@@ -54,7 +54,7 @@ export function Wrapped({ stats, onDone, onBack }: { stats: WrappedStats; onDone
               onClick={() => setIndex(i)}
               aria-label={`Layar ${i + 1}: ${s.label}`}
               aria-current={i === index ? 'step' : undefined}
-              className="flex size-11 items-center justify-center"
+              className="flex size-11 cursor-pointer items-center justify-center"
             >
               <span className={cn('size-3 rounded-full border-2 border-pen', i === index && 'bg-pen')} />
             </button>

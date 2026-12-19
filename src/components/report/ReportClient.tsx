@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
-import { ButtonLink } from '@/components/ui/Button'
+import { Button, ButtonLink } from '@/components/ui/Button'
 import type { PublicReport } from '@/lib/report/types'
 import { ProcessingView } from './ProcessingView'
 import { ReportView } from './ReportView'
@@ -106,13 +106,9 @@ function Message({ title, body, onDelete }: { title: string; body: string; onDel
       <div className="mt-6 flex flex-wrap justify-center gap-3">
         <ButtonLink href="/mulai">Mulai lagii</ButtonLink>
         {onDelete && (
-          <button
-            type="button"
-            onClick={onDelete}
-            className="min-h-11 px-4 font-semibold text-ink-dark underline underline-offset-4"
-          >
+          <Button variant="danger" type="button" onClick={onDelete}>
             Hapus data inii
-          </button>
+          </Button>
         )}
       </div>
     </main>

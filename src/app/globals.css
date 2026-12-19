@@ -33,6 +33,12 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /* Tailwind v4 mereset kursor tombol jadi default, kita balikin ke pointer. */
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+
   :focus-visible {
     outline: 3px solid var(--color-pen);
     outline-offset: 2px;

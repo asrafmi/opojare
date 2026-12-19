@@ -10,8 +10,9 @@ const VARIANTS = {
 
 type Variant = keyof typeof VARIANTS
 
+// Hover: mengecil jadi 98% dan naik sedikit. Tidak berlaku saat disabled atau saat user minta gerak dikurangi.
 const BASE =
-  'inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-base font-semibold transition-colors disabled:cursor-not-allowed'
+  'inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-base font-semibold transition duration-150 not-disabled:hover:-translate-y-0.5 not-disabled:hover:scale-98 motion-reduce:transition-colors motion-reduce:hover:transform-none disabled:cursor-not-allowed'
 
 interface CommonProps {
   variant?: Variant
