@@ -7,15 +7,20 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 }
 
-async function Report({ params }: { params: Promise<{ publicId: string }> }) {
-  const { publicId } = await params
-  return <ReportClient publicId={publicId} />
+interface Props {
+  params: Promise<{ publicId: string }>
+  searchParams: Promise<{ bayar?: string }>
 }
 
-export default function ReportPage({ params }: { params: Promise<{ publicId: string }> }) {
+async function Report({ params, searchParams }: Props) {
+  const [{ publicId }, { bayar }] = await Promise.all([params, searchParams])
+  return <ReportClient publicId={publicId} isReturningFromPayment={bayar === 'cek'} />
+}
+
+export default function ReportPage({ params, searchParams }: Props) {
   return (
     <Suspense fallback={<p className="p-8 text-center text-pencil-soft">Membuka laporan...</p>}>
-      <Report params={params} />
+      <Report params={params} searchParams={searchParams} />
     </Suspense>
   )
 }

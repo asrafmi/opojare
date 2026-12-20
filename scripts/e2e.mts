@@ -85,6 +85,25 @@ const { data: chat } = await db.from('report_chats').select('expires_at').eq('re
 const hours = (new Date(chat?.expires_at ?? 0).getTime() - Date.now()) / 3_600_000
 check(hours > 20 && hours < 25, `teks chat kedaluwarsa dalam ${hours.toFixed(1)} jam`)
 
+// Cek pembayaran cuma jalan kalau server menyala dengan PAYMENT_ENABLED=true dan kunci sandbox iPaymu.
+const pay = await fetch(`${base}/api/reports/${publicId}/pay`, { method: 'POST' })
+if (pay.status === 403) console.log('LEWAT cek pembayaran: PAYMENT_ENABLED bukan true')
+else {
+  check(pay.ok && !!pay.headers.get('set-cookie')?.includes('HttpOnly'), `mulai bayar di sandbox (${pay.status})`)
+  const { data: order } = await db.from('orders').select('ref').eq('report_id', row?.id).single()
+  const notify = await fetch(`${base}/api/payments/ipaymu/notify`, {
+    method: 'POST',
+    body: new URLSearchParams({ reference_id: order?.ref ?? '', trx_id: '999999999', status: 'berhasil' }),
+  })
+  const still = await (await fetch(`${base}/api/reports/${publicId}`)).text()
+  check(
+    notify.ok && JSON.parse(still).data.unlocked === false && lockedReal.every((t) => !still.includes(t)),
+    'callback palsu ngga membuka laporan dan teks terkunci tetap ngga bocor',
+  )
+  // Sebelum laporan dihapus, karena sesudahnya order ngga bisa dicari lewat report_id.
+  await db.from('orders').delete().eq('report_id', row?.id)
+}
+
 const unlock = await fetch(`${base}/api/reports/${publicId}/unlock`, { method: 'POST' })
 const after = (await (await fetch(`${base}/api/reports/${publicId}`)).json()) as {
   data: { sections: { locked: boolean }[]; unlocked: boolean }

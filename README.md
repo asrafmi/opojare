@@ -20,9 +20,9 @@ Terakhir diperbarui: 19 Desember 2026. Fase 0 hampir selesai: yang tersisa tingg
 | Pencatatan token | Tabel `llm_calls` mencatat token tiap panggilan, tanpa isi chat. |
 | Visual persona | Avatar lima persona, foto nongkrong di hero landing, tokoh berdiri di tiap section landing (Mas Topik, Mbak Gendis, Bude Sri) dan di halaman privasi (Bang Ojan dan Kak Sasa). Komponen: `PersonaAvatar`, `Standee`. |
 | Gaya bahasa UI | Semua teks UI sudah mengikuti aturan "kekinian dan typing ganteng" ([konvensi bagian 8](docs/CODING_CONVENTIONS.md)). Isi laporan persona tidak termasuk, itu diatur prompt persona. |
-| Persiapan pembayaran iPaymu | Harga dihitung server (Rp29.000, Rp59.000 di atas 10.000 pesan), tanda tangan request beserta test, kartu gembok baru (harga, ikon gembok, ujung bagian gratis memudar) dan layar peralihan. Tombol bayar mati karena `PAYMENT_ENABLED=false`. Rencana dan sisa tahapan di [docs/payment-ipaymu.md](docs/payment-ipaymu.md). |
+| Persiapan pembayaran iPaymu | Harga dihitung server (Rp29.000, Rp59.000 di atas 10.000 pesan), tanda tangan request beserta test, kartu gembok baru (harga, ikon gembok, ujung bagian gratis memudar) dan layar peralihan. Tabel `orders` sudah diterapkan di Supabase, dan inti bayar (buat pembayaran, cek ulang transaksi, buka laporan) sudah diuji ke sandbox. Route bayar, callback, halaman kembali, dan pesan "lagi dicek" sudah jadi dan diuji penuh di sandbox. Callback asli dari iPaymu belum pernah diterima (perlu domain publik). Tombol bayar tetap mati kecuali `PAYMENT_ENABLED=true`. Rencana dan sisa tahapan di [docs/payment-ipaymu.md](docs/payment-ipaymu.md). |
 | Tombol | Satu komponen `Button` dan `ButtonLink`: kursor pointer, hover mengecil 98% dan naik sedikit, tidak aktif saat disabled. |
-| Pengecekan | `pnpm typecheck`, `pnpm lint`, `pnpm test` (47 tes), dan `pnpm build` lolos pada pemeriksaan terakhir. `pnpm ui-smoke` (wizard sampai hapus laporan di layar 390px) dan `pnpm e2e` belum dijalankan ulang sejak perubahan kartu gembok. |
+| Pengecekan | `pnpm typecheck`, `pnpm lint`, `pnpm test` (77 tes), dan `pnpm build` lolos pada pemeriksaan terakhir. `pnpm ui-smoke` (wizard sampai hapus laporan di layar 390px) dan `pnpm e2e` belum dijalankan ulang sejak perubahan kartu gembok. |
 
 ### Belum dikerjakan
 
@@ -43,7 +43,7 @@ Terakhir diperbarui: 19 Desember 2026. Fase 0 hampir selesai: yang tersisa tingg
 - Kunci Anthropic dan Supabase pernah terpapar di percakapan, jadi sebaiknya diputar (rotate) sebelum dipakai di luar prototype.
 
 **Fase berikutnya (di luar Fase 0)**
-- Pembayaran iPaymu: tabel `orders`, route bayar dan callback ([rencana](docs/payment-ipaymu.md), uji sandbox sudah dilakukan). Lalu email berisi link rahasia, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1).
+- Pembayaran iPaymu: uji callback asli, lalu syarat produksi ([rencana](docs/payment-ipaymu.md) Tahap 5). Lalu email berisi link rahasia, kartu bagikan, mode bagikan dengan redaksi (PRD Fase 1).
 - Persona Bang Ojan, Kak Sasa, Bude Sri, laporan lanjutan, kartu Instagram Story (PRD Fase 2).
 - Deploy ke host dengan proses Node yang hidup lama, dan beta tertutup 50 sampai 100 user.
 
@@ -59,6 +59,8 @@ cp .env.example .env.local   # isi ANTHROPIC_API_KEY, SUPABASE_*; ALLOW_FAKE_UNL
 pnpm db:push                 # terapkan migrasi ke Supabase
 pnpm dev                     # atau: pnpm build && pnpm start
 ```
+
+Buat mencoba pembayaran di sandbox, isi `IPAYMU_VA`, `IPAYMU_API_KEY`, `APP_BASE_URL`, dan `PAYMENT_ENABLED=true` ([rencana](docs/payment-ipaymu.md)).
 
 Pekerjaan latar butuh proses Node yang hidup lama (`next start`, Docker, VPS). Jangan deploy ke platform serverless yang mematikan proses setelah response.
 

@@ -191,7 +191,8 @@ alter table orders enable row level security;
 
 * `on delete set null`: catatan transaksi tetap ada setelah laporan dihapus, untuk pembukuan. Tabel ini tidak berisi data pribadi.
 * Tambahkan trigger `set_updated_at` seperti di `reports`.
-* Fungsi SQL `mark_order_paid(...)`: mengubah order jadi `paid` dan `reports.unlocked = true` dalam satu transaksi. Aman dipanggil berulang.
+* Fungsi SQL `mark_order_paid(...)`: mengubah order jadi `paid` dan `reports.unlocked = true` dalam satu transaksi. Aman dipanggil berulang. Menjawab `paid`, `already`, atau `orphan` (laporannya sudah dihapus). Hanya `service_role` yang boleh memanggilnya.
+* Versi yang dipakai ada di `supabase/migrations/20261219142116_orders.sql`.
 
 ### 5.4 File
 
@@ -204,6 +205,9 @@ alter table orders enable row level security;
 | `src/app/api/reports/[publicId]/pay/route.ts` | Mulai bayar |
 | `src/app/api/payments/ipaymu/notify/route.ts` | Terima callback |
 | `src/app/bayar/kembali/route.ts` | Arahkan balik ke laporan |
+| `src/app/bayar/selesai/page.tsx` | Petunjuk kalau cookie tidak ada |
+| `src/lib/payments/callback.ts`, `return-cookie.ts` | Baca body callback, nama dan path cookie |
+| `src/components/report/use-payment-check.ts`, `PaymentStatus.tsx` | Cek ulang tiap 3 detik, berhenti setelah 20 kali, ada tombol cek lagi |
 | `src/components/report/LockCard.tsx` | Tombol bayar asli dan harga |
 | `src/components/report/ReportClient.tsx` | Keadaan "nunggu konfirmasi bayar" |
 | `src/lib/report/public-report.ts`, `types.ts` | Tambah `price` dan `canPay` |
@@ -229,7 +233,7 @@ Sebelum menulis route handler, baca panduan di `node_modules/next/dist/docs/` (l
 1. Baca body mentah, parse sesuai `Content-Type`, validasi dengan zod.
 2. Cari order lewat `reference_id`. Tidak ada: jawab 200 dan catat, supaya tidak diulang terus.
 3. Sudah `paid`: jawab 200.
-4. Panggil `/transaction` dengan `trx_id`, jalankan aturan 5.2 dan tabel status.
+4. Panggil `/transaction` dengan `trx_id`, jalankan aturan 5.2 dan tabel status. Semua ini sudah ada di `confirmPayment()`. Transaksi yang tidak ada (`400 transaction not found`) atau tidak cocok: jawab 200 dan catat.
 5. Cek gagal karena jaringan atau database: jawab 500 supaya iPaymu mengulang.
 
 ### 5.6 Kasus pinggir
@@ -281,7 +285,10 @@ PRICE_STANDARD=29000
 PRICE_LARGE=59000
 PRICE_LARGE_FROM_MESSAGES=10001
 PAYMENT_EXPIRY_HOURS=24
+IPAYMU_PAYMENT_METHOD=qris
 ```
+
+`IPAYMU_PAYMENT_METHOD=qris` membuat halaman iPaymu hanya menampilkan QRIS. API hanya menerima satu nilai, jadi pilihan lain adalah `all` (semua kanal, termasuk VA). E-wallet tetap bisa membayar dengan memindai QRIS.
 
 Semuanya hanya di server, tanpa prefix `NEXT_PUBLIC_`. `PAYMENT_ENABLED` menyalakan tombol bayar, jadi biarkan `false` sampai route `/pay` ada.
 
@@ -290,8 +297,8 @@ Kontrak yang sudah dipakai UI: `POST /api/reports/[publicId]/pay` sukses menjawa
 ## 6. Urutan kerja
 
 ### Tahap 0: akun sandbox (Acho)
-- [ ] Daftar di https://sandbox.ipaymu.com/register
-- [ ] Isi `IPAYMU_VA` dan `IPAYMU_API_KEY` di `.env.local`
+- [x] Daftar di https://sandbox.ipaymu.com/register
+- [x] Isi `IPAYMU_VA` dan `IPAYMU_API_KEY` di `.env.local`
 - [ ] Siapkan domain atau server sendiri untuk uji callback asli (tunnel diblokir iPaymu)
 - [x] K1 sampai K5 diputuskan (bagian 2)
 
@@ -307,16 +314,18 @@ Kontrak yang sudah dipakai UI: `POST /api/reports/[publicId]/pay` sukses menjawa
 - [ ] Tanyakan ke iPaymu atau cek dashboard: bisakah escrow dimatikan dari sisi merchant?
 
 ### Tahap 2: inti (tanpa UI)
-- [ ] Migrasi `orders` dan `mark_order_paid`, lalu `pnpm db:push`
-- [ ] Panggilan API di `lib/payments/ipaymu.ts`, `checkout.ts`, dan `lib/supabase/orders.ts`
-- [ ] Test: tiap kode status, nominal tidak cocok, transaksi milik order lain, callback ganda, callback palsu
+- [x] Migrasi `orders` dan `mark_order_paid`, lalu `pnpm db:push`
+- [x] Panggilan API di `lib/payments/ipaymu.ts`, `checkout.ts`, dan `lib/supabase/orders.ts`
+- [x] Test: tiap kode status, nominal tidak cocok, transaksi milik order lain, callback ganda, callback palsu
+- [x] Uji langsung ke Supabase dan sandbox (19 Desember 2026): dua klik bersamaan cuma jadi satu order, transaksi palsu atau milik order lain ditolak, pembayaran asli membuka laporan, callback ulang diabaikan, kunci publik ditolak (401), order tetap ada setelah laporan dihapus
 
 ### Tahap 3: route dan UI
-- [ ] Tiga route dan keadaan menunggu konfirmasi (5.7)
-- [ ] `pnpm e2e` ditambah: callback palsu tidak membuka laporan, teks terkunci tetap tidak bocor
-- [ ] Uji manual penuh di sandbox pada layar 360px
-- [ ] `lint`, `typecheck`, `test`, `build` hijau
-- [ ] Perbarui teks "belum ada pembayaran" di `StepConfirm`, halaman privasi (sebut iPaymu), dan README
+- [x] Tiga route dan keadaan menunggu konfirmasi (5.7)
+- [x] `pnpm e2e` ditambah: callback palsu tidak membuka laporan, teks terkunci tetap tidak bocor
+- [x] Uji penuh di sandbox pada layar 360px (otomatis lewat browser, 19 Desember 2026; callback dikirim sendiri ke route lokal)
+- [ ] Terima callback asli dari iPaymu (perlu domain sendiri)
+- [x] `lint`, `typecheck`, `test`, `build` hijau
+- [x] Perbarui teks "belum ada pembayaran" di `StepConfirm`, halaman privasi (sebut iPaymu), dan README
 
 ### Tahap 4: email link rahasia
 - [ ] Pilih layanan email transaksional

@@ -56,3 +56,20 @@ export interface SectionRow {
   status: 'pending' | 'done'
   blocks: Block[]
 }
+
+export interface OrderRow {
+  id: string
+  ref: string
+  report_id: string | null
+  status: 'pending' | 'paid' | 'expired' | 'failed'
+  amount: number
+  provider_session_id: string | null
+  provider_transaction_id: string | null
+  payment_url: string | null
+  channel: string | null
+  fee: number | null
+  paid_at: string | null
+  expires_at: string
+  created_at: string
+  updated_at: string
+}

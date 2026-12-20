@@ -14,7 +14,12 @@ const FAILURE_COPY: Record<string, string> = {
     'Mbak Gendis ngga bisa nulis analisis romantis buat chat iniii. Kalo chatnya bukan romantis, coba ulang pakai kategori yang lainn yaaa.',
 }
 
-export function ReportClient({ publicId }: { publicId: string }) {
+interface Props {
+  publicId: string
+  isReturningFromPayment: boolean
+}
+
+export function ReportClient({ publicId, isReturningFromPayment }: Props) {
   const [state, setState] = useState<ReportState>({ kind: 'loading' })
 
   const loadReport = useCallback(async () => {
@@ -65,7 +70,14 @@ export function ReportClient({ publicId }: { publicId: string }) {
     case 'processing':
       return <ProcessingView stage={state.stage} progress={state.progress} />
     case 'ready':
-      return <ReportView report={state.report} onUnlocked={loadReport} onDelete={remove} />
+      return (
+        <ReportView
+          report={state.report}
+          isReturningFromPayment={isReturningFromPayment}
+          reload={loadReport}
+          onDelete={remove}
+        />
+      )
     case 'failed':
       return (
         <Message

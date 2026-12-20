@@ -104,8 +104,8 @@ export function StepConfirm({ data, update, back }: StepProps) {
           <strong className="text-pencil">{me}</strong> yaaa.
         </p>
         <p className="mt-2">
-          Ini masih versi prototype, jadi belum ada pembayaran dan emailll. Abis laporannya jadi, simpan linknya yaa,
-          soalnya tanpa akun, link itu satu satunya kunci kamuuu.
+          Ini masih versi prototype, jadi belum ada emailll. Abis laporannya jadi, simpan linknya yaa, soalnya tanpa
+          akun, link itu satu satunya kunci kamuuu.
         </p>
       </div>
 

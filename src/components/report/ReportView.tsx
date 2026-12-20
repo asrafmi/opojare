@@ -8,34 +8,45 @@ import { cn } from '@/lib/cn'
 import type { PublicReport } from '@/lib/report/types'
 import { Blocks } from './Blocks'
 import { LockCard, StickyUnlockBar } from './LockCard'
+import { PaymentStatus } from './PaymentStatus'
 import { RedirectScreen } from './RedirectScreen'
+import { usePaymentCheck } from './use-payment-check'
 import { useUnlock } from './use-unlock'
 
 const PERSONA_NAME = { 'mas-topik': 'Mas Topik', 'mbak-gendis': 'Mbak Gendis' } as const
 
 interface Props {
   report: PublicReport
-  onUnlocked: () => Promise<void>
+  isReturningFromPayment: boolean
+  reload: () => Promise<void>
   onDelete: () => Promise<void>
 }
 
-export function ReportView({ report, onUnlocked, onDelete }: Props) {
+export function ReportView({ report, isReturningFromPayment, reload, onDelete }: Props) {
   const [isConfirmingDelete, setIsConfirmingDelete] = useState(false)
   const [copied, setCopied] = useState(false)
-  const unlock = useUnlock(report, onUnlocked)
+  const unlock = useUnlock(report, reload)
+  const paymentCheck = usePaymentCheck({
+    isReturning: isReturningFromPayment,
+    isUnlocked: report.unlocked,
+    refresh: reload,
+  })
+  const isPaid = report.canPay && report.unlocked
   const firstLocked = report.sections.find((s) => s.locked)
   const lastFree = firstLocked && report.sections[report.sections.indexOf(firstLocked) - 1]
   const intro = report.sections.find((s) => s.key === 'intro')
   const body = report.sections.filter((s) => s.key !== 'intro')
 
   async function copyLink(): Promise<void> {
-    await navigator.clipboard.writeText(window.location.href)
+    const { origin, pathname } = window.location
+    await navigator.clipboard.writeText(origin + pathname)
     setCopied(true)
   }
 
   return (
     <div className="ruled margin-line">
       <main id="utama" className="mx-auto max-w-3xl px-5 pt-10 pb-32 pl-12 md:pl-24">
+        <PaymentStatus {...paymentCheck} />
         <header>
           <div className="flex items-center gap-3">
             <PersonaAvatar persona={report.persona} size={48} />
@@ -106,6 +117,11 @@ export function ReportView({ report, onUnlocked, onDelete }: Props) {
             {new Date(report.expiresAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}{' '}
             yaaa.
           </p>
+          {isConfirmingDelete && isPaid && (
+            <p role="alert" className="text-ink-dark">
+              Kalo dihapus, uang kamuu ngga bisa balik yaaa.
+            </p>
+          )}
           <div className="flex flex-wrap gap-3">
             <Button variant="secondary" type="button" onClick={() => void copyLink()}>
               {copied ? 'Linknya udah kesalinn' : 'Salin link laporannyaa'}

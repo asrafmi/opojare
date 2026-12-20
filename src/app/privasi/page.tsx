@@ -26,6 +26,10 @@ const ITEMS = [
     body: 'Siapa pun yang pegang link laporan bisa bukaaa. Linknya dibuat panjang dan susah ditebak, dan halamannya ngga diindeks mesin pencarii. Tombol "Hapus laporan ini" ada di setiap laporannn.',
   },
   {
+    title: 'Soal pembayarannn',
+    body: 'Pembayaran diproses iPaymu. Data yang kamu isi di halaman bayarnya (nama, nomor HP, email) dipegang iPaymu, ngga kami simpennn. Dari kami, iPaymu cuma nerima harga, nama produk bertanggal, sama kode order acak. Link laporan dan isi chat ngga ikut dikirimmm. Biar bisa balik ke laporan abis bayar, satu cookie di browser kamuu nyimpen link laporannya selama 24 jammm. Catatan transaksinya tetep disimpen walau laporannya dihapusss.',
+  },
+  {
     title: 'Soal chat orang lainnn',
     body: 'Chat berisi pesan orang lain yang ngga ikut kasih izinnn. Unggah cuma chat yang kamu ikutin, dan pikirin dulu sebelum bagiin laporannyaaa.',
   },

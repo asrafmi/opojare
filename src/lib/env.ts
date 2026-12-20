@@ -51,7 +51,9 @@ export function limitsEnv() {
 }
 
 export function canFakeUnlock(): boolean {
-  return process.env.ALLOW_FAKE_UNLOCK === 'true'
+  // Buka tanpa bayar ngga boleh menyala berbarengan dengan pembayaran uang asli.
+  const isLivePayment = (process.env.IPAYMU_BASE_URL ?? '').includes('my.ipaymu.com')
+  return process.env.ALLOW_FAKE_UNLOCK === 'true' && !isLivePayment
 }
 
 export function isPaymentEnabled(): boolean {
@@ -65,6 +67,15 @@ export function ipaymuEnv() {
     apiKey: requireEnv('IPAYMU_API_KEY'),
     /** Cuma dipakai skrip uji sandbox. */
     publicUrl: strEnv('PUBLIC_URL', ''),
+  }
+}
+
+export function checkoutEnv() {
+  return {
+    appBaseUrl: requireEnv('APP_BASE_URL').replace(/\/+$/, ''),
+    expiryHours: intEnv('PAYMENT_EXPIRY_HOURS', 24, 1),
+    /** Kanal di halaman iPaymu. Isi `all` buat menampilkan semuanya. */
+    paymentMethod: strEnv('IPAYMU_PAYMENT_METHOD', 'qris').replace(/^all$/, ''),
   }
 }
 
